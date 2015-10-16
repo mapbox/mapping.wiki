@@ -2,19 +2,19 @@
 
 To get started, set up your work environment with the tools you would need. This guide walks you through creating an account on OpenStreetMap.org and setting up your editor to get started mapping.
 
-## Set up an OpenStreetMap Account
+## Setting up an OpenStreetMap Account
 
-1. Go to OpenStreetMap.org and create an account: [https://www.openstreetmap.org/user/new](https://www.openstreetmap.org/user/new)
-2. **IMPORTANT** add a picture of yourself to your profile
-3. Add a profile description like below
+1. Go to OpenStreetMap.org and create an account: [https://www.openstreetmap.org/user/new](https://www.openstreetmap.org/user/new).
+2. **IMPORTANT** add a picture of yourself to your profile.
+3. Add a profile description like below:
 
 ### Profile description
 
 It is useful to include:
 
-- The areas you are interested in mapping
-- A nice message that allows others to get in touch
-- Links to your homepage/twitter etc that allows people to follow you
+- The areas you are interested in mapping;
+- A nice message that allows others to get in touch;
+- Links to your homepage/twitter etc that allows people to follow you.
 
 *(format in [Markdown]( http://en.wikipedia.org/wiki/Markdown))*
 
@@ -22,17 +22,17 @@ Here is a good example:
 
 ![](https://s3.amazonaws.com/f.cl.ly/items/0h1C3r251C081I0n2t3x/Screen%20Shot%202014-12-12%20at%205.11.43%20PM.png)
 
-## Install JOSM
+## Installing JOSM
 
 We are using the Java OpenStreetMap Editor (JOSM) for most tasks. Here's how to get set up.
 
 ### 1. Download and install JRE
 
-For running JOSM you'll need the Java Runtime Environment - JRE. [Download and install JRE]( http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
+JOSM requires the Java Runtime Environment - JRE. [Download and install JRE]( http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
 
 ### 2. Download JOSM
 
-[Go to the JOSM web site](https://josm.openstreetmap.de/wiki/Download) to download the latest tested version of JOSM. Place it in a common location for applications on your operating system.
+Go to the [JOSM website](https://josm.openstreetmap.de/wiki/Download) to download the `tested` version. Place it in a common location for applications on your operating system.
 
 - OSX: `/Applications/`
 - Windows: `C:\Program Files\`

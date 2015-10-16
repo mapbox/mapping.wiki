@@ -28,7 +28,7 @@ We are using the Java OpenStreetMap Editor (JOSM) for most tasks. Here's how to 
 
 ### 1. Download and install JRE
 
-For running JOSM you'll need JRE - the Java Runtime Environment. [Download and install JRE]( http://www.oracle.com/technetwork/java/javase/downloads/server-jre8-downloads-2133154.html).
+For running JOSM you'll need the Java Runtime Environment - JRE. [Download and install JRE]( http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
 
 ### 2. Download JOSM
 
@@ -39,19 +39,19 @@ For running JOSM you'll need JRE - the Java Runtime Environment. [Download and i
 
 ### 3. Open JOSM
 
-You can now open the JOSM application you downloaded with a double click.
+Open the JOSM application you downloaded with a double click.
 
 If you want JOSM to use more memory and you're using [Linux](http://wiki.openstreetmap.org/wiki/JOSM/Linux) you can also run it with:
 
     ~$ java -Xmx1024M -DproxyHost=$PROXY -DproxyPort=8080 -jar josm-tested.jar
 
-Once JOSM is up and running it looks like this. Go find the preferences dialog, you'll need it for the next couple of steps. You can access it from under the light switch icon.
+Once JOSM is up and running it looks like this. Go find the **Preferences** dialog, you'll need it for the next couple of steps. You can access it from under the light switch icon.
 
 ![](https://s3.amazonaws.com/f.cl.ly/items/1u073X3U3E371c122f22/Screen%20Shot%202014-12-12%20at%203.23.22%20PM.png)
 
 ### 4. Enable expert mode
 
-Open the preferences dialog and enable "Expert mode".
+Open the **Preferences** dialog and enable **Expert mode**.
 
 ![screen shot 2015-10-15 at 2 19 34 pm](https://cloud.githubusercontent.com/assets/353700/10509019/201ba324-7348-11e5-953f-c179e6e07ad8.png)
 
@@ -71,6 +71,6 @@ Remote control allows you to launch JOSM directly from the map on OpenStreetMap.
 
 ![screen shot 2015-10-15 at 2 14 07 pm](https://cloud.githubusercontent.com/assets/353700/10508886/5ff266a0-7347-11e5-9b9a-0cda2bbcf05c.png)
 
-Also check the 'Download objects to a new layer' option. Now you should be able to retrieve data directly starting on OpenStreetMap.org like this:
+Also check the **Download objects to a new layer** option. Now you should be able to retrieve data directly starting on OpenStreetMap.org like this:
 
 ![](https://s3.amazonaws.com/f.cl.ly/items/3R0Q3Y3W1b0h3j0k242e/josm.gif)

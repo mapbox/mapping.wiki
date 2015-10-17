@@ -10,7 +10,7 @@
 
 #### Settings
 - After signing in using your OSM id, you can configure the OSM editor to use. It is recommended to use JOSM.
-- If using JOSM, try the [to-fix josm plugin]() for direct editor integration.
+- If using JOSM, try the [to-fix josm plugin](https://github.com/JOSM/tofix-plugin/) for direct editor integration.
 
 #### Instructions
 * Once an area has been improved on OSM, mark the issue as Fixed to remove it from the queue

@@ -27,3 +27,7 @@ Incorrectly tagged oneways and direction can break routing if it results in a on
 **Reverse incorrect oneway**
 Verify the direction from the cars or road marking from the imagery and reverse the one way
 ![untitled](https://cloud.githubusercontent.com/assets/126868/8327474/5b4d587c-1a86-11e5-9831-f93172b6d1e9.gif)
+
+## Further reading
+
+* More details on using to-fix - https://github.com/osmlab/to-fix/wiki   

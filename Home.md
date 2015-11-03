@@ -38,3 +38,5 @@ Here is an overview of the most important finalized mapping initiatives:
 **Disaster response**
 - [Mapping and validation in Nepal Earthquake response](http://wiki.openstreetmap.org/wiki/2015_Nepal_earthquake)
 - [Mapping and validation in Salgar Landslide response](https://github.com/mapbox/mapping/issues/99)
+- [Mapping in HOT Activation for Hurricane Patricia](https://github.com/mapbox/mapping/issues/131)
+- [Mapping in HOT Activation for Afghan Earthquake](https://github.com/mapbox/mapping/issues/132)

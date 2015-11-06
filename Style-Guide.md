@@ -150,9 +150,9 @@ the guide.
 # Process for creating a new guide
 
 1. Search for prior art (i.e. learnosm.org, wiki.openstreetmap.org).  Can you improve the existing document?
-2. Post a ticket at /mapping/issues.  Label as `mapping-guide`.
+2. Post a ticket at [/mapping/issues](https://github.com/mapbox/mapping/issues).  Label as `mapping-guide`.
 2. Create content with a secret gist.
-3. Test if it works on all plaforms.
+3. Test if it works on all platforms.
 4. Ask your buddy to review.
 5. Re-write.
 

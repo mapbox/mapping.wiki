@@ -26,7 +26,7 @@ Here is an overview of the most important finalized mapping initiatives:
 - Adding Russian translations to major non-Russian place names - [contact](https://www.openstreetmap.org/user/andygol)
 - [Tracing efforts in select Brazilian cities](https://www.mapbox.com/blog/osm-contributors-surge/)
 - [Sahel tracing](https://www.mapbox.com/blog/tracing-openstreetmap-sahel/)
-- [Map Ayacucho, Peru with on the ground surveys and aerial mapping techniques](http://tasks.openstreetmap.us/job/23)
+- [Map Ayacucho, Peru with on the ground surveys and aerial mapping techniques](https://www.mapbox.com/blog/ayacucho-on-openstreetmap/)
 - Map completion and fixing work in [Ahmedabad, India](http://www.openstreetmap.org/#map=12/23.0142/72.6062)
 - Map completion and fixing work around [Mysore, India](http://www.openstreetmap.org/#map=13/12.3096/76.6613)
 - [Add missing trail data detected with RunKeeper traces](https://www.mapbox.com/blog/updating-map-runkeeper/)

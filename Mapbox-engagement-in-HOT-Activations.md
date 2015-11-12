@@ -2,11 +2,9 @@
 
 The Humanitarian OpenStreetMap Team (HOT) coordinates crisis mapping responses of the OpenStreetMap community to natural and humanitarian disasters. At Mapbox we routinely participate in these responses. This document governs how we engage and coordinate with community.
 
-#### Points of contacts (POC)
+#### Points of contact (POC)
 
-The Mapbox POC leads the activation on the Mapbox side and is the main point of contact for the HOT activation lead and the HOT community during an Activation.
-
-The POC is usually:
+The Mapbox POC leads the activation on the Mapbox side and is the main point of contact for the HOT activation lead and the HOT community during an Activation. The POC is usually:
 
 - [@maning](https://github.com/maning) - Maning Sambale - usually on IST
 - If @maning not available: [@mikelmaron](https://github.com/mikelmaron) - Mikel Maron - usually on EST

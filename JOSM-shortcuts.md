@@ -1,49 +1,130 @@
-While tracing on the JOSM editor, or fixing errors from to-fix, keyboard shortcuts can save you an immense amount of time and increase the quality of your traces if utilized correctly. By default the JOSM editor comes preloaded with 100+ shortcuts, but here are some you should use to speed up your editing.
+### Getting familiar with shortcuts in JOSM
 
-To customize your shortcuts, go to JOSM Preferences, and select Keyboard Shortcuts:
+As you draw using the JOSM editor, or correct map errors on to-fix, keyboard shortcuts can save help you save a great deal of time and increase the quality of your mapping [strokes replaced] if used correctly. Here we'll cover keyboard shortcuts on JOSM - default settings, how you can customize these to suit your preferences, and shortcuts most popular with the data team.
 
-![image](https://cloud.githubusercontent.com/assets/8562256/8920966/fd0d97cc-3484-11e5-8080-11b2cfadfbd7.png)
+##### Basic Shortcuts [Default]
 
-Key|Shortcut
----|---
-P | Split Way
-C | Combine Way
-R | Reverse Way
-Shift+Y | Simplify Way
-O | Align Nodes in Circle
-Shift+O | Create Circle from Line
-L | Align Nodes in Line
-Shift+B | Distribute Nodes
-Q | Orthogonalized Shape
-Shift+M | Mirror
-F | Follow Line
-Shift+D | Add Node
-M | Merge Nodes
-N |[Move a node to the nearest way segment](http://josm.openstreetmap.de/wiki/Help/Action/MoveNodeWay)
-J | Join Node to Way
-Shift+J | Merge closed ways (useful when tracing buildings)
-Alt+J | Disconnect Node from Way
-G |[Unglue ways, but  if you select a way unglue all nodes on way](https://cloud.githubusercontent.com/assets/1152236/6031015/a88dea2e-abc9-11e4-9c41-169d005c9f89.gif)
-Ctrl+B | Create multi-polygon
-Ctrl+Shift B | Update multi-polygon
-` | Upload the edit
-Double tap [Spacebar] | Download from OSM
-D | Deleting Data
-X |[Create Areas By Extrusion](http://josm.openstreetmap.de/wiki/Help/Action/Extrude)
-W |[Improve Way Accuracy](http://josm.openstreetmap.de/wiki/Help/Action/ImproveWayAccuracy)
-Shift+P |[Parallel way mode](http://josm.openstreetmap.de/wiki/Help/Action/Parallel)
-⌘+A (Ctrl+A) | Select all
-⌘+⇧+P (Ctrl+Shift+P) | Purge all
-Double tap A | Trace in 90° and 45° angles
-Tab | Show / Hide panels
-Ctrl+Shift |[Straighten a way](https://cloud.githubusercontent.com/assets/1152236/6030840/5deec5fc-abc8-11e4-9775-d6844558d19f.gif)
-Ctrl+Alt |[ Reduce or increase the size of the way](https://cloud.githubusercontent.com/assets/1152236/6030899/d555dffe-abc8-11e4-817b-db1b6d32cd28.gif)
-Alt+A | Add tag on way object
-Ctrl+H | History of object
-Crtl+Shift+H | History of object on web
-5 | [Zoom to layer](https://cloud.githubusercontent.com/assets/1152236/6031214/76477db2-abcb-11e4-9b8b-7ffc017287d4.gif)
-6 | [Zoom to way when you validation](https://cloud.githubusercontent.com/assets/1152236/6031267/df31d200-abcb-11e4-8566-c6f28e8918fe.gif)
-Shift+Y | Simplify way
-Shift+V | Validation
-⌘+⇧+H |View object history on osm.org
-⌘+F |To fine tune a large selection using the find dialog
+By default, the JOSM editor comes pre-loaded with approximately 100+ shortcuts which cover everything from downloading/uploading map data from the OpenStreetMap server, adding/editing/deleting tags, validating results, and working with nodes, ways, and polygons.
+
+![image](https://cloud.githubusercontent.com/assets/8562256/7113237/5beb62a8-e1ef-11e4-832d-0fa5e827503e.png)
+
+_Under **Tools** on the menu bar, you can see some of the basic default shortcuts on JOSM_
+
+The default shortcuts on JOSM are a great way to get started, but once you are familiar and start speed mapping, you may want to consider customizing the JOSM shortcuts to fit your mapping preferences. For example, you can customize shortcuts to allow you to map quickly without having to take your right hand off the mouse.
+
+Action | Keyboard Shortcut
+---- | ----
+Uploading the edit | ` 
+Downloading data | Q
+Deleting data | D
+
+To access the Shortcuts Menu, go to `Preferences` on the JOSM menu bar. Within `Preferences`, click the `Options` button on the left (seventh button).
+
+![Insertar imagen](https://cloud.githubusercontent.com/assets/8562256/7113851/91ed7494-e1f5-11e4-81ab-c867f164518e.png)
+
+Here is a comprehensive categorized list of shortcuts everyone should be familiar with. 
+
+#### JOSM Shortcuts
+
+*DATA*
+
+ACTION | DESCRIPTION | SHORTCUT
+---- | ---- | ----
+OPEN | open a file | **COMMAND + O**
+SAVE | save current data | **COMMAND + S**
+DATA DOWNLOAD | download map data from OSM server | **Double tap spacebar**
+DATA UPLOAD | upload all changes in the active data layer to the OSM server | **COMMAND + SHIFT + UP ARROW**
+
+-----
+
+*BASIC MAP EDITING*
+
+ACTION | DESCRIPTION | SHORTCUT
+---- | ---- | ----
+SELECTION | select, move, scale, and rotate objects | **S**
+NODES | draw nodes | **A**
+BUILDINGS | draw building | **B**
+DRAW | fast drawing mode | **SHIFT + F**
+ZOOM | zoom and move map | **Z**
+DELETE | delete nodes or ways | **COMMAND + D**
+SPLIT WAY | split a way at a selected node | **P**
+COMBINE WAY | combine several ways into one | **C**
+REVERSE WAY | reverse the direction of all selected ways | **R**
+SIMPLIFY WAY | delete unnecessary nodes from a way | **SHIFT + Y**
+ALIGN NODES IN CIRCLE | move the selected nodes into a circle | **O**
+ALIGN NODES IN LINE | move the selected nodes into a line | **L**
+MIRROR | mirror selected nodes and ways | **SHIFT + M**
+FOLLOW LINE | continues drawing a line that shares nodes with another line | **F**
+ADD NODE | add a node by adding latitude/longitude or easting/northing | **SHIFT + D**
+CREATE CIRCLE | create a circle from three selected nodes | **SHIFT + O**
+MERGE NODES | merge nodes into the oldest one | **M**
+JOIN NODE TO WAY | include a node into the nearest way segment | **J**
+MOVE NODE INTO WAY | move node into the nearest way segments and include it | **N**
+DISCONNECT NODE FROM WAY | disconnect nodes from a way they currently belong to | **ALT + J**
+UNGLUE WAYS | duplicate nodes that are used by multiple ways | **G**
+JOIN OVERLAPPING AREAS | join areas that overlap each other | **SHIFT + J**
+CREATE MULTIPOLYGON | create a multipolygon | **COMMAND + B**
+UPDATE MULTIPOLYGON | update a multipolygon | **COMMAND + SHIFT + B**
+
+----
+
+*ACCURACY & PRECISION*
+
+ACTION | DESCRIPTION | SHORTCUT
+---- | ---- | ----
+PARALLEL WAYS | make parallel copies of ways | **SHIFT + P**
+WAY ACCURACY | improve the accuracy of ways | **W**
+ORTHOGONALIZE SHAPE | move nodes so all angles are 90 or 180 degrees | **Q**
+DISTRIBUTE NODES | distribute the selected nodes to equal distances along a line | **SHIFT + B**
+EXTRUSION | create areas | **X**
+BUILDING SIZE | set building size | **COMMAND + ALT + B**
+
+----
+
+*PRESETS*
+
+ACTION | DESCRIPTION | SHORTCUT
+---- | ---- | ----
+SEARCH PRESETS | show preset search dialogue | **F3**
+
+
+*JOSM USER INTERFACE*
+
+ACTION | DESCRIPTION | SHORTCUT
+---- | ---- | ----
+PREFERENCES | open a preferences dialogue for global settings | **COMMAND + ,**
+LAYERS WINDOW | open a list of all loaded layers | **ALT + SHIFT + L**
+TAGS/MEMBERSHP WINDOW | open tags window for selected objects | **ALT + SHIFT + P**
+SELECTION WINDOW | open a selection list window | **ALT + SHIFT + T**
+RELATIONS WINDOW | open a list of all relations | **ALT + SHIFT + R**
+WIREFRAME VIEW | enable/disable rendering the map as wireframe only | **COMMAND + W**
+
+----
+
+*IMAGERY*
+
+ACTION | DESCRIPTION | SHORTCUT
+---- | ---- | ----
+IMAGERY OFFSET | download offset for current imagery from a server | **COMMAND + ALT + I** 
+
+----
+
+*CONFLICTS*
+
+ACTION | DESCRIPTION | SHORTCUT
+---- | ---- | ----
+CHECK AUTHOR | open list of people working on a selected object | **ALT + SHIFT + A**
+RESOLVE CONFLICT | resolve a conflict | **ALT + SHIFT + C**
+
+----
+
+*REVIEW/VALIDATION*
+
+ACTION | DESCRIPTION | SHORTCUT
+---- | ---- | ----
+CHANGESET MANAGER | toggle visibility of changeset manager window | **COMMAND + ALT + C**
+VALIDATION WINDOW | open validation window | **ALT + SHIFT + V**
+VALIDATE | performs data validation | **SHIFT + V**
+FILTERS | filter objects and hide/disable them | **ALT + SHIFT + F**
+HISTORY JOSM | check history of an object | **CONTROL + H**
+HISTORY WEB | check the history of object on web | **COMMAND + SHIFT + H**

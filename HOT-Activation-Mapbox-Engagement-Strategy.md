@@ -44,6 +44,9 @@ In the event that HOT Activates, Mapbox will:
  * OpenStreetMap tracing and data Q/A.
 
 * Depending on the scope and size of the activation, the point person in communication with the rest of the team decide how much team resources will be allocated for the activation.  For example, for small events, a couple of team members can work on tracing in OpenStreetMap.  For major events, the whole team will contribute.
+
+* Mapbox offices will be open to other groups/individuals interested to participate in the Activation.
+
 * Update the ticket for daily progress.
 
 #### Phase 3 - Wrap-up

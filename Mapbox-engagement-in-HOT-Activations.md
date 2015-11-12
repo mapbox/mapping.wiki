@@ -75,3 +75,7 @@ Examples of how Mapbox participates in crisis mapping and supports the Humanitar
 - [Mapping for hurricane response in Mexico](https://www.mapbox.com/blog/mapping-mexico/)
 - [OpenStreetMap rallies for Nepal](https://www.mapbox.com/blog/mapping-nepal/)
 - [Post-earthquake imagery for tracing in Nepal](https://www.mapbox.com/blog/nepal-earthquake-imagery/)
+
+## Feedback
+
+Please post feedback as [an issue in our mapping repository](https://github.com/mapbox/mapping/issues).

@@ -33,7 +33,7 @@ Mapbox will maintain proactive support to HOT, even when there is no activation.
 
 #### Phase 1 - When do we activate?
 
-Mapbox [Data team](http://wiki.openstreetmap.org/wiki/Mapbox#Team_members), will closely coordinate with HOT's [Activation Working Group](https://hotosm.org/working-groups/activation) in all discussion related to determining an appropriate response to an event.  Once an Activation is declared, @maning (point of contact) will inform the team that we will participate in the activation.
+Mapbox [Data team](http://wiki.openstreetmap.org/wiki/Mapbox#Team_members), will closely coordinate with HOT's [Activation Working Group](https://hotosm.org/working-groups/activation) in all discussion related to determining an appropriate response to an event.  Once an Activation is declared, [@maning](https://github.com/maning) (point of contact) will inform the team that we will participate in the activation.
 
 #### Phase 2 - Activation response 
 

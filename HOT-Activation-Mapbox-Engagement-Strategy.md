@@ -1,0 +1,1 @@
+Moved to [https://github.com/mapbox/mapping/wiki/Mapbox-engagement-in-HOT-Activations](https://github.com/mapbox/mapping/wiki/Mapbox-engagement-in-HOT-Activations)

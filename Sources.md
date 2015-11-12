@@ -19,7 +19,7 @@ Here are examples from what sources it is appropriate to add to OpenStreetMap:
 
 - Proprietary maps - most paper maps or for example Google Maps, including Google Street View
 - Any source data without clear permissive terms
-- Whenever you're not sure whether a source is appropriate to use
+- Whenever you're not sure whether a source is appropriate to use or maybe incorrect
 
 ### Ground Surveys
 

@@ -10,7 +10,9 @@ During a HOT Activation, Mapbox, to the best of its resources will:
 * **actively source and feedback information to HOT Activators**  but will follow decisions of the Activators on prioritizing areas for tracing, features to trace and, other mapping and communication activities.
  
 ## During an activation
-Depending on the scope of an event as outlined in the Activation Protocol, Mapbox will support an ongoing Activation through:
+
+Depending on the scope of an event as outlined in the Activation Protocol, Mapbox will support an ongoing Activation through one or more of:
+
 * **Content in OpenStreetMap** - Data team, will contribute to tracing and validating, data using HOT's Tasking Manager.
 * **Validate the data** - review, monitor, and validate contributions to ensure the quality of edits.
 * **Coordinate imagery** - share imagery availability and, updates through Mapbox Satellite.
@@ -20,6 +22,7 @@ Depending on the scope of an event as outlined in the Activation Protocol, Mapbo
 ## During a crisis and no official activation
 
 Mapbox will maintain proactive support to HOT, even when there is no activation. Mapbox will:
+
 * Contribute to improving HOT tools through code contributions, documentation, bug reports and, feedback.
 * Improve mapping guides that benefit disaster response mapping.
 * Maintain quality contributions to OpenStreetMap through the work of our data and engineering teams.

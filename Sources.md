@@ -39,6 +39,8 @@ While the easiest way to get started is to trace remotely off satellite imagery,
 
 The availability of high resolution satellite imagery has allowed OpenStreetMap's data volume to explode. It's really easy and fast to go into OpenStreetMap and trace features from imagery. Compared to ground surveys, tracing from satellite imagery is much faster. Obviously, not all information can be traced from imagery - road names, place names, points of interests like schools and cafés aren't visibile from imagery. In fact, a lot of original data creation today in OpenStreetMap is a combination of tracing and surveying - where as much as possible information is traced from imagery before subsequent ground surveys add detail. 
 
+Read the [state of satellite imagery](http://satsummit.github.io/landscape/) from the Wold Bank for a primer on how imagery is used for various analysis.
+
 ![Gifsicle show me the way](https://s3.amazonaws.com/f.cl.ly/items/2Z081j0E3R452O030o3U/smtw.gif)
 
 ### Imports of third party data

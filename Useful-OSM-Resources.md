@@ -48,4 +48,4 @@ For full list check the [OSM Wiki](http://wiki.openstreetmap.org/wiki/Quality_as
 - [LearnOSM mapping guides](http://learnosm.org)
 - [HOT OSM tracing guides](http://hotosm.github.io/tracing-guides/)
 - [Mapbox Guides](https://www.mapbox.com/guides/)
-
+- [State of Satellite imagery](http://satsummit.github.io/landscape/)

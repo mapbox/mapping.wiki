@@ -1,5 +1,3 @@
-*DRAFT*
-
 The Humanitarian OpenStreetMap Team (HOT) coordinates crisis mapping responses of the OpenStreetMap community to natural and humanitarian disasters. At Mapbox we routinely participate in these responses following HOT's official [activations](http://hotosm.org/sites/default/files/HOTActivationProtocol.pdf). This document governs our engagement in these efforts.
 
 #### Mapbox point of contact (Mapbox POC)

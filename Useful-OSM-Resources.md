@@ -13,10 +13,19 @@ This is a listing of useful tools that will give you a peek into the various asp
 - [Map Roulette](http://maproulette.org/)
 - [Map tasking manager](http://tasks.openstreetmap.us/) for coordinating mapping in a continuos area
 
--
 ### Data
 - [Overpass Turbo](http://overpass-turbo.eu/) for querying OSM by properties
 - [GeoJSON.io](http://geojson.io/) for creating / editing GeoJSON data
+- [Dropchop](http://dropchop.io/) for GIS based actions
+- [OSM to GeoJSON](http://batpad.github.io/geojson-flatten-tags/) Converter
+- [GeoJSON merger](https://github.com/mapbox/geojson-merge)
+- [Minjur](https://github.com/mapbox/minjur) for converting large OSM data to GeoJSON 
+- [tippecanoe](https://github.com/mapbox/tippecanoe) Builds vector tilesets from large collections of GeoJSON features 
+
+
+### Visualization
+- [OSM Visualization](https://github.com/Rub21/osm_visualization)
+- [Map Compare ](http://lxbarth.com/compare/#17/33.81196/-117.91879)
 
 #### Extracts
 - [OSM planet extracts](http://planet.osm.org)
@@ -35,6 +44,7 @@ For full list check the [OSM Wiki](http://wiki.openstreetmap.org/wiki/Quality_as
 - Use the [history tab on the map](http://www.openstreetmap.org/history#map=14/51.5150/-0.0972) to find and message active mappers nearby
 - Write on your [OSM Diaries](http://www.openstreetmap.org/diary) to bring up issues for community discussion
 - Join your local [community mailing list]() for discussions on various topics
+- [Who is around me?](http://resultmaps.neis-one.org/oooc) Find local mappers
 
 #### Contribute
 - To the [OSM Homepage](https://github.com/openstreetmap/openstreetmap-website)
@@ -49,3 +59,4 @@ For full list check the [OSM Wiki](http://wiki.openstreetmap.org/wiki/Quality_as
 - [HOT OSM tracing guides](http://hotosm.github.io/tracing-guides/)
 - [Mapbox Guides](https://www.mapbox.com/guides/)
 - [State of Satellite imagery](http://satsummit.github.io/landscape/)
+- [Satellite and Sensor Database](https://www.itc.nl/research/products/sensordb/searchsat.aspx)

@@ -34,7 +34,7 @@ This is a listing of useful tools that will give you a peek into the various asp
 - [Mapzen metro extracts](https://mapzen.com/data/metro-extracts)
 - [OSM QA Tiles](http://osmlab.github.io/osm-qa-tiles/)
 
-#### QA Tools
+#### QA and Activity Tracking
 - [OSM Inspector](http://wiki.openstreetmap.org/wiki/OSM_Inspector) 
 - [WHODIDIT](http://zverik.osm.rambler.ru/whodidit/) OpenStreetMap Changeset Analyzer
 - [Heatmap](http://yosmhm.neis-one.org/)

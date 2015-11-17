@@ -24,7 +24,7 @@ This is a listing of useful tools that will give you a peek into the various asp
 - [Collection of useful GeoJSON tools](https://github.com/tmcw/awesome-geojson)
 
 
-### Visualization
+#### Visualization
 - [OSM Changes Visualization](https://github.com/ericfischer/osm-animate)
 - [Compare OSM and Google Maps](http://lxbarth.com/compare/#17/33.81196/-117.91879)
 

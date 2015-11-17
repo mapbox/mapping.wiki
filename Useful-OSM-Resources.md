@@ -18,7 +18,7 @@ The OSM ecosystem has an array of tools that you can use to extract, modify, vis
 - [GeoJSON.io](http://geojson.io/) for creating / editing GeoJSON data
 - [Dropchop](http://dropchop.io/) for GIS based actions
 - [Flatten GeoJSON attributes](http://batpad.github.io/geojson-flatten-tags/) Converter
-- [GeoJSON merger](https://github.com/mapbox/geojson-merge)
+- [Merge GeoJSONs](https://github.com/mapbox/geojson-merge)
 - [Minjur](https://github.com/mapbox/minjur) for converting large OSM data to GeoJSON 
 - [tippecanoe](https://github.com/mapbox/tippecanoe) Builds vector tilesets from large collections of GeoJSON features 
 - [Collection of useful GeoJSON tools](https://github.com/tmcw/awesome-geojson)

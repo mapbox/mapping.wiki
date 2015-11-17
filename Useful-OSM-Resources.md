@@ -17,20 +17,22 @@ This is a listing of useful tools that will give you a peek into the various asp
 - [Overpass Turbo](http://overpass-turbo.eu/) for querying OSM by properties
 - [GeoJSON.io](http://geojson.io/) for creating / editing GeoJSON data
 - [Dropchop](http://dropchop.io/) for GIS based actions
-- [OSM to GeoJSON](http://batpad.github.io/geojson-flatten-tags/) Converter
+- [Flatten GeoJSON attributes](http://batpad.github.io/geojson-flatten-tags/) Converter
 - [GeoJSON merger](https://github.com/mapbox/geojson-merge)
 - [Minjur](https://github.com/mapbox/minjur) for converting large OSM data to GeoJSON 
 - [tippecanoe](https://github.com/mapbox/tippecanoe) Builds vector tilesets from large collections of GeoJSON features 
+- [Collection of useful GeoJSON tools](https://github.com/tmcw/awesome-geojson)
 
 
 ### Visualization
-- [OSM Visualization](https://github.com/Rub21/osm_visualization)
-- [Map Compare ](http://lxbarth.com/compare/#17/33.81196/-117.91879)
+- [OSM Changes Visualization](https://github.com/ericfischer/osm-animate)
+- [Compare OSM and Google Maps](http://lxbarth.com/compare/#17/33.81196/-117.91879)
 
 #### Extracts
 - [OSM planet extracts](http://planet.osm.org)
 - [Geofabrik region extracts](http://download.geofabrik.de/openstreetmap/)
 - [Mapzen metro extracts](https://mapzen.com/data/metro-extracts)
+- [OSM QA Tiles](http://osmlab.github.io/osm-qa-tiles/)
 
 #### QA Tools
 - [OSM Inspector](http://wiki.openstreetmap.org/wiki/OSM_Inspector) 

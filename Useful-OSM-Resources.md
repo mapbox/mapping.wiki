@@ -1,4 +1,4 @@
-This is a listing of useful tools that will give you a peek into the various aspects of the OSM world.
+The OSM ecosystem has an array of tools that you can use to extract, modify, visualize data, and contribute to!
 
 ### Mapping
 - [OSM Map features](http://wiki.openstreetmap.org/wiki/Map_Features)

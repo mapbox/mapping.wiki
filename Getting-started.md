@@ -55,7 +55,7 @@ Open the **Preferences** dialog and enable **Expert mode**.
 
 ![screen shot 2015-10-15 at 2 19 34 pm](https://cloud.githubusercontent.com/assets/353700/10509019/201ba324-7348-11e5-953f-c179e6e07ad8.png)
 
-### 5. Add user and password
+### 5. Add user and password‍
 
 Now it's time to connect to OpenStreetMap. Add the user name and password of the account you just created on OpenStreetMap to JOSM.
 

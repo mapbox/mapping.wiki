@@ -47,8 +47,7 @@ If you want JOSM to use more memory and you're using [Linux](http://wiki.openstr
 
 Once JOSM is up and running it looks like this. Go find the **Preferences** dialog, you'll need it for the next couple of steps. You can access it from under the light switch icon.
 
-![](https://s3.amazonaws.com/f.cl.ly/items/1u073X3U3E371c122f22/Screen%20Shot%202014-12-12%20at%203.23.22%20PM.png)
-
+‍‍
 ### 4. Enable expert mode
 
 Open the **Preferences** dialog and enable **Expert mode**.

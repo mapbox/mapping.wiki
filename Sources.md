@@ -41,11 +41,11 @@ The availability of high resolution satellite imagery has allowed OpenStreetMap'
 
 Read the [state of satellite imagery](http://satsummit.github.io/landscape/) from the Wold Bank for a primer on how imagery is used for various analysis.
 
-![Gifsicle show me the way](https://s3.amazonaws.com/f.cl.ly/items/2Z081j0E3R452O030o3U/smtw.gif)
+‍‍![Gifsicle show me the way](https://s3.amazonaws.com/f.cl.ly/items/2Z081j0E3R452O030o3U/smtw.gif)
 
-### Imports of third party data
+### ‍‍ of third party data
 
-There is a large volume of third party data available out there, mostly from government but also other sources. If they are licensed in a compatible way and of high enough quality, they can be used to improve the map. Imports are usually complex as they involve conflation with existing OpenStreetMap data and data cleaning. While ground survey data and satellite traced data can be added to OpenStreetMap without coordinating with other community members, imports do require a formal proposal and a community peer review. An example for imports are the New York City building and address import that we've led or the US Census Bureau [TIGER data](http://wiki.openstreetmap.org/wiki/TIGER) that has been imported in the United States. Here's an animation of the progress [importing buildings in New York City](https://www.mapbox.com/blog/nyc-buildings-openstreetmap/):
+There is a ‍large volume of third party data available out there, mostly from government but also other sources. If they are licensed in a compatible way and of high enough quality, they can be used to improve the map. Imports are usually complex as they involve conflation with existing OpenStreetMap data and data cleaning. While ground survey data and satellite traced data can be added to OpenStreetMap without coordinating with other community members, imports do require a formal proposal and a community peer review. An example for imports are the New York City building and address import that we've led or the US Census Bureau [TIGER data](http://wiki.openstreetmap.org/wiki/TIGER) that has been imported in the United States. Here's an animation of the progress [importing buildings in New York City](https://www.mapbox.com/blog/nyc-buildings-openstreetmap/):
 
 ![NYC buildings progress](https://i.imgur.com/2kl2ENl.gif)
 

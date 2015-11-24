@@ -4,9 +4,6 @@
 
 These advanced topics will allow you to take your mapping skills to the next level.
 
-**Mapping**
-- [Fixing common mapping issues](https://gist.github.com/planemad/7d22b402592a744e7335)
-
 **JOSM**
 - [JOSM shortcuts](JOSM shortcuts) for faster access to tools
 - [Saving and loading a JOSM session](https://github.com/mapbox/mapping/wiki/Saving-and-loading-a-JOSM-session)
@@ -14,5 +11,6 @@ These advanced topics will allow you to take your mapping skills to the next lev
 - [Advanced JOSM customization](https://gist.github.com/planemad/517401649204c474c906)
 
 **Reference**
-- [Advanced mapping guide WIP](Advanced mapping guide) for detailed map features
-- [Useful OSM resources](Useful OSM Resources)
+- [Advanced mapping guide [WIP]](Advanced mapping guide) for detailed map features
+- [Fixing common mapping issues [WIP]](https://gist.github.com/planemad/7d22b402592a744e7335)
+- **[Useful OSM resources](Useful OSM Resources)**

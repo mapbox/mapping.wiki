@@ -4,7 +4,7 @@
 
 These advanced topics will allow you to take your mapping skills to the next level.
 
-** Mapping**
+**Mapping**
 - [Fixing common mapping issues](https://gist.github.com/planemad/7d22b402592a744e7335)
 
 **JOSM**

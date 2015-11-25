@@ -1,5 +1,3 @@
-## Fixing common mapping issues
-
 Identifying common mistakes made by beginner mappers and knowing ow to fix them is important to improve the quality of the map. If you spot something which needs fixing, send a friendly message on the users' changeset on what was wrong and how it could be fixed. You can use this guide as a reference.
 
 | Issue | Whats wrong | How to fix it | Tips |

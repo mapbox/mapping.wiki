@@ -1,4 +1,4 @@
-The Humanitarian OpenStreetMap Team (HOT) coordinates crisis mapping responses of the OpenStreetMap community to natural and humanitarian disasters. At Mapbox we routinely participate in these responses following HOT's official [activations](http://hotosm.org/sites/default/files/HOTActivationProtocol.pdf). This document governs our engagement in these efforts.
+The Humanitarian OpenStreetMap Team (HOT) coordinates crisis mapping responses of the OpenStreetMap community to natural and humanitarian disasters. At Mapbox we routinely participate in these responses following HOT's official [activations](https://hotosm.org/sites/default/files/HOTActivationProtocol_0.pdf). This document governs our engagement in these efforts.
 
 #### Mapbox point of contact (Mapbox POC)
 
@@ -42,7 +42,7 @@ Mapbox commits to continue supporting the Humanitarian OpenStreetMap Team (HOT) 
 
 During a HOT Activation, Mapbox will, as resources allow:
 
-* **contribute to the Activation** with guidance from HOT's [Activation Protocol](http://hotosm.org/sites/default/files/HOTActivationProtocol.pdf);
+* **contribute to the Activation** with guidance from HOT's [Activation Protocol](https://hotosm.org/sites/default/files/HOTActivationProtocol_0.pdf);
 * **maintain close coordination with HOT and its partners** by providing regular updates to the Activation coordinators on Mapbox contributions;
 * **actively source and feedback information to HOT Activators**  but will follow decisions of the Activators on prioritizing areas for tracing, features to trace and, other mapping and communication activities.
  

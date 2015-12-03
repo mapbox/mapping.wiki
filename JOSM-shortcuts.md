@@ -26,7 +26,7 @@ Here is a comprehensive categorized list of shortcuts everyone should be familia
 
 #### JOSM Shortcuts
 
-*DATA*
+##### DATA
 
 ACTION | DESCRIPTION | Mac | PC
 ---- | ---- | ---- | ----
@@ -37,7 +37,7 @@ DATA UPLOAD | upload all changes in the active data layer to the OSM server | `C
 
 -----
 
-*BASIC MAP EDITING*
+#### BASIC MAP EDITING
 
 ACTION | DESCRIPTION | Mac | PC
 ---- | ---- | ---- | ----
@@ -68,7 +68,7 @@ UPDATE MULTIPOLYGON | update a multipolygon | `Cmd+Shift+B` |
 
 ----
 
-*ACCURACY & PRECISION*
+#### ACCURACY & PRECISION
 
 ACTION | DESCRIPTION | SHORTCUT
 ---- | ---- | ----
@@ -81,14 +81,14 @@ BUILDING SIZE | set building size | `Cmd+Alt+B`
 
 ----
 
-*PRESETS*
+#### PRESETS
 
 ACTION | DESCRIPTION | SHORTCUT
 ---- | ---- | ----
 SEARCH PRESETS | show preset search dialogue | `F3`
 
 
-*JOSM USER INTERFACE*
+#### USER INTERFACE
 
 ACTION | DESCRIPTION | SHORTCUT
 ---- | ---- | ----
@@ -101,7 +101,7 @@ WIREFRAME VIEW | enable/disable rendering the map as wireframe only | `Cmd+W`
 
 ----
 
-*IMAGERY*
+#### IMAGERY
 
 ACTION | DESCRIPTION | SHORTCUT
 ---- | ---- | ----
@@ -109,7 +109,7 @@ IMAGERY OFFSET | download offset for current imagery from a server | `Cmd+Alt+I`
 
 ----
 
-*CONFLICTS*
+#### CONFLICTS RESOLUTION
 
 ACTION | DESCRIPTION | SHORTCUT
 ---- | ---- | ----
@@ -118,7 +118,7 @@ RESOLVE CONFLICT | resolve a conflict | `Alt+Shift+C`
 
 ----
 
-*REVIEW/VALIDATION*
+#### REVIEW/VALIDATION
 
 ACTION | DESCRIPTION | SHORTCUT
 ---- | ---- | ----

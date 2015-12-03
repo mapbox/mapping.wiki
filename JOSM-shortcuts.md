@@ -40,7 +40,7 @@ DATA UPLOAD | upload all changes in the active data layer to the OSM server | `C
 *BASIC MAP EDITING*
 
 ACTION | DESCRIPTION | Mac | PC
----- | ---- | ----
+---- | ---- | ---- | ----
 SELECTION | select, move, scale, and rotate objects | `S`| `S`
 NODES | draw nodes | `A`| `A`
 BUILDINGS | draw building | `B`| `B`

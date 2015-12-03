@@ -28,12 +28,12 @@ Here is a comprehensive categorized list of shortcuts everyone should be familia
 
 *DATA*
 
-ACTION | DESCRIPTION | SHORTCUT
----- | ---- | ----
-OPEN | open a file | `Cmd+O`
-SAVE | save current data | `Cmd+S``
-DATA DOWNLOAD | download map data from OSM server | **Double tap spacebar**
-DATA UPLOAD | upload all changes in the active data layer to the OSM server | `Cmd+Shift+Up`
+ACTION | DESCRIPTION | MAC | PC
+---- | ---- | ---- | ----
+OPEN | open a file | `Cmd+O` |
+SAVE | save current data | `Cmd+S ` ` |
+DATA DOWNLOAD | download map data from OSM server | **Double tap spacebar** |
+DATA UPLOAD | upload all changes in the active data layer to the OSM server | `Cmd+Shift+Up` |
 
 -----
 
@@ -122,9 +122,9 @@ RESOLVE CONFLICT | resolve a conflict | `Alt+Shift+C`
 
 ACTION | DESCRIPTION | SHORTCUT
 ---- | ---- | ----
-CHANGESET MANAGER | toggle visibility of changeset manager window | `Cmd + Alt + C`
-VALIDATION WINDOW | open validation window | `Alt + Shift + V`
-VALIDATE | performs data validation | `Shift + V`
-FILTERS | filter objects and hide/disable them | `Alt + Shift + F`
-HISTORY JOSM | check history of an object | `Ctrl + H`
-HISTORY WEB | check the history of object on web | `Cmd + Shift + H`
+CHANGESET MANAGER | toggle visibility of changeset manager window | `Cmd+Alt+C`
+VALIDATION WINDOW | open validation window | `Alt+Shift+V`
+VALIDATE | performs data validation | `Shift+V`
+FILTERS | filter objects and hide/disable them | `Alt+Shift+F`
+HISTORY JOSM | check history of an object | `Ctrl+H`
+HISTORY WEB | check the history of object on web | `Cmd+Shift+H`

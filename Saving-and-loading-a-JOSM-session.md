@@ -19,3 +19,5 @@ Select the `.jos` you saved.
 ![josm_session_load2](images/loading-a-josm-session.gif)
 
 NOTE: Do not save any OSM data within your `.jos` file.  Always load new data to avoid data conflicts. 
+
+Examples of session files we use in the [/mapping repo](https://github.com/mapbox/mapping/tree/master/JOSM/sessions).

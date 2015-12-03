@@ -9,13 +9,13 @@ Load any of your preferred layers in JOSM.
 Save the JOSM session file clicking, **File > Session > Save session as ...**
 Select any layers you want loaded when you start a new JOSM session.
 
-![josm_session_save2](https://cloud.githubusercontent.com/assets/353700/10278346/3ba42c22-6b7a-11e5-8769-c7dafb902ca2.gif)
+![josm_session_save2](images/saving-a-josm-session.gif)
 
 # Loading a JOSM session
 
 To load a previously saved JOSM session, click **File > Session > Load session**.
 Select the `.jos` you saved.
 
-![josm_session_load2](https://cloud.githubusercontent.com/assets/353700/10278347/40471686-6b7a-11e5-90e8-f7ded53337ab.gif)
+![josm_session_load2](images/loading-a-josm-session.gif)
 
 NOTE: Do not save any OSM data within your `.jos` file.  Always load new data to avoid data conflicts. 

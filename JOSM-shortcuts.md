@@ -14,11 +14,11 @@ The default shortcuts on JOSM are a great way to get started, but once you are f
 
 Action | Keyboard Shortcut
 ---- | ----
-Uploading the edit | ` 
-Downloading data | Q
-Deleting data | D
+Uploading the edit | ` ` ` 
+Downloading data | `Q`
+Deleting data | `D`
 
-To access the Shortcuts Menu, go to `Preferences` on the JOSM menu bar. Within `Preferences`, click the `Options` button on the left (seventh button).
+To access the Shortcuts Menu, go to **Preferences** on the JOSM menu bar. Within **Preferences**, click **Options**  on the left (seventh button).
 
 ![Insertar imagen](https://cloud.githubusercontent.com/assets/8562256/7113851/91ed7494-e1f5-11e4-81ab-c867f164518e.png)
 
@@ -30,10 +30,10 @@ Here is a comprehensive categorized list of shortcuts everyone should be familia
 
 ACTION | DESCRIPTION | SHORTCUT
 ---- | ---- | ----
-OPEN | open a file | **COMMAND + O**
-SAVE | save current data | **COMMAND + S**
+OPEN | open a file | `Cmd+O`
+SAVE | save current data | `Cmd+S``
 DATA DOWNLOAD | download map data from OSM server | **Double tap spacebar**
-DATA UPLOAD | upload all changes in the active data layer to the OSM server | **COMMAND + SHIFT + UP ARROW**
+DATA UPLOAD | upload all changes in the active data layer to the OSM server | `Cmd+Shift+Up`
 
 -----
 
@@ -41,30 +41,30 @@ DATA UPLOAD | upload all changes in the active data layer to the OSM server | **
 
 ACTION | DESCRIPTION | SHORTCUT
 ---- | ---- | ----
-SELECTION | select, move, scale, and rotate objects | **S**
-NODES | draw nodes | **A**
-BUILDINGS | draw building | **B**
-DRAW | fast drawing mode | **SHIFT + F**
-ZOOM | zoom and move map | **Z**
-DELETE | delete nodes or ways | **COMMAND + D**
-SPLIT WAY | split a way at a selected node | **P**
-COMBINE WAY | combine several ways into one | **C**
-REVERSE WAY | reverse the direction of all selected ways | **R**
-SIMPLIFY WAY | delete unnecessary nodes from a way | **SHIFT + Y**
-ALIGN NODES IN CIRCLE | move the selected nodes into a circle | **O**
-ALIGN NODES IN LINE | move the selected nodes into a line | **L**
-MIRROR | mirror selected nodes and ways | **SHIFT + M**
-FOLLOW LINE | continues drawing a line that shares nodes with another line | **F**
-ADD NODE | add a node by adding latitude/longitude or easting/northing | **SHIFT + D**
-CREATE CIRCLE | create a circle from three selected nodes | **SHIFT + O**
-MERGE NODES | merge nodes into the oldest one | **M**
-JOIN NODE TO WAY | include a node into the nearest way segment | **J**
-MOVE NODE INTO WAY | move node into the nearest way segments and include it | **N**
-DISCONNECT NODE FROM WAY | disconnect nodes from a way they currently belong to | **ALT + J**
-UNGLUE WAYS | duplicate nodes that are used by multiple ways | **G**
-JOIN OVERLAPPING AREAS | join areas that overlap each other | **SHIFT + J**
-CREATE MULTIPOLYGON | create a multipolygon | **COMMAND + B**
-UPDATE MULTIPOLYGON | update a multipolygon | **COMMAND + SHIFT + B**
+SELECTION | select, move, scale, and rotate objects | `S`
+NODES | draw nodes | `A`
+BUILDINGS | draw building | `B`
+DRAW | fast drawing mode | `Shift + F`
+ZOOM | zoom and move map | `Z`
+DELETE | delete nodes or ways | `Cmd + D`
+SPLIT WAY | split a way at a selected node | `P`
+COMBINE WAY | combine several ways into one | `C`
+REVERSE WAY | reverse the direction of all selected ways | `R`
+SIMPLIFY WAY | delete unnecessary nodes from a way | `Shift+Y`
+ALIGN NODES IN CIRCLE | move the selected nodes into a circle | `O`
+ALIGN NODES IN LINE | move the selected nodes into a line | `L`
+MIRROR | mirror selected nodes and ways | `Shift+M`
+FOLLOW LINE | continues drawing a line that shares nodes with another line | `F`
+ADD NODE | add a node by adding latitude/longitude or easting/northing | `Shift+D`
+CREATE CIRCLE | create a circle from three selected nodes | `Shift+O`
+MERGE NODES | merge nodes into the oldest one | `M`
+JOIN NODE TO WAY | include a node into the nearest way segment | `J`
+MOVE NODE INTO WAY | move node into the nearest way segments and include it | `N`
+DISCONNECT NODE FROM WAY | disconnect nodes from a way they currently belong to | `Alt+J`
+UNGLUE WAYS | duplicate nodes that are used by multiple ways | `G`
+JOIN OVERLAPPING AREAS | join areas that overlap each other | `Shift+J`
+CREATE MULTIPOLYGON | create a multipolygon | `Cmd + B`
+UPDATE MULTIPOLYGON | update a multipolygon | `Cmd+Shift+B`
 
 ----
 
@@ -72,12 +72,12 @@ UPDATE MULTIPOLYGON | update a multipolygon | **COMMAND + SHIFT + B**
 
 ACTION | DESCRIPTION | SHORTCUT
 ---- | ---- | ----
-PARALLEL WAYS | make parallel copies of ways | **SHIFT + P**
-WAY ACCURACY | improve the accuracy of ways | **W**
-ORTHOGONALIZE SHAPE | move nodes so all angles are 90 or 180 degrees | **Q**
-DISTRIBUTE NODES | distribute the selected nodes to equal distances along a line | **SHIFT + B**
-EXTRUSION | create areas | **X**
-BUILDING SIZE | set building size | **COMMAND + ALT + B**
+PARALLEL WAYS | make parallel copies of ways | `Shift+P`
+WAY ACCURACY | improve the accuracy of ways | `W`
+ORTHOGONALIZE SHAPE | move nodes so all angles are 90 or 180 degrees | `Q`
+DISTRIBUTE NODES | distribute the selected nodes to equal distances along a line | `Shift+B`
+EXTRUSION | create areas | `X`
+BUILDING SIZE | set building size | `Cmd+Alt+B`
 
 ----
 
@@ -85,19 +85,19 @@ BUILDING SIZE | set building size | **COMMAND + ALT + B**
 
 ACTION | DESCRIPTION | SHORTCUT
 ---- | ---- | ----
-SEARCH PRESETS | show preset search dialogue | **F3**
+SEARCH PRESETS | show preset search dialogue | `F3`
 
 
 *JOSM USER INTERFACE*
 
 ACTION | DESCRIPTION | SHORTCUT
 ---- | ---- | ----
-PREFERENCES | open a preferences dialogue for global settings | **COMMAND + ,**
-LAYERS WINDOW | open a list of all loaded layers | **ALT + SHIFT + L**
-TAGS/MEMBERSHP WINDOW | open tags window for selected objects | **ALT + SHIFT + P**
-SELECTION WINDOW | open a selection list window | **ALT + SHIFT + T**
-RELATIONS WINDOW | open a list of all relations | **ALT + SHIFT + R**
-WIREFRAME VIEW | enable/disable rendering the map as wireframe only | **COMMAND + W**
+PREFERENCES | open a preferences dialogue for global settings | `Cmd + ,`
+LAYERS WINDOW | open a list of all loaded layers | `Alt+Shift+L`
+TAGS/MEMBERSHP WINDOW | open tags window for selected objects | `Alt+Shift+P`
+SELECTION WINDOW | open a selection list window | `Alt+Shift+T`
+RELATIONS WINDOW | open a list of all relations | `Alt+Shift+R`
+WIREFRAME VIEW | enable/disable rendering the map as wireframe only | `Cmd+W`
 
 ----
 
@@ -105,7 +105,7 @@ WIREFRAME VIEW | enable/disable rendering the map as wireframe only | **COMMAND 
 
 ACTION | DESCRIPTION | SHORTCUT
 ---- | ---- | ----
-IMAGERY OFFSET | download offset for current imagery from a server | **COMMAND + ALT + I** 
+IMAGERY OFFSET | download offset for current imagery from a server | `Cmd+Alt+I` 
 
 ----
 
@@ -113,8 +113,8 @@ IMAGERY OFFSET | download offset for current imagery from a server | **COMMAND +
 
 ACTION | DESCRIPTION | SHORTCUT
 ---- | ---- | ----
-CHECK AUTHOR | open list of people working on a selected object | **ALT + SHIFT + A**
-RESOLVE CONFLICT | resolve a conflict | **ALT + SHIFT + C**
+CHECK AUTHOR | open list of people working on a selected object | `Alt+Shift+A`
+RESOLVE CONFLICT | resolve a conflict | `Alt+Shift+C`
 
 ----
 
@@ -122,9 +122,9 @@ RESOLVE CONFLICT | resolve a conflict | **ALT + SHIFT + C**
 
 ACTION | DESCRIPTION | SHORTCUT
 ---- | ---- | ----
-CHANGESET MANAGER | toggle visibility of changeset manager window | **COMMAND + ALT + C**
-VALIDATION WINDOW | open validation window | **ALT + SHIFT + V**
-VALIDATE | performs data validation | **SHIFT + V**
-FILTERS | filter objects and hide/disable them | **ALT + SHIFT + F**
-HISTORY JOSM | check history of an object | **CONTROL + H**
-HISTORY WEB | check the history of object on web | **COMMAND + SHIFT + H**
+CHANGESET MANAGER | toggle visibility of changeset manager window | `Cmd + Alt + C`
+VALIDATION WINDOW | open validation window | `Alt + Shift + V`
+VALIDATE | performs data validation | `Shift + V`
+FILTERS | filter objects and hide/disable them | `Alt + Shift + F`
+HISTORY JOSM | check history of an object | `Ctrl + H`
+HISTORY WEB | check the history of object on web | `Cmd + Shift + H`

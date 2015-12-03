@@ -31,7 +31,7 @@ Here is a comprehensive categorized list of shortcuts everyone should be familia
 ACTION | DESCRIPTION | Mac | PC
 ---- | ---- | ---- | ----
 OPEN | open a file | `Cmd+O` |
-SAVE | save current data | `Cmd+S ` ` |
+SAVE | save current data | `Cmd+S` |
 DATA DOWNLOAD | download map data from OSM server | `Cmd+Shift+Down` |
 DATA UPLOAD | upload all changes in the active data layer to the OSM server | `Cmd+Shift+Up` |
 

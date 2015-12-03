@@ -28,43 +28,43 @@ Here is a comprehensive categorized list of shortcuts everyone should be familia
 
 *DATA*
 
-ACTION | DESCRIPTION | MAC | PC
+ACTION | DESCRIPTION | Mac | PC
 ---- | ---- | ---- | ----
 OPEN | open a file | `Cmd+O` |
 SAVE | save current data | `Cmd+S ` ` |
-DATA DOWNLOAD | download map data from OSM server | **Double tap spacebar** |
+DATA DOWNLOAD | download map data from OSM server | `Cmd+Shift+Down` |
 DATA UPLOAD | upload all changes in the active data layer to the OSM server | `Cmd+Shift+Up` |
 
 -----
 
 *BASIC MAP EDITING*
 
-ACTION | DESCRIPTION | SHORTCUT
+ACTION | DESCRIPTION | Mac | PC
 ---- | ---- | ----
-SELECTION | select, move, scale, and rotate objects | `S`
-NODES | draw nodes | `A`
-BUILDINGS | draw building | `B`
-DRAW | fast drawing mode | `Shift + F`
-ZOOM | zoom and move map | `Z`
+SELECTION | select, move, scale, and rotate objects | `S`| `S`
+NODES | draw nodes | `A`| `A`
+BUILDINGS | draw building | `B`| `B`
+DRAW | fast drawing mode | `Shift + F` |
+ZOOM | zoom and move map | `Z`| `Z` 
 DELETE | delete nodes or ways | `Cmd + D`
-SPLIT WAY | split a way at a selected node | `P`
-COMBINE WAY | combine several ways into one | `C`
-REVERSE WAY | reverse the direction of all selected ways | `R`
+SPLIT WAY | split a way at a selected node | `P`| `P`
+COMBINE WAY | combine several ways into one | `C`| `C`
+REVERSE WAY | reverse the direction of all selected ways | `R`| `R`
 SIMPLIFY WAY | delete unnecessary nodes from a way | `Shift+Y`
-ALIGN NODES IN CIRCLE | move the selected nodes into a circle | `O`
-ALIGN NODES IN LINE | move the selected nodes into a line | `L`
-MIRROR | mirror selected nodes and ways | `Shift+M`
-FOLLOW LINE | continues drawing a line that shares nodes with another line | `F`
-ADD NODE | add a node by adding latitude/longitude or easting/northing | `Shift+D`
-CREATE CIRCLE | create a circle from three selected nodes | `Shift+O`
-MERGE NODES | merge nodes into the oldest one | `M`
-JOIN NODE TO WAY | include a node into the nearest way segment | `J`
-MOVE NODE INTO WAY | move node into the nearest way segments and include it | `N`
-DISCONNECT NODE FROM WAY | disconnect nodes from a way they currently belong to | `Alt+J`
-UNGLUE WAYS | duplicate nodes that are used by multiple ways | `G`
-JOIN OVERLAPPING AREAS | join areas that overlap each other | `Shift+J`
-CREATE MULTIPOLYGON | create a multipolygon | `Cmd + B`
-UPDATE MULTIPOLYGON | update a multipolygon | `Cmd+Shift+B`
+ALIGN NODES IN CIRCLE | move the selected nodes into a circle | `O`| `O`
+ALIGN NODES IN LINE | move the selected nodes into a line | `L`| `L`
+MIRROR | mirror selected nodes and ways | `Shift+M` |
+FOLLOW LINE | continues drawing a line that shares nodes with another line | `F`| `F`
+ADD NODE | add a node by adding latitude/longitude or easting/northing | `Shift+D` |
+CREATE CIRCLE | create a circle from three selected nodes | `Shift+O` |
+MERGE NODES | merge nodes into the oldest one | `M`| `M`
+JOIN NODE TO WAY | include a node into the nearest way segment | `J`| `J`
+MOVE NODE INTO WAY | move node into the nearest way segments and include it | `N`| `N`
+DISCONNECT NODE FROM WAY | disconnect nodes from a way they currently belong to | `Alt+J` |
+UNGLUE WAYS | duplicate nodes that are used by multiple ways | `G`| `G`
+JOIN OVERLAPPING AREAS | join areas that overlap each other | `Shift+J` |
+CREATE MULTIPOLYGON | create a multipolygon | `Cmd + B` |
+UPDATE MULTIPOLYGON | update a multipolygon | `Cmd+Shift+B` |
 
 ----
 

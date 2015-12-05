@@ -28,7 +28,7 @@ Here is a comprehensive categorized list of shortcuts everyone should be familia
 
 ##### DATA
 
-ACTION | DESCRIPTION | Mac | PC
+ACTION | DESCRIPTION | Mac | Win/Linux
 ---- | ---- | ---- | ----
 OPEN | open a file | `Cmd+O` |
 SAVE | save current data | `Cmd+S` |
@@ -39,7 +39,7 @@ DATA UPLOAD | upload all changes in the active data layer to the OSM server | `C
 
 #### BASIC MAP EDITING
 
-ACTION | DESCRIPTION | Mac | PC
+ACTION | DESCRIPTION | Mac | Win/Linux
 ---- | ---- | ---- | ----
 SELECTION | select, move, scale, and rotate objects | `S`| `S`
 NODES | draw nodes | `A`| `A`

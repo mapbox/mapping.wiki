@@ -25,7 +25,7 @@ Here is an overview of the most important finalized mapping initiatives:
 - Japan Road Alignment: Dec 15 - [Ticket](https://github.com/mapbox/mapping/issues/120), [OSM Diary](http://www.openstreetmap.org/user/nikhilprabhakar/diary/37260)
 - Add missing trail data detected with RunKeeper traces: Aug 15 - [Blog](https://www.mapbox.com/blog/updating-map-runkeeper/)
 - Add missing trail data detected with Strava traces: Aug 15 - [Ticket](https://github.com/mapbox/mapping/issues/113), [OSM Wiki](http://wiki.openstreetmap.org/wiki/Strava)
-- Map completion of road network and buildings around Tirumala, India: Jul 15 - [Tasking Manger](http://tasks.openstreetmap.in/project/27)
+- Map completion of road network and buildings around Tirumala, India: Aug 15 - [Tasking Manger](http://tasks.openstreetmap.in/project/27)
 - Map completion of road network around Puducherry, India: Jul 15 - [Tasking Manger](http://tasks.openstreetmap.in/project/20)
 - Map completion and fixing work around Mysore, India: Jul 15 - [Tasking Manger](http://tasks.openstreetmap.in/project/14)
 - Map completion of road network around Agra, India: Jun 15 - [Tasking Manger](http://tasks.openstreetmap.in/project/2)

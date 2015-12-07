@@ -16,3 +16,29 @@ You can use the area extrude tool (x), to quickly add details to the outlines by
 **Individual parking spaces**
 Draw a box enclosing the parking spaces and use the [terracer plugin](http://wiki.openstreetmap.org/wiki/JOSM/Plugins/Terracer) to create a grid. Replace the default `building=yes` tag with `amenity=parking_space`. If you created adjacent grids, you would want to use the validator to automatically merge the overlapping nodes.
 ![untitled](https://cloud.githubusercontent.com/assets/126868/9601159/7ae06fd6-50bd-11e5-85ac-4fc3d00d7fbb.gif)
+
+### Tagging driveway through a building
+
+![screen shot 2015-05-28 at 12 40 31 pm](https://cloud.githubusercontent.com/assets/10308123/7854419/f19e7898-0536-11e5-8e57-ffa455325588.png)
+
+Relevant tagging option for building would be 
+
+ `building=roof` and `layer=1`  
+
+Highway road under the roof tagging options
+
+```
+covered=yes
+highway=footway
+highway=residential
+highway=service
+```
+
+### Tagging stadium tracks
+
+![image](https://cloud.githubusercontent.com/assets/369696/7835918/184508f2-0485-11e5-8378-b7b405c7c843.png)
+
+Relevant tagging option for Stadium would be 
+
+- trace centerline of track  as line (`leisure=track;area=no`)
+- connect centerlines with surrounding foot paths or streets where possible

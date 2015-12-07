@@ -39,4 +39,4 @@ For ways to fix errors, visit the [Fixing Common Mapping Issues page](https://gi
 
 ## See also
 * [JOSM Validator](http://wiki.openstreetmap.org/wiki/JOSM/Validator)
-# [LearnOSM Reviewing Data)[http://learnosm.org/en/coordination/review/#data-validation)
+* [LearnOSM Reviewing Data](http://learnosm.org/en/coordination/review/#data-validation)

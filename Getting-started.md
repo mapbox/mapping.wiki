@@ -20,7 +20,7 @@ It is useful to include:
 
 Here is a good example:
 
-‍‍![](https://s3.amazonaws.com/f.cl.ly/items/0h1C3r251C081I0n2t3x/Screen%20Shot%202014-12-12%20at%205.11.43%20PM.png)
+‍‍![profile-description](images/osm-profile-description-example.png)
 ‍
 ## Installing JOSM
 

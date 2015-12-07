@@ -28,8 +28,9 @@ Here is an overview of the most important finalized mapping initiatives:
 - [MAPPING] Sahel tracing: Apr 12 - [Blog](https://www.mapbox.com/blog/tracing-openstreetmap-sahel/)
 - [MAPPING] Map Ayacucho, Peru with on the ground surveys and aerial mapping techniques: Oct 14 - [Blog](https://www.mapbox.com/blog/ayacucho-on-openstreetmap/)
 - [MAPPING] Map completion and fixing work in [Ahmedabad, India](http://www.openstreetmap.org/#map=12/23.0142/72.6062)
-- [Mapping] Map completion and fixing work around [Mysore, India](http://www.openstreetmap.org/#map=13/12.3096/76.6613)
-- [Mapping] Add missing trail data detected with RunKeeper traces: Aug 15 - [Blog](https://www.mapbox.com/blog/updating-map-runkeeper/)
+- [MAPPING] Map completion and fixing work around [Mysore, India](http://www.openstreetmap.org/#map=13/12.3096/76.6613)
+- [MAPPING] Add missing trail data detected with RunKeeper traces: Aug 15 - [Blog](https://www.mapbox.com/blog/updating-map-runkeeper/)
+- [MAPPING] Add missing trail data detected with Strava traces: Aug 15 - [Ticket](https://github.com/mapbox/mapping/issues/113), [OSM Wiki](http://wiki.openstreetmap.org/wiki/Strava)
 
 ##### US
 - [MAPPING] Adding San Francisco Buildings on OpenStreetMap: Jun 14 - [Blog](https://www.mapbox.com/blog/san-francisco-buildings/)

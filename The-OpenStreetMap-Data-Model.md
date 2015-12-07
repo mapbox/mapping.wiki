@@ -52,7 +52,8 @@ The type of relation that you'll probably deal most with describes an area with 
 
 Your OpenStreetMap editor will take care of creating multipolygons for you so don't worry if this seems dense for now. If you need to fix a multipolygon, this is a good section to come back and review.
 
-![Multipolygon building, show how there are no tags on the nodes and ways, but on the relation](https://s3.amazonaws.com/f.cl.ly/items/3G292J2S2D310i0t0Q13/multipolygon.gif)
+
+![multipolygon](images/multipolygon.gif)
 
 ### Further reading
 

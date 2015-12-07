@@ -32,8 +32,8 @@ Here is an overview of the most important finalized mapping initiatives:
 - [Add missing trail data detected with RunKeeper traces](https://www.mapbox.com/blog/updating-map-runkeeper/)
 
 ##### US
-- [Adding San Francisco Buildings on OpenStreetMap](https://www.mapbox.com/blog/san-francisco-buildings/)
-- [Updating OpenStreetMap with the TIGER 2014 US road data](https://github.com/mapbox/mapping/issues/100)
+- [MAPPING] Adding San Francisco Buildings on OpenStreetMap: Jun 14 - [Blog](https://www.mapbox.com/blog/san-francisco-buildings/)
+- [MAPPING] Updating OpenStreetMap with the TIGER 2014 US road data: - [Ticket](https://github.com/mapbox/mapping/issues/100), [Blog](https://www.mapbox.com/blog/introducing-to-fix/)
 
 ##### Disaster response
 * [HOT] Mapping and validation in Nepal Earthquake response: Apr 15 - [Blog](https://www.mapbox.com/blog/nepal-earthquake-animation/),[OSM Wiki](http://wiki.openstreetmap.org/wiki/2015_Nepal_earthquake)

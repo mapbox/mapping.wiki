@@ -19,8 +19,7 @@ It is useful to include:
 *(format in [Markdown]( http://en.wikipedia.org/wiki/Markdown))*
 
 Here is a good example:
-
-‍‍![profile-description](images/osm-profile-description-example.png)
+![osm-profile-description-example](images/osm-profile-description-example)
 ‍
 ## Installing JOSM
 

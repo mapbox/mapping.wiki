@@ -37,8 +37,9 @@ Here is an overview of the most important finalized mapping initiatives:
 - Updating OpenStreetMap with the TIGER 2014 US road data: Sept 15 - [Ticket](https://github.com/mapbox/mapping/issues/100), [Blog](https://www.mapbox.com/blog/introducing-to-fix/), [OSM Wiki](http://wiki.openstreetmap.org/wiki/TIGER_fixup)
 
 ##### Disaster response
-* Mapping and validation in Nepal Earthquake response: Apr 15 - [Blog](https://www.mapbox.com/blog/nepal-earthquake-animation/),[OSM Wiki](http://wiki.openstreetmap.org/wiki/2015_Nepal_earthquake)
-* Mapping and validation in Salgar Landslide response: Jun 15 - [Ticket](https://github.com/mapbox/mapping/issues/99), [OSM Wiki](http://wiki.openstreetmap.org/wiki/2015_Salgar_Colombia_landslide)
-* Mapping for HOT Activation during Myanmar floods: Aug 15 - [Ticket](https://github.com/mapbox/mapping/issues/112)
-* Mapping for HOT Activation during Hurricane Patricia: Oct 15 - [Ticket](https://github.com/mapbox/mapping/issues/131),[Blog](https://www.mapbox.com/blog/mapping-mexico/),[OSM Wiki](http://wiki.openstreetmap.org/wiki/2015_Hurricane_Patricia)
 * Mapping for HOT Activation during Afghan Earthquake: Oct 15 - [Ticket](https://github.com/mapbox/mapping/issues/132), [OSM Wiki](http://wiki.openstreetmap.org/wiki/2015_Eastern_Afghanistan_Earthquake)
+* Mapping for HOT Activation during Hurricane Patricia: Oct 15 - [Ticket](https://github.com/mapbox/mapping/issues/131),[Blog](https://www.mapbox.com/blog/mapping-mexico/),[OSM Wiki](http://wiki.openstreetmap.org/wiki/2015_Hurricane_Patricia)
+* Mapping for HOT Activation during Myanmar floods: Aug 15 - [Ticket](https://github.com/mapbox/mapping/issues/112)
+* Mapping and validation in Salgar Landslide response: Jun 15 - [Ticket](https://github.com/mapbox/mapping/issues/99), [OSM Wiki](http://wiki.openstreetmap.org/wiki/2015_Salgar_Colombia_landslide)
+* Mapping and validation in Nepal Earthquake response: Apr 15 - [Blog](https://www.mapbox.com/blog/nepal-earthquake-animation/),[OSM Wiki](http://wiki.openstreetmap.org/wiki/2015_Nepal_earthquake)
+

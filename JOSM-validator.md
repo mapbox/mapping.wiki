@@ -7,7 +7,7 @@ After every editing session, always run the **Validator** to ensure that you don
 it tests all errors.  If you are focused on editing specific features, select only the errors you want tested.
 * Got to **Preferences > Data Validator**.
 
-![validator settings](images/validator_setting.gif)
+![validator settings](images/validator_settings.gif)
 
 ## Using the Validator tool
 
@@ -35,9 +35,7 @@ they can be ignored.
 
 For a list of errors detected by the **Validator** tool, check 
 [JOSM's Validator preferences page](https://josm.openstreetmap.de/wiki/Help/Preferences/Validator).
-
-For some ways to fix some errors, visit the [Fixing Common Mapping Issues page](https://github.com/mapbox/mapping/wiki/Fixing-Common-Mapping-issues)
-
+For ways to fix errors, visit the [Fixing Common Mapping Issues page](https://github.com/mapbox/mapping/wiki/Fixing-Common-Mapping-issues)
 
 ## See also
 * [JOSM Validator](http://wiki.openstreetmap.org/wiki/JOSM/Validator)

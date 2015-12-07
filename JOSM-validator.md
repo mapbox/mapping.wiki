@@ -7,7 +7,7 @@ After every editing session, always run the **Validator** to ensure that you don
 it tests all errors.  If you are focused on editing specific features, select only the errors you want tested.
 * Got to **Preferences > Data Validator**.
 
-![validator settings]images/validator_setting.gif)
+![validator settings](images/validator_setting.gif)
 
 ## Using the Validator tool
 
@@ -16,7 +16,7 @@ press `Shift+V`. If no data is selected, the Validator will run the test to all 
 * A **Validation errors** layer will be added to your **Layers** to highlight features with errors.
 * The **Validation Results** panel will display all the detected errors.  Select any of the detected errors to fix.
 
-![using validator]images/validator_using.gif)
+![using validator](images/validator_using.gif)
 
 The **Validation Results** have several buttons activated to navigate and fix errors:
 * **Select** – Select the objects of the selected error.

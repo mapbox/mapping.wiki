@@ -6,6 +6,8 @@
 ತೆಗೆದು ಮ್ಯಾಪ್ ‍ಸಂಪಾದಿಸಬಹುದು. 
 
 
+![satellite-tracing](images/satellite-tracing.gif)
+
 ### ವೇಗವಾಗಿ ಮ್ಯಾಪ್ ಮಾಡಲು ಮಾರ್ಗದರ್ಶನಗಳು 
 ಈ ಮಾರ್ಗದರ್ಶನಗಳು ಹೊಸಬ ಹಾಗೂ ಅನುಭವ ಹೊಂದಿರುವ ಮ್ಯಾಪ‌ರ್‌ಗಳಿಗೆ ನೆರವಾಗುವಂತೆ ರಚಿಸಲಾಗಿದೆ.
 * ‍[ಕನ್ನಡ ಮ್ಯಾಪಿಂಗ್ ಪ್ರಾರಂಭಿಸಲು](https://github.com/mapbox/mapping/wiki/Getting-Started-Kannada)

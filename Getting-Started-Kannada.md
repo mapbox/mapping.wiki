@@ -17,7 +17,7 @@
 
 ಇದೊಂದು ಉತ್ತಮವಾದ ಉದಾಹರಣೆ: 
 
-![](https://s3.amazonaws.com/f.cl.ly/items/0h1C3r251C081I0n2t3x/Screen%20Shot%202014-12-12%20at%205.11.43%20PM.png)
+![osm-profile-description-example](images/osm-profile-description-example.png)
 
 
 ### ಜೆಒಎಸ್ಎಮ್ ಅನುಸ್ಥಾಪನೆ 
@@ -44,31 +44,36 @@
 
 ಜೆಒಎಸ್ಎಮ್ ಕ್ಲಿಕ್ಕಿಸಿದಾಗ ಮೊದಲನೆ ಬಾರಿ ಕೆಳಗಿನಂತೆ ಕಾಣುತ್ತದೆ ಹಾಗೂ **Preferences** ಅನ್ನು ಕ್ಲಿಕ್ ಮಾಡಿ‍
  
-![](https://s3.amazonaws.com/f.cl.ly/items/1u073X3U3E371c122f22/Screen%20Shot%202014-12-12%20at%203.23.22%20PM.png)‍
+
+![josm-preferences](images/josm-preferences.png)
+
 
 ##### 4. ಎಕ್ಸ್‌ಪರ್ಟ್  ಮೋಡ್ ಅಧಿಕರಿಸಿ
 **Preferences** ಅನ್ನು ಕ್ಲಿಕ್ ಮಾಡಿ,  ಎಕ್ಸ್‌ಪರ್ಟ್  ಮೋಡ್ ಅಧಿಕರಿಸಿ. 
 
-![screen shot 2015-10-15 at 2 19 34 pm](https://cloud.githubusercontent.com/assets/353700/10509019/201ba324-7348-11e5-953f-c179e6e07ad8.png)‍
+
+![check-expert-mode](images/check-expert-mode.png)
+
 
 
 ##### 5. ‍ನಿಮ್ಮ ಬಳಕೆದಾರ ಹೆಸರು ಹಾಗೂ ಗುಪ್ತಪದವನ್ನು ಹಾಕಿ
  ‍ನಿಮ್ಮ ಬಳಕೆದಾರ ಹೆಸರು ಹಾಗೂ ಗುಪ್ತಪದವನ್ನು ಹಾಕಿ ನಿಮ್ಮ ಓಪನ್ ಸ್ಟ್ರೀಟ್ ಮ್ಯಾಪ್ ಖಾತೆಗೆ ಜೋಡಿಸಿ.
  
-![screen shot 2015-10-15 at 2 18 50 pm](https://cloud.githubusercontent.com/assets/353700/10509020/201cab02-7348-11e5-97c5-69fb726d11a9.png)
-‍
+![set-osm-username-and-password](images/set-osm-username-and-password.png)
 ಈಗ ನೀವು ಓಪನ್ ಸ್ಟ್ರೀಟ್ ಮ್ಯಾಪಿಂದ ಡಾಟವನ್ನು ನಿಮ್ಮ ಕಂಪ್ಯೂಟರ್ ಗೆ ಹಸಿರು‍ಬಣ್ದದ ಕೆಳಗೆ ಮುಖ ಮಾಡಿರುವ ಬಾಣದ ಬಟನ್ ಹೊತ್ತಿ  ಪಡೆದುಕೊಳ್ಳಬಹುದು.
 
-![](https://s3.amazonaws.com/f.cl.ly/items/1o2A3Y383P1d2Z0c283d/josm.gif)
 
+![download-data](images/download-data.gif)
 
 ##### 6. ‍ರಿಮೋಟ್ ಕಂಟ್ರೋಲ್ ಅಧಿಕರಿಸಿ 
 ‍ ‍ರಿಮೋಟ್ ಕಂಟ್ರೋಲ್ ಅಧಿಕರಿಸುವುದರಿಂದ ನೀವು ನಿಮ್ಮ ಓಪನ್ ಸ್ಟ್ರೀಟ್ ‍ಮ್ಯಾಪಿಂದ ನೇರವಾಗಿ   ಜೆಒಎಸ್ಎಮ್ ಸಂಪಾದಕೀಯವನ್ನು ‍ತೆಗೆಯಬಹುದು. 
 
-![screen shot 2015-10-15 at 2 14 07 pm](https://cloud.githubusercontent.com/assets/353700/10508886/5ff266a0-7347-11e5-9b9a-0cda2bbcf05c.png)
+![enable-remote-control](images/enable-remote-control.png)
+
 
 
 ‍ಹಾಗೇ **Download objects to a new layer** ಅಧಿಕರಿಸಿ. ಅದರಿಂದ ಓಪನ್ ಸ್ಟ್ರೀಟ್ ಮ್ಯಾಪಿಂದ ನೀವು ಡಾಟವನ್ನು ಪಡೆದುಕೊಳ್ಳಬಹುದು.
 
 
-![](https://s3.amazonaws.com/f.cl.ly/items/3R0Q3Y3W1b0h3j0k242e/josm.gif)
+
+![retrieve-data](images/retrieve-data.gif)

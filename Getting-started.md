@@ -68,7 +68,7 @@ Now you should be able to retrieve data from OpenStreetMap by clicking on the bu
 
 Remote control allows you to launch JOSM directly from the map on OpenStreetMap.org. To enable Remote Control, check this box in the settings:
 ‍‍‍
-![enable-remote-control-and-download-as-new-layer](images/enable-remote-control-and-download-as-new-layer.png)
+![enable-remote-control](images/enable-remote-control.png)
 
 Also check the **‍** option. Now you should be able to retrieve data directly starting on OpenStreetMap.org like this:
 

@@ -36,8 +36,7 @@ Nodes are usually just the items that define a way. But nodes sitting on a way c
 
 Before we hop to the third element next to nodes and ways - relations, let's look at tags. You've seen them now already a couple of times in the examples above, like in this café node:
 
-![](https://s3.amazonaws.com/f.cl.ly/items/3h0O2m3Y2c120h1M3p0h/Screen%20Shot%202014-12-16%20at%204.01.44%20PM.png)
-
+![osm-tag](images/osm-tag.png)
 
 Any point type feature is a node. Whether the node designates a café, a school, a fire hydrant, a tree, a park, a mountainpeak is entirely up to how the node is tagged. Any line type feature is a way. Whether the way is a road, a building, a lake, a railway, a cycleway is again, defined by how it is tagged.
 
@@ -47,7 +46,7 @@ Tags can be on any element: on nodes, ways and relations.
 
 Relations are used to organize multiple nodes or ways into a larger whole. Take here for instance the bus route 23 running through 3 different ways.
 
-![bus route](https://s3.amazonaws.com/f.cl.ly/items/2J0m3p1O0W1o1o2P3n0O/relations.gif)
+![relations](images/relations.gif)
 
 The type of relation that you'll probably deal most with describes an area with punched out holes - a so called *multipolygon*.  Here is an example of a multipolygon building with a yard. It consists of 2 ways with each multiple nodes. One way describes the *outer* wall of the building, the other one the *inner* wall. The ways are part of a relation of the type `type=multipolygon`, the outer way has the role `outer` and the and the inner way has the role `inner`. Note: the `building=yes` tag is on the relation (not on the way).
 

@@ -58,18 +58,18 @@ Open the **Preferences** dialog and enable **Expert mode**.
 
 Now it's time to connect to OpenStreetMap. Add the user name and password of the account you just created on OpenStreetMap to JOSM.
 
-![screen shot 2015-10-15 at 2 18 50 pm](https://cloud.githubusercontent.com/assets/353700/10509020/201cab02-7348-11e5-97c5-69fb726d11a9.png)
+![set-osm-username-and-password](images/set-osm-username-and-password.png)
 
 Now you should be able to retrieve data from OpenStreetMap by clicking on the button with the green down error in the top left:
 
-![](https://s3.amazonaws.com/f.cl.ly/items/1o2A3Y383P1d2Z0c283d/josm.gif)
+![download-data](images/download-data.gif)
 
 ### 6. Enable Remote Control‍
 
 Remote control allows you to launch JOSM directly from the map on OpenStreetMap.org. To enable Remote Control, check this box in the settings:
 ‍‍‍
-![screen shot 2015-10-15 at 2 14 07 pm](https://cloud.githubusercontent.com/assets/353700/10508886/5ff266a0-7347-11e5-9b9a-0cda2bbcf05c.png)
+![enable-remote-control-and-download-as-new-layer](images/enable-remote-control-and-download-as-new-layer.png)
 
 Also check the **‍** option. Now you should be able to retrieve data directly starting on OpenStreetMap.org like this:
 
-![](https://s3.amazonaws.com/f.cl.ly/items/3R0Q3Y3W1b0h3j0k242e/josm.gif)
+![retrieve-data](images/retrieve-data.gif)

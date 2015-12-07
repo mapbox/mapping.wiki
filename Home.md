@@ -22,14 +22,14 @@ We are always interested in how we can make our work better and collaborate with
 Here is an overview of the most important finalized mapping initiatives:
 
 ##### Global
-- [Over 1 Million buildings and addresses imported to OpenStreetMap](https://www.mapbox.com/blog/nyc-buildings-openstreetmap/)
-- Adding Russian translations to major non-Russian place names - [contact](https://www.openstreetmap.org/user/andygol)
+- [IMPORT] Over 1 Million buildings and addresses imported to OpenStreetMap: Aug 14 - [Blog](https://www.mapbox.com/blog/nyc-buildings-openstreetmap/)
+- [TRANSLATION] Adding Russian translations to major non-Russian place names - [contact](https://www.openstreetmap.org/user/andygol)
 - [MAPPING] Tracing efforts in select Brazilian cities: Mar 15 - [Blog](https://www.mapbox.com/blog/osm-contributors-surge/)
 - [MAPPING] Sahel tracing: Apr 12 - [Blog](https://www.mapbox.com/blog/tracing-openstreetmap-sahel/)
 - [MAPPING] Map Ayacucho, Peru with on the ground surveys and aerial mapping techniques: Oct 14 - [Blog](https://www.mapbox.com/blog/ayacucho-on-openstreetmap/)
-- Map completion and fixing work in [Ahmedabad, India](http://www.openstreetmap.org/#map=12/23.0142/72.6062)
-- Map completion and fixing work around [Mysore, India](http://www.openstreetmap.org/#map=13/12.3096/76.6613)
-- [Add missing trail data detected with RunKeeper traces](https://www.mapbox.com/blog/updating-map-runkeeper/)
+- [MAPPING] Map completion and fixing work in [Ahmedabad, India](http://www.openstreetmap.org/#map=12/23.0142/72.6062)
+- [Mapping] Map completion and fixing work around [Mysore, India](http://www.openstreetmap.org/#map=13/12.3096/76.6613)
+- [Mapping] Add missing trail data detected with RunKeeper traces: Aug 15 - [Blog](https://www.mapbox.com/blog/updating-map-runkeeper/)
 
 ##### US
 - [MAPPING] Adding San Francisco Buildings on OpenStreetMap: Jun 14 - [Blog](https://www.mapbox.com/blog/san-francisco-buildings/)

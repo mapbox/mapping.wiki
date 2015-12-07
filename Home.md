@@ -22,6 +22,7 @@ We are always interested in how we can make our work better and collaborate with
 Here is an overview of the most important finalized mapping initiatives:
 
 ##### Global
+- Japan Road Alignment: Dec 15 - [Ticket](https://github.com/mapbox/mapping/issues/120), [OSM Diary](http://www.openstreetmap.org/user/nikhilprabhakar/diary/37260)
 - Add missing trail data detected with RunKeeper traces: Aug 15 - [Blog](https://www.mapbox.com/blog/updating-map-runkeeper/)
 - Add missing trail data detected with Strava traces: Aug 15 - [Ticket](https://github.com/mapbox/mapping/issues/113), [OSM Wiki](http://wiki.openstreetmap.org/wiki/Strava)
 - Map completion and fixing work in [Ahmedabad, India](http://www.openstreetmap.org/#map=12/23.0142/72.6062)

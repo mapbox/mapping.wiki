@@ -27,7 +27,7 @@ Here is an overview of the most important finalized mapping initiatives:
 - Add missing trail data detected with Strava traces: Aug 15 - [Ticket](https://github.com/mapbox/mapping/issues/113), [OSM Wiki](http://wiki.openstreetmap.org/wiki/Strava)
 - Map completion and fixing work in [Ahmedabad, India](http://www.openstreetmap.org/#map=12/23.0142/72.6062)
 - Map completion and fixing work around Mysore, India: Jul 15 - [Tasking Manger](http://tasks.openstreetmap.in/project/14)
-- Map completion of Road network around Agra, India: Jun 15 - [Tasking Manger](http://tasks.openstreetmap.in/project/2)
+- Map completion of road network around Agra, India: Jun 15 - [Tasking Manger](http://tasks.openstreetmap.in/project/2)
 - Tracing efforts in select Brazilian cities: Mar 15 - [Blog](https://www.mapbox.com/blog/osm-contributors-surge/)
 - Map Ayacucho, Peru with on the ground surveys and aerial mapping techniques: Oct 14 - [Blog](https://www.mapbox.com/blog/ayacucho-on-openstreetmap/)
 - Over 1 Million buildings and addresses imported to OpenStreetMap: Aug 14 - [Blog](https://www.mapbox.com/blog/nyc-buildings-openstreetmap/)

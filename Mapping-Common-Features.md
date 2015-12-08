@@ -16,7 +16,7 @@ Roads are some of the most significant features we map. While roads are easy to 
 
 ### Tracing roads
 
-Tracing a road is simple. Use the Draw (`a`) tool in JOSM or the Line tool in iD and draw the road following its course. The trick is to use the right amount of nodes to describe a way. Too few make the road appear very jagged. Too many are unnecessary data and make the road hard to edit later.
+Tracing a road is simple. Use the **Draw** (`A`) tool in JOSM or the **Line** tool in iD and draw the road following its course. The trick is to use the right amount of nodes to describe a way. Too few make the road appear very jagged. Too many are unnecessary data and make the road hard to edit later.
 
 Look at the picture below, the first example was traced with too few nodes, it is too jagged; the second example was traced with too many nodes adding redundant information; the last one is traced right:
 
@@ -26,7 +26,7 @@ Roads must be connected where they intersect. On the left you can see two roads 
 
 ![](https://s3.amazonaws.com/f.cl.ly/items/180r0E2l0P2H0m0Z3m07/Screen%20Shot%202015-01-04%20at%208.55.14%20PM.png)
 
-And follow the flow of roads where possible. On the left, the road was traced with a "detour" for no apparant reason. On the right you see how the road tracing follows the logical flow of the road.
+And follow the flow of roads where possible. On the left, the road was traced with a "detour" for no apparent reason. On the right you see how the road tracing follows the logical flow of the road.
 
 ![wrong: "map around corners", right: follow flow](https://s3.amazonaws.com/f.cl.ly/items/0k1F3Y0m0y081H3v0W07/Screen%20Shot%202015-01-04%20at%208.48.54%20PM.png)
 
@@ -200,7 +200,7 @@ Here's an example of a restaurant:
 
 ![](https://s3.amazonaws.com/f.cl.ly/items/1R3K0A1p0C1G043n1o3d/komi.gif)
 
-### Areas as pionts of interest
+### Areas as points of interest
 
 Wherever you can clearly determine the extent of a "point" of interest, map it. A good example are parks, here is Folger Park in Washington DC. The Park is mapped as a closed way tagged `leisure=park`. Note how the way follows the exact outline of the park.
 

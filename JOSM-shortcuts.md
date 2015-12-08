@@ -20,7 +20,8 @@ Deleting data | `D`
 
 To access the Shortcuts Menu, go to **Preferences** on the JOSM menu bar. Within **Preferences**, click **Options**  on the left (seventh button).
 
-![Insertar imagen](https://cloud.githubusercontent.com/assets/8562256/7113851/91ed7494-e1f5-11e4-81ab-c867f164518e.png)
+![configure_image_shortcuts](https://cloud.githubusercontent.com/assets/353700/11626533/8cbfdb90-9d09-11e5-8641-8a1260e232a8.png)
+
 
 Here is a comprehensive categorized list of shortcuts everyone should be familiar with. 
 

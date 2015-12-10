@@ -12,5 +12,5 @@ These advanced topics will allow you to take your mapping skills to the next lev
 
 **Reference**
 - [Advanced mapping guide [WIP]](Advanced mapping guide) for detailed map features
-- [Fixing common mapping issues [WIP]](https://github.com/mapbox/mapping/wiki/Fixing-Common-Mapping-issues)
+- [Fixing common mapping issues](https://github.com/mapbox/mapping/wiki/Fixing-Common-Mapping-issues)
 - **[Useful OSM resources](Useful OSM Resources)**

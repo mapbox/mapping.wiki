@@ -31,7 +31,7 @@ Here is an overview of the most important finalized mapping initiatives:
 - Map completion of road network around Agra, India: Jun 15 - [Tasking Manger](http://tasks.openstreetmap.in/project/2)
 - Tracing efforts in select Brazilian cities: Mar 15 - [Blog](https://www.mapbox.com/blog/osm-contributors-surge/)
 - Map Ayacucho, Peru with on the ground surveys and aerial mapping techniques: Oct 14 - [Blog](https://www.mapbox.com/blog/ayacucho-on-openstreetmap/)
-- Over 1 Million buildings and addresses imported to OpenStreetMap: Aug 14 - [Blog](https://www.mapbox.com/blog/nyc-buildings-openstreetmap/)
+- Over 1 Million buildings and addresses imported to OpenStreetMap: Aug 14 - [Blog](https://www.mapbox.com/blog/nyc-buildings-openstreetmap/), [OSM diary](http://www.openstreetmap.org/user/lxbarth/diary/23588)
 - Sahel tracing: Apr 12 - [Blog](https://www.mapbox.com/blog/tracing-openstreetmap-sahel/)
 - Adding Russian translations to major non-Russian place names - [contact](https://www.openstreetmap.org/user/andygol)
 

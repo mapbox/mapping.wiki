@@ -1,16 +1,11 @@
 
 ## JOSM Validator
 
-The **Validator** tool is core feature in JOSM that allows you to detect and fix errors in the data.  
-After every editing session, always run the **Validator** to ensure that you don't upload wrong data in OSM.
+The easiest way to [fix common mapping issues](https://github.com/mapbox/mapping/wiki/Fixing-Common-Mapping-issues) is to use the inbuilt validator in JOSM. All edits made in a session are automatically validated and a result is displayed before upload:
 
-### Loading the Validator preferences
+![screenshot 2015-12-11 14 30 37](https://cloud.githubusercontent.com/assets/126868/11739757/c77832c0-a013-11e5-8568-c6dd6624e127.png)
 
-* **Validator** preferences allows you to select specific errors you want the **Validator** to test.  By default 
-it tests all errors.  If you are focused on editing specific features, select only the errors you want tested.
-* Got to **Preferences > Data Validator**.
-
-![validator settings](images/validator_settings.gif)
+You can also choose to run the validator on all the data including edits of others by using the shortcut `shift+v`.
 
 ### Using the Validator tool
 
@@ -28,17 +23,12 @@ The **Validation Results** have several buttons activated to navigate and fix er
 * **Fix** – Fix an error (only when automatically fixable).
 * **Ignore** – Ignore an error or a group of errors in future tests.
 
-### Types of errors
+**Customizing validator**
 
-Displayed errors are categorized depending on the severity of the error:
-* **errors** - critical errors to fix and should not be ignored. 
-* **warnings** - important to fix, but, if you don't have further information about the error, 
-they can be ignored.
-* **other** - other errors.
+By default the validator checks against a wide range of [data issues](https://josm.openstreetmap.de/wiki/Help/Preferences/Validator), many of which may not be important or may contain false positives. You can customize the settings from **Preferences > Data Validator**
 
-For a list of errors detected by the **Validator** tool, check 
-[JOSM's Validator preferences page](https://josm.openstreetmap.de/wiki/Help/Preferences/Validator).
-For ways to fix errors, visit the [Fixing Common Mapping Issues page](https://github.com/mapbox/mapping/wiki/Fixing-Common-Mapping-issues)
+![validator settings](images/validator_settings.gif)
+
 
 **See also**
 * [JOSM Validator](http://wiki.openstreetmap.org/wiki/JOSM/Validator)

@@ -4,7 +4,7 @@ The easiest way to [fix common mapping issues](https://github.com/mapbox/mapping
 
 ![screenshot 2015-12-11 14 30 37](https://cloud.githubusercontent.com/assets/126868/11739757/c77832c0-a013-11e5-8568-c6dd6624e127.png)
 
-#### Using the Validator tool
+#### Usage
 
 * Select the data you want validated and press `Shift+V` or hit `Validate` from the Validator panel. If no data is selected, the Validator will run on all the data in the active layer.
 * A *Validation errors* layer will be added to your *Layers* to highlight features with errors.

@@ -34,7 +34,7 @@ You can quickly query and visualize OSM data live using **[Overpass Turbo](http:
 ![screenshot 2015-12-11 16 14 31](https://cloud.githubusercontent.com/assets/126868/11741952/4795d602-a022-11e5-8043-0e7014baebbc.png)
 
 #### Usage
-- Browse the map to the area of interest or alternatively set a bounding box using the map tool on the left.
+- [Browse the map](http://overpass-turbo.eu) to the area of interest or alternatively set a bounding box using the map tool on the left.
 - Write an [Overpass Query](http://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_QL) in the query editor or use the *Wizard* for simple tag queries like `highway=motorway or highway=trunk`
 - Optionally add a [MapCSS](http://wiki.openstreetmap.org/wiki/Overpass_turbo/MapCSS) style to visualize the results
 - Hit `Run` to execute the query on the OSM data and display the results.

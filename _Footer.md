@@ -1,1 +1,1 @@
-[Home](https://github.com/mapbox/mapping/wiki)
+[Home](https://github.com/mapbox/mapping/wiki) | [Mapping Guide](https://github.com/mapbox/mapping/wiki/Mapping-with-OpenStreetMap) | [Becoming a power mapper](https://github.com/mapbox/mapping/wiki/Becoming%20a%20power%20mapper)

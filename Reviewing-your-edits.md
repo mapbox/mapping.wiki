@@ -26,9 +26,7 @@ By default the validator checks against a wide range of [data issues](https://jo
 ![validator settings](images/validator_settings.gif)
 
 
-####See also
-* [JOSM Validator](http://wiki.openstreetmap.org/wiki/JOSM/Validator)
-* [LearnOSM Reviewing Data](http://learnosm.org/en/coordination/review/#data-validation)
+For more details check the [OSM Wiki](http://wiki.openstreetmap.org/wiki/JOSM/Validator) and the [LearnOSM Guide](http://learnosm.org/en/coordination/review/#data-validation)
 
 ## Overpass Turbo
 You can quickly query and visualize OSM data live using **[Overpass Turbo](http://overpass-turbo.eu/s/ddp)**.
@@ -41,3 +39,5 @@ You can quickly query and visualize OSM data live using **[Overpass Turbo](http:
 - Optionally add a [MapCSS](http://wiki.openstreetmap.org/wiki/Overpass_turbo/MapCSS) style to visualize the results
 - Hit `Run` to execute the query on the OSM data and display the results.
 *Tip: By default small ways are rendered as circles. To fix this check the `Don't display small features as POIs` option from `Settings > Map`*
+
+For more details check the [OSM Wiki](http://wiki.openstreetmap.org/wiki/Overpass_turbo)

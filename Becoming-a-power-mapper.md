@@ -5,7 +5,7 @@
 These advanced topics will allow you to take your mapping skills to the next level.
 
 **Mapping**
-- [Reviewing you edits](https://github.com/mapbox/mapping/wiki/Reviewing-your-edits)
+- [Reviewing your edits](https://github.com/mapbox/mapping/wiki/Reviewing-your-edits)
 
 **JOSM**
 - [JOSM shortcuts](JOSM shortcuts) for faster access to tools

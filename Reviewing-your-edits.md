@@ -40,4 +40,4 @@ You can quickly query and visualize OSM data live using **[Overpass Turbo](http:
 - Hit `Run` to execute the query on the OSM data and display the results.
 *Tip: By default small ways are rendered as circles. To fix this check the `Don't display small features as POIs` option from `Settings > Map`*
 
-For more details check the [OSM Wiki](http://wiki.openstreetmap.org/wiki/Overpass_turbo)
+For more details check the [OSM Wiki](http://wiki.openstreetmap.org/wiki/Overpass_turbo), [Learn Overpass](http://osmlab.github.io/learnoverpass//en/) or some common [example queries](https://gist.github.com/ramyaragupathy/ffb3f225ccba4545398f).

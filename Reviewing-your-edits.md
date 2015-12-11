@@ -7,8 +7,7 @@ The easiest way to [fix common mapping issues](https://github.com/mapbox/mapping
 
 #### Using the Validator tool
 
-* Select the data you want validated and click the **Tick** ![tick](images/validator_button.png) button or 
-press `Shift+V`. If no data is selected, the Validator will run the test to all the data in the active layer.
+* Select the data you want validated and press `Shift+V`. If no data is selected, the Validator will run the test to all the data in the active layer.
 * A *Validation errors* layer will be added to your *Layers* to highlight features with errors.
 * The *Validation Results* panel will display all the detected errors.  Select any of the detected errors to fix. You can right click an entry and zoom to the location if needed.
 
@@ -23,7 +22,7 @@ The **Validation Results** have several buttons activated to navigate and fix er
 
 #### Customizing error detection
 
-By default the validator checks against a wide range of [data issues](https://josm.openstreetmap.de/wiki/Help/Preferences/Validator), many of which may not be important or may contain false positives. You can customize the settings from **Preferences > Data Validator**
+By default the validator checks against a wide range of [data issues](https://josm.openstreetmap.de/wiki/Help/Preferences/Validator), many of which may not be important or may contain false positives. You can customize the settings from *Preferences > Data Validator*
 
 ![validator settings](images/validator_settings.gif)
 

@@ -62,5 +62,6 @@ One of the most valuable applications of open map data has been in disaster reli
 
 ## Further reading
 
+- [Some thoughts on communicating with the OSM community](https://gist.github.com/mikelmaron/61dce807ebf40c731ca6)
 - [*OpenStreetMap* on Wikipedia](https://en.wikipedia.org/wiki/OpenStreetMap)
 - [*More about OpenStreetMap* on the OpenStreetMap wiki](http://wiki.openstreetmap.org/wiki/About)

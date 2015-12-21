@@ -6,7 +6,7 @@ As expert mappers on OpenStreetMap, the data team has consistently demonstrated 
 
 ### How we do peer review
 - A [peer review ticket](https://github.com/mapbox/data/issues/1587) will be opened prior to the review with instructions and a link to the [review pad](https://textb.org/t/peer-review/)
-- Assign yourself a day's edits to review and download the relevant changeset files.  For example, ` https://s3.amazonaws.com/mapbox/osm-history-processor/day/000/001/2015-12-07.tar.gz`
+- Assign yourself a day's edits to review and download the relevant changeset files.  For example, ` https://s3.amazonaws.com/mapbox/osm-history-processor/day/000/001/latest.tar.gz`
 
 #### Reviewing the edits
 - Load the peer review [task config](https://github.com/mapbox/JOSM-configuration) 

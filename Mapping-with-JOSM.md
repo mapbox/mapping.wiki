@@ -98,9 +98,13 @@ To align existing buildings neatly, you can select multiple buildings, then two 
 
 ![3zpk8nxbdt](https://cloud.githubusercontent.com/assets/126868/6900081/d65cf23c-d721-11e4-82f9-7084b11bb41f.gif)
 
-** turnrestrictions plugin **
+**turnrestrictions plugin**
 
-This plugin makes it really easy to add turn restrictions such as "no left turn" to roads.
+This plugin makes it really easy to add [turn restrictions](http://wiki.openstreetmap.org/wiki/Relation:restriction) such as "no left turn" to roads.
+
+![edit a new turn restriction in layer data layer 1 2015-12-11 17-02-26](https://cloud.githubusercontent.com/assets/369696/11742854/fb630938-a028-11e5-88cf-c03a6e175abf.png)
+
+Read more in JOSM help - https://josm.openstreetmap.de/wiki/Help/Plugin/TurnRestrictions
 
 **Fast draw plugin**
 

@@ -12,6 +12,8 @@ You can use the area extrude tool (x), to quickly add details to the outlines by
 **Compound buildings** can be constructed using simple primitives and joining the overlapping areas (Shift+J)
 ![untitled](https://cloud.githubusercontent.com/assets/126868/9731646/c5816cd8-563b-11e5-84c4-497d9ac7536f.gif)
 
+Read also the blog post [Fast building tracing with JOSM](https://www.mapbox.com/blog/fast-building-tracing/)
+
 ### Parking
 **Individual parking spaces**
 Draw a box enclosing the parking spaces and use the [terracer plugin](http://wiki.openstreetmap.org/wiki/JOSM/Plugins/Terracer) to create a grid. Replace the default `building=yes` tag with `amenity=parking_space`. If you created adjacent grids, you would want to use the validator to automatically merge the overlapping nodes.

@@ -18,9 +18,9 @@ The default shortcuts on JOSM are a great way to get started, but once you are f
 
 Action | Keyboard Shortcut
 ---- | ----
-Uploading the edit | ` ` ` 
-Downloading data | `Q`
-Deleting data | `D`
+Uploading the edit | <kbd>`</kbd>
+Downloading data | <kbd>Q</kbd>
+Deleting data | <kbd>D</kbd>
 
 To access the Shortcuts Menu, go to **Preferences** on the JOSM menu bar. Within **Preferences**, click **Options**  on the left (seventh button).
 

@@ -120,6 +120,10 @@ To determine how many nodes are set automatically in freehand mode, use the up a
 
 To finish drawing, press enter to go into the simplification mode (feature will turn yellow), press the up or down arrow for the desired level of simplification and press enter again to create the way.
 
+While tracing you can press `Q` to set some preferences for "FastDraw" 
+
+![fastdraw configuration 2015-12-14 22-55-16](https://cloud.githubusercontent.com/assets/369696/11788197/c9ec99d4-a2b5-11e5-9ab7-9c0c3530d963.png)
+
 *[Video Tutorial](https://www.youtube.com/watch?v=xqDd-Crk3o4)*
 
 **Utilsplugin2**

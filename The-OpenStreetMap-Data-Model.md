@@ -27,6 +27,7 @@ If you close a way - by connecting its end to its start, you can map area type f
 or this park:
  
 ![way-example-3](images/way-example-3.png)
+
 Nodes are usually just the items that define a way. But nodes sitting on a way can have their own significance. In this example the node is part of 14th Street and R Street and it also denotes that there's a traffic light.
 
 

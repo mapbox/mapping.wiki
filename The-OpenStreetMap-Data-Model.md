@@ -16,8 +16,6 @@ and here's one representing New York City:
 
 A way is a line feature *connecting two or more nodes* - like a road here:
 
-![way with highway=residential and a name tag, also show how nodes on way don't have a tag]
-
 ![way-example-1](images/way-example-1.png)
 
 If you close a way - by connecting its end to its start, you can map area type features like this building here:

@@ -2,7 +2,7 @@
 
 This is a walkthrough of how to create and edit the most common features on OpenStreetMap. It's an introduction to get you started mapping but not meant to be comprehensive. We're going to use some OpenStreetMap specific terms here, if you're not familiar with what "nodes", "way" and "relations" are, read the previous guides first.
 
-*How do I map X?*
+## How do I map X?
 
 We're focusing in this section on the most common map features. For full documentation, refer to the [OpenStreetMap Map Features](http://wiki.openstreetmap.org/wiki/Map_Features) guide or [Feature categories](http://wiki.openstreetmap.org/wiki/Category:Features). To look up a specific map feature fast, for instance how to map a bus stop, google with a query like "tag bus stop site:wiki.openstreetmap.org":
 

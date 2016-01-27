@@ -14,6 +14,7 @@ The OSM ecosystem has an array of tools that you can use to extract, modify, vis
 - [Map tasking manager](http://tasks.openstreetmap.us/) for coordinating mapping in a continuos area
 
 ### Data
+- [Awesome GeoJSON](https://github.com/tmcw/awesome-geojson) - list of some awesome tools around GeoJSON
 - [Overpass Turbo](http://overpass-turbo.eu/) for querying OSM by properties
 - [GeoJSON.io](http://geojson.io/) for creating / editing GeoJSON data
 - [Dropchop](http://dropchop.io/) for GIS based actions

@@ -35,7 +35,7 @@ Here is an overview of the most important finalized mapping initiatives:
 - Sahel tracing: Apr 12 - [Blog](https://www.mapbox.com/blog/tracing-openstreetmap-sahel/)
 - Adding Russian translations to major non-Russian place names - [contact](https://www.openstreetmap.org/user/andygol)
 - Re-tagging picnic sites with `leisure=picnic_site` and `amenity=picnic_site` to `tourism=picnic_site`: Dec 23 - [Ticket](https://github.com/mapbox/mapping/issues/147), [OSM diary 1](https://www.openstreetmap.org/user/jinalfoflia/diary/37601), [OSM diary 2](https://www.openstreetmap.org/user/jinalfoflia/diary/37655)
-- Myanmar road improvement: January, 2016 - [Tasking Manager-1](http://tasks.teachosm.org/project/121), [Tasking Manager-2](http://tasks.teachosm.org/project/125)
+- Myanmar road improvement: January, 2016 - [Diary Post](https://www.openstreetmap.org/user/Jothirnadh/diary/37871),[Tasking Manager-1](http://tasks.teachosm.org/project/121), [Tasking Manager-2](http://tasks.teachosm.org/project/125)
 
 ##### US
 - Updating OpenStreetMap with the TIGER 2014 US road data: Sept 15 - [Ticket](https://github.com/mapbox/mapping/issues/100), [Blog](https://www.mapbox.com/blog/introducing-to-fix/), [OSM Wiki](http://wiki.openstreetmap.org/wiki/TIGER_fixup)

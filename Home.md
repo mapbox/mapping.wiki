@@ -39,7 +39,7 @@ Here is an overview of the most important finalized mapping initiatives:
 
 ##### US
 - Updating OpenStreetMap with the TIGER 2014 US road data: Sept 15 - [Ticket](https://github.com/mapbox/mapping/issues/100), [Blog](https://www.mapbox.com/blog/introducing-to-fix/), [OSM Wiki](http://wiki.openstreetmap.org/wiki/TIGER_fixup)
-- Adding San Francisco Buildings on OpenStreetMap: Jun 14 - [Blog](https://www.mapbox.com/blog/san-francisco-buildings/), November,December 15,January 16- [Diary Post 1](http://www.openstreetmap.org/user/ramyaragupathy/diary/37731), [SF task-1](http://tasks.openstreetmap.us/project/12), [SF task-2](http://tasks.openstreetmap.us/project/14), [SF task-3](http://tasks.openstreetmap.us/project/15)
+- Adding San Francisco Buildings on OpenStreetMap: Jun 14 - [Blog](https://www.mapbox.com/blog/san-francisco-buildings/), November,December 15,January 16- [Diary Post 1](http://www.openstreetmap.org/user/ramyaragupathy/diary/37731), [Blog](https://www.mapbox.com/blog/san-francisco-peninsula), [SF task-1](http://tasks.openstreetmap.us/project/12), [SF task-2](http://tasks.openstreetmap.us/project/14), [SF task-3](http://tasks.openstreetmap.us/project/15)
 
 
 ##### Disaster response

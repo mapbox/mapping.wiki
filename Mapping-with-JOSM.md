@@ -1,6 +1,6 @@
 [« Mapping with OpenStreetMap](https://github.com/mapbox/mapping/wiki/Mapping-with-OpenStreetMap)
 
-This guide will get you [started working with the Java OpenStreetMap editor (JOSM)](https://www.mapbox.com/blog/making-the-most-josm/) - a powerful and popular desktop editor for OpenStreetMap. Another popular editor is [iD](https://www.mapbox.com/blog/new-map-editor-launches-openstreetmap/), commonly used for short and simple, browser based editing sessions. Note that this section only focuses on the mechanics of editing with JOSM.
+This guide will get you started [mapping with the Java OpenStreetMap editor (JOSM)](https://www.mapbox.com/blog/making-the-most-josm/) - a powerful and popular desktop editor for OpenStreetMap. Another popular editor is [iD](https://www.mapbox.com/blog/new-map-editor-launches-openstreetmap/), commonly used for short and simple, browser based editing sessions. Note that this section only focuses on the mechanics of editing with JOSM.
 
 ## Downloading from OpenStreetMap
 

@@ -8,6 +8,6 @@ Navigational devices help people to get from one place to the other. The operati
 
 #### 3. [Mapping guide for turn lanes from imagery](https://github.com/mapbox/mapping/wiki/Mapping-guide-for-turn-lanes-from-imagery)
 
-#### 4. [QA for turn lane data](https://github.com/mapbox/mapping/wiki/4.-QA-for-turn-lane-data)
+#### 4. [QA for turn lane data](https://github.com/mapbox/mapping/wiki/QA-for-turn-lane-data)
 
 #### 5. [Mapping projects related to navigation](https://github.com/mapbox/mapping/wiki/5.-Mapping-projects-related-to-navigation)

@@ -34,7 +34,7 @@ bothways | ![turn lanes both ways](https://cloud.githubusercontent.com/assets/84
 
 [HOV](http://wiki.openstreetmap.org/wiki/Key:hov) is a symbol demarcated on major roads generally used to indicate vehicle occupancy requirements.
 
-  ![hov:lanes](https://cloud.githubusercontent.com/assets/369696/12560421/538d4af4-c3a3-11e5-9b6b-cb47f52f8f77.png)
+  ![xyz](https://cloud.githubusercontent.com/assets/8401827/13495163/13ecbc06-e16f-11e5-90d4-1bd1c8bb8b5e.png)
 
 In the above cases tag given to the road are `hov:lanes=designated|yes|yes|yes`
 
@@ -73,7 +73,7 @@ Before mapping turn lanes activate the following preferences in JOSM to visualiz
 
   ![lane_attributes](https://cloud.githubusercontent.com/assets/8401827/13251884/ddcbdd54-da58-11e5-86ae-c4a2918c9577.gif)
 
-### turn:lanes and relations
+### `turn:lanes` and relations
 
 We use [relations](http://wiki.openstreetmap.org/wiki/Relation) for different purpose – for indicating [turn restriction](http://wiki.openstreetmap.org/wiki/Relation:restriction) or collect separate ways into solid [route](http://wiki.openstreetmap.org/wiki/Relation:route).
 ​

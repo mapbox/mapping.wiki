@@ -4,7 +4,7 @@ Navigational devices help people to get from one place to the other. The operati
 
 #### 1. [Understanding navigation](https://github.com/mapbox/mapping/wiki/1.-Understanding-navigation) (*under review*)
 
-#### 2. [Modeling roads in OSM for navigation](https://github.com/mapbox/mapping/wiki/Part-2:-Modeling-roads-in-OSM-for-navigation)
+#### 2. [Modeling roads in OSM for navigation](https://github.com/mapbox/mapping/wiki/2.-Modeling-roads-in-OSM-for-navigation)
 
 #### 3. [Mapping guide for turn lanes from imagery](https://github.com/mapbox/mapping/wiki/Part-3:-Mapping-guide-for-turn-lanes-from-imagery)
 

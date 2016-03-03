@@ -82,4 +82,4 @@ JOSM help us to handle them. But sometimes we are faced with not properly denote
 ### Further reading: 
 * [Mapping turn lanes: OSM wiki](http://wiki.openstreetmap.org/wiki/Key:turn)
 * [Mapping turn lanes in OpenStreetMap by Andrey Golovin](https://www.mapbox.com/blog/turn-lanes-mapping/)
-* Diary post by @andygol : [Mapping turn lanes in OpenStreetMap](http://www.openstreetmap.org/user/andygol/diary/35489#newcomment)
+* Diary post by @Andygol : [Mapping turn lanes in OpenStreetMap](http://www.openstreetmap.org/user/andygol/diary/35489#newcomment)

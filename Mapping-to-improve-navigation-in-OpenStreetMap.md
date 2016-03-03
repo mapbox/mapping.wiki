@@ -5,10 +5,10 @@ Navigational devices provide services to the people for getting from one place t
 
 #### Part 1: [Understanding navigation](https://github.com/mapbox/mapping/wiki/Part-1:-Understanding-navigation) (*under review*)
 
-#### Part 2: [Modeling roads in OSM for navigation](https://gist.github.com/jothirnadh/d9721ae3e8e758ba4168)
+#### Part 2: [Modeling roads in OSM for navigation](https://github.com/mapbox/mapping/wiki/Part-2:-Modeling-roads-in-OSM-for-navigation)
 
-#### Part 3: [Mapping guide for turn lanes from imagery](https://gist.github.com/jothirnadh/41aa36ae3677ea6e6e17)
+#### Part 3: [Mapping guide for turn lanes from imagery](https://github.com/mapbox/mapping/wiki/Part-3:-Mapping-guide-for-turn-lanes-from-imagery)
 
-#### Part 4: [QA for turn lane data](https://gist.github.com/jothirnadh/b5d1751bb03aa956907c)
+#### Part 4: [QA for turn lane data](https://github.com/mapbox/mapping/wiki/Part-4:-QA-for-turn-lane-data)
 
-#### Part 5: [Mapping projects related to navigation](https://gist.github.com/jothirnadh/affba5eb4100239b603e)
+#### Part 5: [Mapping projects related to navigation](https://github.com/mapbox/mapping/wiki/Part-5:-Mapping-projects-related-to-navigation)

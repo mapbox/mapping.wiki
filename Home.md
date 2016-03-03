@@ -8,7 +8,6 @@ The Mapbox team's guides to getting started with OpenStreetMap:
 
 - **[Mapping with OpenStreetMap](https://github.com/mapbox/mapping/wiki/Mapping-with-OpenStreetMap)**
 - **[Mapeando con OpenStreetMap](https://github.com/mapbox/mapping/wiki/Mapeando-con-OpenStreetMap)**
-- **[Mapping to improve navigation in OpenStreetMap](https://github.com/mapbox/mapping/wiki/Mapping-to-improve-navigation-in-OpenStreetMap)**
 
 If you're interested in learning OpenStreetMap, also take a look at [LearnOSM](http://learnosm.org), the OpenStreetMap Wiki's  [Beginner Guide](http://wiki.openstreetmap.org/wiki/Beginners%27_Guide) and [Map Features](http://wiki.openstreetmap.org/wiki/Map_Features) documentation.
 

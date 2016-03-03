@@ -73,7 +73,7 @@ Before mapping turn lanes activate the following preferences in JOSM to visualiz
 
   ![lane_attributes](https://cloud.githubusercontent.com/assets/8401827/13251884/ddcbdd54-da58-11e5-86ae-c4a2918c9577.gif)
 
-### `turn:lanes` and relations
+### turn:lanes and relations
 
 We use [relations](http://wiki.openstreetmap.org/wiki/Relation) for different purpose – for indicating [turn restriction](http://wiki.openstreetmap.org/wiki/Relation:restriction) or collect separate ways into solid [route](http://wiki.openstreetmap.org/wiki/Relation:route).
 ​

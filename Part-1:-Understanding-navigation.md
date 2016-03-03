@@ -44,9 +44,11 @@ route=ferry
 ```
 
 **2. Maxspeed limits**
+
 The maxspeed=* tag is used to define the maximum legal speed limit for general traffic on a particular road, railway or waterway. The max speed values will be interpreted as kilometers per hour by default. The `maxspeed=*` is an important part of routing as it is used in determining the shortest time taken by a specific route to reach a destination. In case of two routes, the one with the shortest time take(higher maxspeed) and shortest distance will be the optimum route.
 
 **3. Turn-Restrictions**
+
 `type=restriction` is the relation in OSM which is used to describe turn restrictions at junctions. The relation has a set of tags, e.g. `no_left_turn`, `no_right_turn`, `no_u_turn`, etc which describes the type of turn restriction. These are traffic signage at junctions and this information must be present on the map to find the best route by the routing engine while planning the journey.
 
 

@@ -3,8 +3,6 @@ Navigational devices provide services to the people for getting from one place t
 
 ### Quickstart mapping guides
 
-These guides have been designed to get you from a complete beginner to an advanced OpenStreetMapper right away :rocket:
-
 #### Part 1: [Understanding navigation](https://gist.github.com/jothirnadh/3158c8de0182f425ac00)
 
 #### Part 2: [Modeling roads in OSM for navigation](https://gist.github.com/jothirnadh/d9721ae3e8e758ba4168)

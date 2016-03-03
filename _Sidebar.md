@@ -3,5 +3,4 @@
  - [Common Features](https://github.com/mapbox/mapping/wiki/Mapping%20Common%20Features)
 - [Mapeando / OpenStreetMap](https://github.com/mapbox/mapping/wiki/Mapeando-con-OpenStreetMap)
  - [Características comunes](https://github.com/mapbox/mapping/wiki/Caracter%C3%ADsticas-comunes)
-- [Mapping for navigation in OpenStreetMap]()
 - [Engagement in HOT Activations](https://github.com/mapbox/mapping/wiki/Mapbox-engagement-in-HOT-Activations)

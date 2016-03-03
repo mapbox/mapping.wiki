@@ -70,7 +70,7 @@ Road shoulders and bicycle lanes are ignored from the lane count. Both these roa
 
 * Ignore bicycle lanes even though they are in the middle;example below:
 
-  ![omit_bicycle_lanes](https://cloud.githubusercontent.com/assets/13744156/13173097/aaecd198-d721-11e5-8763-569e84b9b78e.png)
+  ![xyz2](https://cloud.githubusercontent.com/assets/8401827/13495220/79a65aca-e16f-11e5-83e7-24d3e4f53ad0.png)
 
   *The middle way is also a biclcle lane which is not counted while adding the `lanes` tag*
 

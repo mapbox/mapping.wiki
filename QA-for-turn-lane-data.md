@@ -2,13 +2,7 @@ While mapping turn lanes, there are a lot of scenarios are encountered in [#153]
 
 ## Different scenarios we came across while mapping
 
-### 1. Counting number of turn lanes
-
-If there are no clear cut demarcations on the road and yet cars are parked on either sides of the road, consider them as drive lanes. Case below:
-
- ![number_of_lanes](https://cloud.githubusercontent.com/assets/8401827/13142482/5b26d0a0-d663-11e5-90cd-4a65d75e7248.png)
-
-### 2. Parking lane issue
+### 1. Parking lanes
 
 In the U.S., when parallel parking spaces are marked, they are marked in one of [three ways](http://mutcd.fhwa.dot.gov/htm/2009/part3/fig3b_21_longdesc.htm):
 
@@ -17,6 +11,12 @@ In the U.S., when parallel parking spaces are marked, they are marked in one of 
 Here’s an example of the box marking style:
 
   [![boxes](https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/J.S._Shingler_Bldg_%28East_face%29%2C_McLendon_St%2C_Ashburn.JPG/320px-J.S._Shingler_Bldg_%28East_face%29%2C_McLendon_St%2C_Ashburn.JPG)](https://commons.wikimedia.org/wiki/File:J.S._Shingler_Bldg_%28East_face%29,_McLendon_St,_Ashburn.JPG)
+
+### 2. Counting number of turn lanes
+
+If there are no clear cut demarcations on the road and yet cars are parked on either sides of the road, consider them as drive lanes. Case below:
+
+ ![number_of_lanes](https://cloud.githubusercontent.com/assets/8401827/13142482/5b26d0a0-d663-11e5-90cd-4a65d75e7248.png)
 
 ### 3. Starting a turn lane
 

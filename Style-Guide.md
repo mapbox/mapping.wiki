@@ -1,12 +1,12 @@
 ## Overview
 
-Our [mapping guides](https://github.com/mapbox/mapping/wiki) used internally by the @mapbox/team-data is a great resource for getting started with editing OpenStreetMap (OSM). Since it went [public](https://www.mapbox.com/blog/osm-mapping-guide/), it  became a great resource for the larger OSM community especially during the HOT Activations in Mexico and Afghanistan. This guide attempts to document the basic guidelines in maintaining and updating our mapping guides.
+Our [mapping guides](https://github.com/mapbox/mapping/wiki) used internally by the @mapbox/team-data is a great resource for getting started with editing OpenStreetMap (OSM). Since it went [public](https://www.mapbox.com/blog/osm-mapping-guide/), it  became a great resource for the larger OpenStreetMap community especially during the HOT Activations in Mexico and Afghanistan. This guide attempts to document the basic guidelines in maintaining and updating our mapping guides.
 
 ## Content conventions
 
 ### Be concise
 
-Sections should be concise and not just a brain dump. Reference material 
+Sections should be concise and not a brain dump. Reference material 
 should contain short pages and be easy to refer to without having to scroll 
 through a large volume of text. 
 
@@ -14,7 +14,7 @@ through a large volume of text.
 
 If the point of the document is to showcase a new feature, then it does not belong 
 in the guide. Write an article or a blog post about it. If it is necessary 
-to point out a technical benefit of a feature, then do so from a technical standpoint.
+to point out a technical advantage of a feature, then do so from a technical standpoint.
 
 Bad
 
@@ -26,7 +26,7 @@ Good
 
 ### Be professional
 
-Avoid the use of slang or other “colorful” language. The aim  is to be informative, 
+Avoid using slang or other “colorful” language. The aim  is to be informative, 
 not to keep the reader amused. Avoiding slang helps keep the document accessible to as large an audience as possible.
 
 Bad
@@ -52,8 +52,7 @@ Good
 
 ### Use direct commands
 
-When providing step-by-step instructions, use direct commands or requests. Avoid 
-the use of “we” and “let’s”.
+When providing step-by-step instructions, use direct commands or requests. Avoid using “we” and “let’s”.
 
 Bad
 
@@ -69,13 +68,13 @@ I like to introduce jargon or acronyms like I would introduce two people. Start 
 
 ### Respect your readers
 
-Avoid the words: just, easy or simple, of course.
+Avoid the words: `just`, `easy` or `simple`, of course.
 
 ### Naming conventions
 
 #### Capitalization of section names
 
-Use sentence case. Do not capitalize second and subsequent words unless the title is almost always 
+Use sentence case. Do not capitalize second and later words unless the title is almost always 
 capitalized in English (like proper names). Thus, capitalize John Wayne and Art 
 Nouveau, but not Video Games.
 
@@ -89,8 +88,7 @@ Good
 
 #### Verb usage
 
-It is recommended that the gerund (the -ing form in English) be used unless there 
-is a more common noun form. For example, an article on swimming is better than one 
+It is recommended that the gerund (the -ing form in English) be used unless a more common noun form is available. For example, an article on swimming is better than one 
 on swim.
 
 Bad
@@ -119,7 +117,7 @@ Good
 ### Graphical User Interface (GUI) convention
 
 The GUI convention styles are intended to mimic the appearance of the GUI. In 
-general, the objective is to use the non-hover appearance, so a user can 
+general, the goal is to use the non-hover appearance, so a user can 
 visually scan the GUI to find something that looks like the instruction in 
 the guide.
 
@@ -136,11 +134,11 @@ the guide.
 
           some commands or variables here
 
-* Indicate in the instructions if the GUI is platform specific (Windows, Linux or Mac).
+* State in the instructions if the GUI is platform specific (Windows, Linux or Mac).
 
 ### Screenshots, images and animated GIFs
 * Images should be no more than `800x600 px`. If larger than that, the icons appear too small.
-* Use animated GIFs to demonstrate a series of steps.
+* Use animated GIFs to show a series of steps.
  * The focus of the action should be clear and should not have distracting elements.
  * Animations should be limited to under 5 seconds.
  * Use animated GIFs sparingly.

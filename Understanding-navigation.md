@@ -49,6 +49,15 @@ Everything that modifies the expected travel time along a road influences the na
   surface=*
   access=*
 ```
+
+Overall the selection of a particular route or the optimum route depends on a variety of factors which are taken into account by the routing engine: 
+
+* Personal factors: fastest route, most scenic route, quietest route, shortest route, facilities requirement
+* Vehicle factors: mode of transport, physical category of vehicle, optimum traveling speed, riding surface requirements,    fueling requirements
+* Route factors (static): classification of road, access restrictions, speed limits, turn restrictions, oneway rules,        number of lanes
+* Traffic factors (dynamic): traffic conditions, traffic signal cycle duration, weather conditions
+* Riding surface factors: surface material, smoothness, barriers, speed breakers, road width, lane width, age
+
 ### Lane Guidance
 
 ![screen shot 2016-03-08 at 7 51 36 pm](https://cloud.githubusercontent.com/assets/8401827/13604319/236e84dc-e568-11e5-850a-cf398719db11.png)
@@ -69,11 +78,3 @@ name=*
 ref=*
 relation:route
 ```
-
-Overall the selection of a particular route or the optimum route depends on a variety of factors which are taken into account by the routing engine: 
-
-* Personal factors: fastest route, most scenic route, quietest route, shortest route, facilities requirement
-* Vehicle factors: mode of transport, physical category of vehicle, optimum traveling speed, riding surface requirements,    fueling requirements
-* Route factors (static): classification of road, access restrictions, speed limits, turn restrictions, oneway rules,        number of lanes
-* Traffic factors (dynamic): traffic conditions, traffic signal cycle duration, weather conditions
-* Riding surface factors: surface material, smoothness, barriers, speed breakers, road width, lane width, age

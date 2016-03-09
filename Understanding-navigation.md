@@ -1,4 +1,4 @@
-Navigation is a service which helps people to get from one place to another by using the best route. For a navigation system to work it should have two important components, routing and guidance. To most people, these may appear to be the same, but each has a unique function. Routing is used specifically for finding a path, and guidance is describing it in the form of a human-readable list of instructions.
+Navigation is a service which helps people to get from one place to another by using the best route. For a navigation system to work it should have two important components, routing and guidance. To most people, these may appear to be the same, but each has a unique function. Routing is the process of selecting the best path in a network of roads. Guidance describes routing in the form of a human-readable list of instructions.
 
 The navigation part looks at the road network as a form of connections and an expected travel time along the segments in between. In this part, turn restrictions, the shape of the road, or even traffic signals can influence the navigation. Everything that modifies the expected travel time along a road influences the navigation.
 

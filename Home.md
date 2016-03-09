@@ -49,3 +49,4 @@ Here is an overview of the most important finalized mapping initiatives:
 * Mapping for HOT Activation during Myanmar floods: Aug 15 - [Ticket](https://github.com/mapbox/mapping/issues/112)
 * Mapping and validation in Salgar Landslide response: Jun 15 - [Ticket](https://github.com/mapbox/mapping/issues/99), [OSM Wiki](http://wiki.openstreetmap.org/wiki/2015_Salgar_Colombia_landslide)
 * Mapping and validation in Nepal Earthquake response: Apr 15 - [Blog](https://www.mapbox.com/blog/nepal-earthquake-animation/),[OSM Wiki](http://wiki.openstreetmap.org/wiki/2015_Nepal_earthquake)
+* Mapping for HOT - Fiji: Activation. [Ticket](https://github.com/mapbox/mapping/issues/157)

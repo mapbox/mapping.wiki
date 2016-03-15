@@ -98,3 +98,19 @@ The imagery at some places is not very clear and at-times the turn-lanes are cov
 **Name of the plugin:** Mapillary
 
   ![turnlanes_mapillary](https://cloud.githubusercontent.com/assets/4470913/12884912/6b405d1e-ce87-11e5-8d0f-cd8a8a8b3dfd.gif)
+
+### 12. Lanes with restricted access
+
+These are the areas on streets which are restricted to enter. Mostly these areas are found next to the bicycle lanes.
+
+![screen shot 2016-03-15 at 3 36 36 pm](https://cloud.githubusercontent.com/assets/8401827/13776503/84c34002-ead0-11e5-911d-0581fe9173b7.png)
+
+![screen shot 2016-03-14 at 4 46 03 pm](https://cloud.githubusercontent.com/assets/8401827/13776504/84e64138-ead0-11e5-81f0-7918311ec6dc.png)
+
+![screen shot 2016-03-14 at 4 46 29 pm](https://cloud.githubusercontent.com/assets/8401827/13776505/84e71888-ead0-11e5-9135-553c11d99d12.png)
+
+### 13. Reverse direction turn lanes
+
+These are the lanes specifically categorised to take U-turn or reverse-turn.
+
+![screen shot 2016-03-14 at 2 25 28 pm](https://cloud.githubusercontent.com/assets/8401827/13776502/84944b6c-ead0-11e5-92fa-0bb2951760ef.png)

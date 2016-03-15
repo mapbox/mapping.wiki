@@ -109,6 +109,8 @@ These are the areas on streets which are restricted to enter. Mostly these areas
 
 ![screen shot 2016-03-14 at 4 46 29 pm](https://cloud.githubusercontent.com/assets/8401827/13776505/84e71888-ead0-11e5-9135-553c11d99d12.png)
 
+In the above cases the areas with markings on the roads are not considered as a lane
+
 ### 13. Reverse direction turn lanes
 
 These are the lanes specifically categorised to take U-turn or reverse-turn.

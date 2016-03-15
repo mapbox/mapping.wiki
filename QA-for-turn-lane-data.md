@@ -101,7 +101,7 @@ The imagery at some places is not very clear and at-times the turn-lanes are cov
 
 ### 12. Lanes with restricted access
 
-These are the areas on streets which are restricted to enter. Mostly these areas are found next to the bicycle lanes.
+These are the areas on streets which are restricted for vehicular traffic.
 
 ![screen shot 2016-03-15 at 3 36 36 pm](https://cloud.githubusercontent.com/assets/8401827/13776503/84c34002-ead0-11e5-911d-0581fe9173b7.png)
 

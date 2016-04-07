@@ -73,3 +73,11 @@ Remote control allows you to launch JOSM directly from the map on OpenStreetMap.
 Also check the **‍** option. Now you should be able to retrieve data directly starting on OpenStreetMap.org like this:
 
 ![retrieve-data](images/retrieve-data.gif)
+
+### 7. Increasing the allocated memory for JOSM
+
+By default JOSM is allocated with 247-1024 MB of memory depending on the operating system. When JOSM reaches its maximum handling limit it pops up an error highlighting `JOSM is out of memory`
+
+![screen shot 2016-04-07 at 4 43 50 pm](https://cloud.githubusercontent.com/assets/8401827/14350125/130fab36-fce5-11e5-9af5-573d39d45e35.png)
+
+To get rid of this error increase the default allocated memory for JOSM. If you are not sure of fixing this, do contact someone from the data team.

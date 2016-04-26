@@ -1,7 +1,7 @@
 As expert mappers on OpenStreetMap, the data team has consistently demonstrated the highest quality of output for any remote mapping team in the world. Regular peer reviews of the work help to catch issues in the mapping workflow early and ensure skilled output.
 
 ### When we do peer reviews
-- Every Tuesday alternating between Ayacucho and Bangalore office
+- Every Wednesday alternating between Ayacucho and Bangalore office
 - The entire mapping team at the office will participate in the peer reviews
 
 ### How we do peer review

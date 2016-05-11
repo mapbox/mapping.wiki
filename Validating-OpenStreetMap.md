@@ -43,7 +43,7 @@ These tips help you to investigate the change and identify the root cause and ki
   - The `Nodes` tab of History window have history of addition/deletion/modification of nodes associated with a way's  geometry between versions.
   - The `Coordinates` tab of history window have history of the object if its moved for a significant distance.
 
-![labels-validation](https://cloud.githubusercontent.com/assets/3423533/14976566/69030a52-112a-11e6-8d83-81964920b082.png)
+![history](https://cloud.githubusercontent.com/assets/3423533/15171329/52dca16a-176b-11e6-8b78-ce3220c62d40.png)
 
 *JOSM History window*
 

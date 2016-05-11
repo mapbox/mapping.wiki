@@ -47,7 +47,7 @@ These tips help you to investigate the change and identify the root cause and ki
 
 *JOSM History window*
 
-In this example, a node was moved a significant distance. From the JOSM history window, we can see the change was made by user `Xiaotong`, in changeset `38544431`, dated `04/14/2016`.
+In this example, a node was moved a significant distance. From the JOSM history window, we can see the change was made by user `osm_user_name`, in changeset `38544431`, dated `04/14/2016`.
 
 ### Investigate the mapper
 
@@ -57,7 +57,7 @@ Click on the OSM user name in the JOSM History window, and load the OpenStreetMa
 
 A mapper's experience can also be gauged by looking at the number of project days, type of mapper and other points in [HDYC](http://hdyc.neis-one.org/).
 
-![screenshot 2016-04-26 11 49 29](https://cloud.githubusercontent.com/assets/3423533/14808678/03232274-0ba5-11e6-82ad-775e14cae546.png)
+![hdyc](https://cloud.githubusercontent.com/assets/3423533/15170921/ee9fbe6a-1767-11e6-8601-e74f7891a88f.png)
 
 ### Investigate the changeset
 

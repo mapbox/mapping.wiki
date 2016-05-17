@@ -10,6 +10,6 @@ Navigational devices help people to get from one place to the other. The operati
 
  * **3.1. [QA for turn lane data](https://github.com/mapbox/mapping/wiki/QA-for-turn-lane-data)**
 
-#### 4. Mapping guide for Exit number and destination mapping
+#### 4. [Mapping guide for Exit number and destination mapping](https://github.com/mapbox/mapping/wiki/Mapping-Guide-for-Adding-Exit-Numbers-and-Destinations-to-the-motorways-using-Mapillary)
 
 #### 5. [Mapping projects related to navigation](https://github.com/mapbox/mapping/wiki/Mapping-projects-related-to-navigation)

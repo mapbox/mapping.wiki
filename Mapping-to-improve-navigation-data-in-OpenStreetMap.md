@@ -8,7 +8,7 @@ Navigational devices help people to get from one place to the other. The operati
 
 #### 3. [Mapping guide for turn lanes from imagery](https://github.com/mapbox/mapping/wiki/Mapping-guide-for-turn-lanes-from-imagery)
 
- #### 3.1. [QA for turn lane data](https://github.com/mapbox/mapping/wiki/QA-for-turn-lane-data)
+#### 3.1. [QA for turn lane data](https://github.com/mapbox/mapping/wiki/QA-for-turn-lane-data)
 
 #### 4. Mapping guide for Exit number and destination mapping
 

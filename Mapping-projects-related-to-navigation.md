@@ -6,5 +6,9 @@ Location | Description|Start|End(ETA)|Validation
 [Turn lanes in DC - 1](http://tasks.openstreetmap.us/project/19) | Mapping turn lanes on highways tertiary and up in DC | 08/02/16 | 08/02/16 | Completed |
 [Turn lanes in SF city](http://tasks.openstreetmap.us/project/21) | Mapping turn lanes on highways tertiary and up in SF city |09/02/16 | 10/02/16 | Completed |
 [Turn lanes in DC](http://tasks.openstreetmap.us/project/22) | Mapping turn lanes on highways tertiary and up in DC | 11/02/16 | 12/02/16 | Completed |
-[Turn lanes in LA](http://tasks.openstreetmap.us/project/23) | Mapping turn lanes on highways tertiary and up in LA | 12/02/16 |  |  |
-[Turn lanes in SF peninsula upto San Jose ](http://tasks.openstreetmap.us/project/24) | Mapping turn lanes on highways tertiary and up in SF peninsula |  |  |  |
+[Turn lanes in LA](http://tasks.openstreetmap.us/project/23) | Mapping turn lanes on highways tertiary and up in LA | 12/02/16 | 29/03/2016 | Completed |
+[Mapping missing Exit numbers in USA](https://github.com/mapbox/mapping/issues/165) | Mapping exit numbers in 9 states in US | 04/04/2016 | 13/04/2016 | |
+[Mapping Destination signs on US Motorways](https://github.com/mapbox/mapping/issues/169) | Mapping destinations for 9 states in US | 14/04/2016 | 29/04/2016 | |
+[Mapping Exit Numbers and Destinations in 30 US Cities](https://github.com/mapbox/mapping/issues/178#) | 02/05/2016 | 05/05/2016 | |
+[Turn Lanes in SF Bay](http://tasks.openstreetmap.us/project/35)| Mapping turn lanes in the whole SF Bay area | 05/05/2016 | 16/05/2016 | Completed |
+[Turn Lanes in Portland](http://tasks.openstreetmap.us/project/36) | Mapping turn lanes in Portland | 16/05/2016 | 17/05/2016 | Completed |

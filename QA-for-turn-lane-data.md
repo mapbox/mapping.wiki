@@ -91,6 +91,11 @@ These are the lanes marked with symbol representing both directions at a time.
 
 Tag used for such lanes are `turn:lanes:both_ways=*`
 
+Yellow lines on both sides of a lane also gives an indication of `turn:lanes:both_ways=*`
+
+![screen shot 2016-05-16 at 4 12 49 pm](https://cloud.githubusercontent.com/assets/1933377/15287587/8dd24396-1b81-11e6-8527-b84814804175.png)
+
+![screen shot 2016-05-16 at 4 13 00 pm](https://cloud.githubusercontent.com/assets/1933377/15287591/9165c50a-1b81-11e6-9521-93cea4b7be16.png)
 ### 11. Mapillary Plugin to verify turn lanes
 
 The imagery at some places is not very clear and at-times the turn-lanes are covered by cars. In situations like these `Mapillary plugin` can be used. If there is Mapillary imagery coverage in that area, they can used to verify the presence of turn-lanes.
@@ -116,3 +121,5 @@ In the above cases the areas with markings on the roads are not considered as a 
 These are the lanes specifically categorised to take U-turn or reverse-turn.
 
 ![screen shot 2016-03-14 at 2 25 28 pm](https://cloud.githubusercontent.com/assets/8401827/13776502/84944b6c-ead0-11e5-92fa-0bb2951760ef.png)
+
+### 14. 

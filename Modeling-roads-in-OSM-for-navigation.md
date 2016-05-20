@@ -7,7 +7,7 @@ For now, most common approach for road mapping is to trace roads following their
 
 ### What is a Way
 
-A Way in OSM represents road as a complex feature. First of all, it is a line that represents an object (road), which covers a specific **area** on the ground.  In order to show the shape  and contours of the road we may to draw a polygon and mark it accordingly. (See [`area:highway`=`*`](http://wiki.openstreetmap.org/wiki/Key:area:highway),  [description](http://wiki.openstreetmap.org/wiki/Proposed_features/Street_area) and [comprehensive mapping guide](http://wiki.openstreetmap.org/wiki/Proposed_features/area_highway/mapping_guidelines) in Wiki OSM)
+A Way in OSM represents road as a complex feature. First of all, it is a line that represents an object (road), which covers a specific **area** on the ground.  In order to show the shape  and contours of the road we may draw a polygon and mark it accordingly. (See [`area:highway`=`*`](http://wiki.openstreetmap.org/wiki/Key:area:highway),  [description](http://wiki.openstreetmap.org/wiki/Proposed_features/Street_area) and [comprehensive mapping guide](http://wiki.openstreetmap.org/wiki/Proposed_features/area_highway/mapping_guidelines) in Wiki OSM)
 
 ### What is a lane
 

@@ -1,0 +1,133 @@
+## What are turn restrictions?
+
+A turn restriction at a junction is represented by a [relation](http://wiki.openstreetmap.org/wiki/Relation) that has a set of tags describing the type of turn restriction. Turn restrictions, like `No-left-turn` and `No-U-turn`, regulate traffic flow at intersections and accurately mapping them is critical for calculating valid routes on a map. 
+
+![image](https://cloud.githubusercontent.com/assets/3423533/15504805/5d678d70-21de-11e6-8290-d20db2380d4d.png)
+
+## Traffic signs to be added
+
+Refer to the table given below to spot/match the traffic sign in the Mapillary image against the list of traffic signs and it also consists of the OSM tags: 
+
+
+Symbol | Description | OSM Tag | Node/Way/Relation | 
+------ | ----------- | ------- | ----------------- |
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/MUTCD_R3-27.svg/80px-MUTCD_R3-27.svg.png)| No straight through | restriction=no_straight_on | [Relation](http://wiki.openstreetmap.org/wiki/Relation:restriction) | 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/MUTCD_R3-1.svg/80px-MUTCD_R3-1.svg.png)| No Right Turn | restriction=no_right_turn | [Relation](http://wiki.openstreetmap.org/wiki/Relation:restriction) |
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/MUTCD_R3-2.svg/80px-MUTCD_R3-2.svg.png)| No Left Turn | restriction=no_left_turn | [Relation](http://wiki.openstreetmap.org/wiki/Relation:restriction) |
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/MUTCD_R3-3.svg/80px-MUTCD_R3-3.svg.png)| No Turns	| restriction=only_straight_on | [Relation](http://wiki.openstreetmap.org/wiki/Relation:restriction) |
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/MUTCD_R3-4.svg/80px-MUTCD_R3-4.svg.png)| No U-turn | restriction=no_u_turn | [Relation](http://wiki.openstreetmap.org/wiki/Relation:restriction) |
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/MUTCD_R3-18.svg/80px-MUTCD_R3-18.svg.png)| No Left or U-turn | restriction=no_left_turn; restriction=no_u_turn | [Relation](http://wiki.openstreetmap.org/wiki/Relation:restriction) |
+
+ _The last two columns of the table enlists the correct tagging convention for adding the traffic data to OpenStreetMap._
+
+
+## Prerequisites for mapping Turn Restrictions
+
+In order to be able to map traffic data easily, there are some plugins that JOSM needs to be configured with:
+
+  - **Plugins to be downloaded**:
+      - [Mapillary plugin for JOSM](http://blog.mapillary.com/update/2015/06/25/josm-mapillary.html): This plugin allows the user to view mapillary images in JOSM.
+      - [Turn restrictions plugin for JOSM](http://wiki.openstreetmap.org/wiki/JOSM/Plugins/Turnrestrictions): This plugin allows to add turn restrictions to the selected roads with ease.
+
+ ![mapi_plugins](https://cloud.githubusercontent.com/assets/1933377/11438854/cf4768fa-951d-11e5-819a-737d2e03342c.gif)
+  
+  - **Map-paint styles to be added**:
+      - traffic_signs: It displays all the existing traffic signs that have been already mapped on OSM.
+
+ ![mapi_paint](https://cloud.githubusercontent.com/assets/1933377/11442184/3493f780-9539-11e5-985a-ac6a9095dcee.gif)
+
+## Guide to use the mapillary and turn restriction plugins
+  
+  **Using the Mapillary plugin** 
+  
+  - The Mapillary imagery can be added by clicking on `imagery -> Mapillary` in JOSM. This will add the mapillary layer 
+      over the dataset layer.
+  - The explanation for how the plugin works can be found [here](http://blog.mapillary.com/update/2015/06/25/josm-mapillary.html).
+ 
+    **Note**: Every time a new data layer is added, you need to delete the existing **Mapillary layer** and add a new one
+
+**Using the turn restriction plugin**
+  - The explanation for how the turn restriction plugin works
+      can be found [here](https://www.youtube.com/watch?v=eREgLuuKhpc).
+
+
+## Start mapping Turn Restrictions
+
+- This **[Over-pass query](http://overpass-turbo.eu/s/gqp)** can be used to get the current count of turn-restrictions present in a city that one is going to work on. This will help us in determining the current state of restrictions and further help in calculating the number of restrictions added by the team.
+
+**Note:** Change the city name in the above query
+
+- Use the **[navigation data coverage on OSM](http://planemad.github.io/osm-navigation/#17.98/37.75208/-122.41839) map** to spot the Mapillary signage detections.
+- Turn on the `Turn Restrictions`, `Oneways` and `Mapillary Street Photos` layers in the above map
+- Click on the turn-restriction traffic symbols detected by Mapillary (which are denoted by green dots on the map) for it to open in JOSM
+
+![navigation](https://cloud.githubusercontent.com/assets/4470913/15466843/26bd5588-20f9-11e6-9eaa-0126e5c83c39.gif)
+- In the Mapillary layer in JOSM, detected traffic signs are represented by a tiny `red triangle` next to the green arrow. Please note that this layer might not be up-to-date.
+![screen shot 2015-11-27 at 1 41 55 pm](https://cloud.githubusercontent.com/assets/4470913/11436699/1fa70b72-950d-11e5-8e05-9e09013c1f64.png)
+
+- Probe the previous and next images as well as the satellite imagery data to get a clear idea of the surroundings and then compare them with the existing Mapillary image to find the exact location of the `traffic-sign`.
+
+![turn_res](https://cloud.githubusercontent.com/assets/1933377/11443497/a109430c-9543-11e5-8ef9-6907269d6145.gif)
+
+- Be cautious while adding an `U-turn` via a way in OSM, here is how you add it:
+  - Select the participating ways
+  - Go to `Presets -> Relations -> Turn Restrictions`
+  - Select `no_u_turn` in the `Restriction` field from the drop-down and click on `New Relation`
+  - In the `Members` section add the respective roles for all the ways enlisted
+
+![u-turn](https://cloud.githubusercontent.com/assets/4470913/15538899/ae22ff9c-229c-11e6-8d82-08b9e18c5540.gif)
+
+
+  **Note**
+  - To get a better idea about the area/road and to see the clear image, always inspect multiple consecutive images.
+  - With the help of the plugins, look for **traffic restrictions icons** at junctions which are already present on the road/area.
+  - We should avoid adding `turn restriction` to roads that are leading to one-ways going in the opposite direction, like the example below. It will only result in redundant data:
+  
+   ![screen_shot_2015-11-30_at_11_36_26_pm](https://cloud.githubusercontent.com/assets/4470913/11480317/deeac0c6-97bc-11e5-8d0a-852e3ae2f69f.png)
+  _Here we should avoid adding `turn-restriction` as it will result in redundant data_
+   ![screen shot 2016-05-24 at 6 37 06 pm](https://cloud.githubusercontent.com/assets/4470913/15538956/1a068350-229d-11e6-9931-56770c643131.png)
+  _This situation is a clear indication of a redundant restriction_
+  - Add a conditional restrictions when specific conditions are written on the turn-restriction sign-board.
+     - On certain times of the day. eg. Restriction during peak hours 7AM-10AM
+     - On a certain day of the year. eg. Restriction on baseball game days only
+
+## Adding Conditional turn restrictions
+
+**Special cases**
+* [Conditional restrictions](http://wiki.openstreetmap.org/wiki/Conditional_restrictions) during peak hours are common in SF. Tag them as `restriction:conditional=no_left_turn @ (Mo-Sa 07:00-09:00,16:00-18:00)`<br>![](https://cloud.githubusercontent.com/assets/4470913/14850426/9d4643f8-0c96-11e6-8c0c-dc94887e1613.png)
+* Conditional restriction during baseball games. Ignore<br>
+<img width="205" alt="screenshot 2016-04-27 16 51 33" src="https://cloud.githubusercontent.com/assets/126868/14850687/6208c57a-0c98-11e6-8535-2d434b9bf8fe.png">
+
+* In the case below, we are leaning towards adding this as a regular `restriction` since it applies for all regular personal vehicles.
+
+![screenshot 2016-05-02 12 01 18](https://cloud.githubusercontent.com/assets/12103383/14948422/b9f1838a-105d-11e6-9604-2781de0d6d96.png)
+
+* If you come across the below instance where the restriction is applicable only on `School Days`. Per discussion we will be adding the restriction for `Monday - Friday`
+
+![screen shot 2016-05-06 at 2 57 43 pm](https://cloud.githubusercontent.com/assets/1933377/15074787/7c6594d4-13be-11e6-9c01-1d277070960e.png)
+
+## Caution🚨 
+
+* Be careful with interpreting signage and don't blindly follow Mapillary. This is a sign for no free right that Mapillary interpreted as `no-right-turn`. This is NOT a turn restriction, always ask if there is any doubt.
+<br><img width="232" alt="screenshot 2016-04-26 21 39 06" src="https://cloud.githubusercontent.com/assets/126868/14825399/67567b40-0bf7-11e6-9b61-dc875160ccc1.png">
+
+* The location and bearing of the Mapillary photo is not reliable and is prone to usual GPS errors. Cross check the photograph with the map to confirm you are looking at the intersection from the correct bearing. This photograph is facing the reverse of actual heading.<br> 
+<img width="835" alt="screenshot 2016-04-27 12 28 12" src="https://cloud.githubusercontent.com/assets/126868/14844241/91873ce8-0c73-11e6-9785-a591f8534f89.png">
+
+* Mapillary will detect only one sign type per image. Lookout for multiple restrictions in the image<br>
+<img width="178" alt="screenshot 2016-04-27 17 49 34" src="https://cloud.githubusercontent.com/assets/126868/14851913/a6235e66-0ca0-11e6-8180-366006e7fc7b.png">
+
+* Sometimes the **turn restrictions plugin** does not detect the correct signs i.e. eventhough it's a `no-right-turn`, the plugin detects it as `no-left-turn`. So be extra sure before adding the restriction
+![turn_restrictions_plugin_bug](https://cloud.githubusercontent.com/assets/4470913/15529626/4f438044-226c-11e6-919e-02481acb5ad1.gif)
+
+* There might be an offset in the Mapillary images, that is the image may appear after/before the actual location. It is ideal to inspect the previous and next images and also look for road names and other clues from the satellite imagery to verify it's exact location and bearing.
+![offset_mapillary](https://cloud.githubusercontent.com/assets/4470913/15539155/712f0296-229e-11e6-8675-fecc95f4be51.png)
+
+
+
+**Reference**
+
+- OSM tags for routing http://wiki.openstreetmap.org/wiki/OSM_tags_for_routing
+- Turn restrictions http://wiki.openstreetmap.org/wiki/Relation:restriction
+- Access restrictions http://wiki.openstreetmap.org/wiki/Key:access
+- Conditional restrictions http://wiki.openstreetmap.org/wiki/Conditional_restrictions

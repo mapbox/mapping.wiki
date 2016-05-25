@@ -12,4 +12,6 @@ Navigational devices help people to get from one place to the other. The operati
 
 #### 4. [Mapping guide for Exit number and destination mapping](https://github.com/mapbox/mapping/wiki/Mapping-Guide-for-Adding-Exit-Numbers-and-Destinations-to-the-motorways-using-Mapillary)
 
-#### 5. [Mapping projects related to navigation](https://github.com/mapbox/mapping/wiki/Mapping-projects-related-to-navigation)
+#### 5. [Mapping guide for adding turn restrictions using Mapillary](https://github.com/mapbox/mapping/wiki/Mapping-guide-for-adding-turn-restrictions-using-Mapillary)
+
+#### 6. [Mapping projects related to navigation](https://github.com/mapbox/mapping/wiki/Mapping-projects-related-to-navigation)

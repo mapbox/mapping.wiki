@@ -12,3 +12,6 @@ Location | Description|Start|End(ETA)|Validation
 [Mapping Exit Numbers and Destinations in 30 US Cities](https://github.com/mapbox/mapping/issues/178#) | Mapping exit numbers and destination in top 30 cities in US | 02/05/2016 | 05/05/2016 | |
 [Turn Lanes in SF Bay](http://tasks.openstreetmap.us/project/35)| Mapping turn lanes in the whole SF Bay area | 05/05/2016 | 16/05/2016 | Completed |
 [Turn Lanes in Portland](http://tasks.openstreetmap.us/project/36) | Mapping turn lanes in Portland | 16/05/2016 | 17/05/2016 | Completed |
+[A trial on adding turn restrictions using Mapillary imagery](https://github.com/mapbox/mapping/issues/139)| Mapping turn restrictions in Washington D C, Boston. Compared the JOSM plugin for Mapillary and fork of iD| 24/11/2015|29/04/2016| Trial completed |
+[Mapping turn restrictions using Mapillary in San Francisco](https://github.com/mapbox/mapping/issues/177)| Mapping turn restrictions in SF | 29/04/2016 | | |
+[Mapping turn-restrictions for navigation in 30 cities in US](https://github.com/mapbox/mapping/issues/187)| Mapping turn restrictions in top 30 US cities| 24/05/2016 | | |

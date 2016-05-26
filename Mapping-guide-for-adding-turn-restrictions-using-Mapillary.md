@@ -53,7 +53,7 @@ In order to be able to map traffic data easily, there are some plugins that JOSM
 
 ## Start mapping Turn Restrictions
 
-- This **[Over-pass query](http://overpass-turbo.eu/s/gqp)** can be used to get the current count of turn-restrictions present in a city that one is going to work on. This will help us in determining the current state of restrictions and further help in calculating the number of restrictions added by the team.
+- This **[Over-pass query](http://overpass-turbo.eu/s/grv)** can be used to get the current count of turn-restrictions present in a city that one is going to work on. This will help us in determining the current state of restrictions and further help in calculating the number of restrictions added by the team.
 
 **Note:** Change the city name in the above query
 

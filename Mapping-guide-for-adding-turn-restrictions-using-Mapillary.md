@@ -131,3 +131,5 @@ In order to be able to map traffic data easily, there are some plugins that JOSM
 - Turn restrictions http://wiki.openstreetmap.org/wiki/Relation:restriction
 - Access restrictions http://wiki.openstreetmap.org/wiki/Key:access
 - Conditional restrictions http://wiki.openstreetmap.org/wiki/Conditional_restrictions
+
+**Spanish version [here](https://github.com/mapbox/mapping/wiki/Gu%C3%ADa-de-mapeo-para-a%C3%B1adir-restricciones-de-giro-utilizando-mapillary)!**

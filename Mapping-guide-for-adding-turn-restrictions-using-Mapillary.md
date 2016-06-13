@@ -57,7 +57,7 @@ In order to be able to map traffic data easily, there are some plugins that JOSM
 
 **Note:** Change the city name in the above query
 
-- Use the **[navigation data coverage on OSM](http://planemad.github.io/osm-navigation-map/#17.98/37.75208/-122.41839) map** to spot the Mapillary signage detections.
+- Use the **[navigation data coverage on OSM](http://mapbox.github.io/osm-navigation-map/#9.56/37.8188/-122.5575) map** to spot the Mapillary signage detections.
 - Turn on the `Turn Restrictions`, `Oneways` and `Mapillary Street Photos` layers in the above map
 - Click on the turn-restriction traffic symbols detected by Mapillary (which are denoted by green dots on the map) for it to open in JOSM
 

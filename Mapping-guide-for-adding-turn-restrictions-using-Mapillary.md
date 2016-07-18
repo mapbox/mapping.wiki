@@ -48,7 +48,7 @@ In order to be able to map traffic data easily, there are some plugins that JOSM
 
 **Using the turn restriction plugin**
   - The explanation for how the turn restriction plugin works
-      can be found [here](https://www.youtube.com/watch?v=eREgLuuKhpc).
+      can be found [here](http://overpass-turbo.eu/s/gTO).
 
 
 ## Start mapping Turn Restrictions

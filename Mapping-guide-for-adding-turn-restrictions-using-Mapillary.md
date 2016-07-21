@@ -111,6 +111,11 @@ In order to be able to map traffic data easily, there are some plugins that JOSM
 * Be careful with interpreting signage and don't blindly follow Mapillary. This is a sign for no free right that Mapillary interpreted as `no-right-turn`. This is NOT a turn restriction, always ask if there is any doubt.
 <br><img width="232" alt="screenshot 2016-04-26 21 39 06" src="https://cloud.githubusercontent.com/assets/126868/14825399/67567b40-0bf7-11e6-9b61-dc875160ccc1.png">
 
+* Be careful while interpreting such signs, these indicate that **left turn** cannot be taken when the signal is red, otherwise it is permitted to turn left. We are not adding this restriction.
+
+![no_right_turn_on_red_sign](https://cloud.githubusercontent.com/assets/4470913/17021102/28acf658-4f63-11e6-8266-b380071706c4.jpeg)
+_Picture by Share Bear - Own work, Public Domain, https://commons.wikimedia.org/w/index.php?curid=8626974_
+
 * The location and bearing of the Mapillary photo is not reliable and is prone to usual GPS errors. Cross check the photograph with the map to confirm you are looking at the intersection from the correct bearing. This photograph is facing the reverse of actual heading.<br> 
 <img width="835" alt="screenshot 2016-04-27 12 28 12" src="https://cloud.githubusercontent.com/assets/126868/14844241/91873ce8-0c73-11e6-9785-a591f8534f89.png">
 

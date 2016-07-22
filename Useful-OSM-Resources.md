@@ -24,6 +24,7 @@ The OSM ecosystem has an array of tools that you can use to extract, modify, vis
 - [tippecanoe](https://github.com/mapbox/tippecanoe) Builds vector tilesets from large collections of GeoJSON features 
 - [Collection of useful GeoJSON tools](https://github.com/tmcw/awesome-geojson)
 - [toGeoJSON](http://mapbox.github.io/togeojson/) toGeoJSON turns KML & GPX into GeoJSON
+- [Forrest](http://tristen.ca/forrest/) to quickly geocode a CSV using the Mapbox geocoder
 
 
 #### Visualization

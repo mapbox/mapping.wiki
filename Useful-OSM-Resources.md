@@ -26,6 +26,8 @@ The OSM ecosystem has an array of tools that you can use to extract, modify, vis
 - [toGeoJSON](http://mapbox.github.io/togeojson/) toGeoJSON turns KML & GPX into GeoJSON
 - [Forrest](http://tristen.ca/forrest/) to quickly geocode a CSV using the Mapbox geocoder
 
+### Concepts
+- [Taggging architecture](http://www.openstreetmap.org/user/BushmanK/diary/39121)
 
 #### Visualization
 - [OSM Changes Visualization](https://github.com/ericfischer/osm-animate)

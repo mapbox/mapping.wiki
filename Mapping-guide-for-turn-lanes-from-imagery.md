@@ -3,7 +3,7 @@
 A turn lane is an auxiliary lane demarcated on the road to specify directions to ongoing vehicles.
 Turn lanes serve two purposes:
  * Provide directional information to the ongoing vehicles and
- * Provide the lane information to be choosen for the vehicles changing their direction
+ * Provide the lane information to be chosen for the vehicles changing their direction
 
 ### Types of turn lanes
 
@@ -80,4 +80,4 @@ JOSM help us to handle them. But sometimes we are faced with not properly denote
 ### Further reading: 
 * [Mapping turn lanes: OSM wiki](http://wiki.openstreetmap.org/wiki/Key:turn)
 * [Mapping turn lanes in OpenStreetMap by Andrey Golovin](https://www.mapbox.com/blog/turn-lanes-mapping/)
-* Diary post by @Andygol : [Mapping turn lanes in OpenStreetMap](http://www.openstreetmap.org/user/andygol/diary/35489#newcomment)
+* Diary post by @Andygol : [Mapping turn lanes in OpenStreetMap](http://www.openstreetmap.org/user/andygol/diary/35489#)

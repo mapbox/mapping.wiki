@@ -14,4 +14,7 @@ In a bid to improve navigation data in OpenStreetMap, various mapping sprints to
 
 #### 5. [Mapping guide for adding turn restrictions using Mapillary](https://github.com/mapbox/mapping/wiki/Mapping-guide-for-adding-turn-restrictions-using-Mapillary)
 
+ 
+* **5.1. [QA for turn restrictions](https://github.com/mapbox/mapping/wiki/QA-on-mapping-turn-restrictions)**
+
 #### 6. [Mapping projects related to navigation](https://github.com/mapbox/mapping/wiki/Mapping-projects-related-to-navigation)

@@ -20,6 +20,21 @@ Symbol | Description | OSM Tag | Node/Way/Relation |
 
  _The last two columns of the table enlists the correct tagging convention for adding the traffic data to OpenStreetMap._
 
+
+## Using OSM Navigation Map
+
+The [Navigation map](http://mapbox.github.io/osm-navigation-map/) helps us in recognizing the detected signage overlay from Mapillary on the map. These signage are represented using small circles in 3 colours:
+
+- **Green** - to be validated
+- **Blue** - Reviewed and found valid
+- **Yellow** - Reviewed and found redundant
+- **Red** - Reviewed and found invalid
+
+When we click on the green circle, the area is automatically opened in JOSM and popup to select the review is opened in the Navigation map. The same can be opened in iD editor by clicking on **Edit Map** button on top right of the popup. Once done with the review, please add your OSM username.
+
+![](https://cloud.githubusercontent.com/assets/126868/16987647/ffa78c4a-4eaa-11e6-8bfd-b509b20e482b.gif)
+
+
 ## Mapping turn restrictions with iD editor
 
 The new version of iD, the web editor for OpenStreetMap, makes it even simpler to add turn restrictions to OpenStreetMap.

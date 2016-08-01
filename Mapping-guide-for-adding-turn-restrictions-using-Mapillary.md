@@ -20,8 +20,30 @@ Symbol | Description | OSM Tag | Node/Way/Relation |
 
  _The last two columns of the table enlists the correct tagging convention for adding the traffic data to OpenStreetMap._
 
+## Mapping turn restrictions with iD editor
 
-## Prerequisites for mapping Turn Restrictions
+The new version of iD, the web editor for OpenStreetMap, makes it even simpler to add turn restrictions to OpenStreetMap.
+
+### Adding Absolute Turn Restriction:
+![epl4xsg](https://cloud.githubusercontent.com/assets/17887418/17285386/fe7453f6-57df-11e6-9d1d-e65ba060bc0b.gif)
+
+### Adding Conditional Turn Restriction:
+ ![conditional tr](https://cloud.githubusercontent.com/assets/17887418/17285391/055b6240-57e0-11e6-9c9f-16880b5c6cd2.gif)
+
+#### Mapillary overlay and Traffic Sign Overlay:
+ Mapillary has an efficient tool in iD that helps in seeing detected restrictions. Here's how you enable it:
+ 
+ ![traffic overlay mapillary](https://cloud.githubusercontent.com/assets/17887418/17285393/069163a8-57e0-11e6-9564-293d91b276bc.gif)
+
+#### Pain Points in adding Turn Restrictions in iD editor:
+1. iD editor provides no way of adding a `no_u_turn` restrictions via way. If there is a via way `no_u_turn`, you have to add it using JOSM editor.
+ 
+ ![image](https://cloud.githubusercontent.com/assets/17887418/17285567/1a145830-57e1-11e6-8e2f-0581bc16695e.png)
+
+2. In certain cases, adding [no_u_turn turn via node](https://github.com/mapbox/mapping/issues/213#issuecomment-234221535) is also not possible. For such cases, it is better to add it using JOSM.
+
+
+# Mapping turn restrictions with JOSM
 
 In order to be able to map traffic data easily, there are some plugins that JOSM needs to be configured with:
 
@@ -29,12 +51,12 @@ In order to be able to map traffic data easily, there are some plugins that JOSM
       - [Mapillary plugin for JOSM](http://blog.mapillary.com/update/2015/06/25/josm-mapillary.html): This plugin allows the user to view mapillary images in JOSM.
       - [Turn restrictions plugin for JOSM](http://wiki.openstreetmap.org/wiki/JOSM/Plugins/Turnrestrictions): This plugin allows to add turn restrictions to the selected roads with ease.
 
- ![mapi_plugins](https://cloud.githubusercontent.com/assets/1933377/11438854/cf4768fa-951d-11e5-819a-737d2e03342c.gif)
+  ![mapi_plugins](https://cloud.githubusercontent.com/assets/1933377/11438854/cf4768fa-951d-11e5-819a-737d2e03342c.gif)
   
   - **Map-paint styles to be added**:
       - traffic_signs: It displays all the existing traffic signs that have been already mapped on OSM.
 
- ![mapi_paint](https://cloud.githubusercontent.com/assets/1933377/11442184/3493f780-9539-11e5-985a-ac6a9095dcee.gif)
+  ![mapi_paint](https://cloud.githubusercontent.com/assets/1933377/11442184/3493f780-9539-11e5-985a-ac6a9095dcee.gif)
 
 ## Guide to use the mapillary and turn restriction plugins
   
@@ -59,15 +81,17 @@ In order to be able to map traffic data easily, there are some plugins that JOSM
 
 - Use the **[navigation data coverage on OSM](http://mapbox.github.io/osm-navigation-map/#9.56/37.8188/-122.5575) map** to spot the Mapillary signage detections.
 - Turn on the `Turn Restrictions`, `Oneways` and `Mapillary Street Photos` layers in the above map
-- Click on the turn-restriction traffic symbols detected by Mapillary (which are denoted by green dots on the map) for it to open in JOSM
+- Click on the turn-restriction traffic symbols detected by Mapillary (which are denoted by green dots on the map) for it to open in JOSM.
 
-![navigation](https://cloud.githubusercontent.com/assets/4470913/15466843/26bd5588-20f9-11e6-9eaa-0126e5c83c39.gif)
+  ![navigation](https://cloud.githubusercontent.com/assets/4470913/15466843/26bd5588-20f9-11e6-9eaa-0126e5c83c39.gif)
+
 - In the Mapillary layer in JOSM, detected traffic signs are represented by a tiny `red triangle` next to the green arrow. Please note that this layer might not be up-to-date.
-![screen shot 2015-11-27 at 1 41 55 pm](https://cloud.githubusercontent.com/assets/4470913/11436699/1fa70b72-950d-11e5-8e05-9e09013c1f64.png)
+
+  ![screen shot 2015-11-27 at 1 41 55 pm](https://cloud.githubusercontent.com/assets/4470913/11436699/1fa70b72-950d-11e5-8e05-9e09013c1f64.png)
 
 - Probe the previous and next images as well as the satellite imagery data to get a clear idea of the surroundings and then compare them with the existing Mapillary image to find the exact location of the `traffic-sign`.
 
-![turn_res](https://cloud.githubusercontent.com/assets/1933377/11443497/a109430c-9543-11e5-8ef9-6907269d6145.gif)
+  ![turn_res](https://cloud.githubusercontent.com/assets/1933377/11443497/a109430c-9543-11e5-8ef9-6907269d6145.gif)
 
 - Be cautious while adding an `U-turn` via a way in OSM, here is how you add it:
   - Select the participating ways
@@ -75,10 +99,11 @@ In order to be able to map traffic data easily, there are some plugins that JOSM
   - Select `no_u_turn` in the `Restriction` field from the drop-down and click on `New Relation`
   - In the `Members` section add the respective roles for all the ways enlisted
 
-![u-turn](https://cloud.githubusercontent.com/assets/4470913/15538899/ae22ff9c-229c-11e6-8d82-08b9e18c5540.gif)
+
+  ![u-turn](https://cloud.githubusercontent.com/assets/4470913/15538899/ae22ff9c-229c-11e6-8d82-08b9e18c5540.gif)
 
 
-  **Note**
+ **Note**
   - To get a better idea about the area/road and to see the clear image, always inspect multiple consecutive images.
   - With the help of the plugins, look for **traffic restrictions icons** at junctions which are already present on the road/area.
   - We should avoid adding `turn restriction` to roads that are leading to one-ways going in the opposite direction, like the example below. It will only result in redundant data:
@@ -100,64 +125,11 @@ In order to be able to map traffic data easily, there are some plugins that JOSM
 
 * In the case below, we are leaning towards adding this as a regular `restriction` since it applies for all regular personal vehicles.
 
-![screenshot 2016-05-02 12 01 18](https://cloud.githubusercontent.com/assets/12103383/14948422/b9f1838a-105d-11e6-9604-2781de0d6d96.png)
+  ![screenshot 2016-05-02 12 01 18](https://cloud.githubusercontent.com/assets/12103383/14948422/b9f1838a-105d-11e6-9604-2781de0d6d96.png)
 
 * If you come across the below instance where the restriction is applicable only on `School Days`. Per discussion we will be adding the restriction for `Monday - Friday`
 
-![screen shot 2016-05-06 at 2 57 43 pm](https://cloud.githubusercontent.com/assets/1933377/15074787/7c6594d4-13be-11e6-9c01-1d277070960e.png)
-
-## Caution🚨 
-
-* Be careful with interpreting signage and don't blindly follow Mapillary. This is a sign for no free right that Mapillary interpreted as `no-right-turn`. This is NOT a turn restriction, always ask if there is any doubt.
-<br><img width="232" alt="screenshot 2016-04-26 21 39 06" src="https://cloud.githubusercontent.com/assets/126868/14825399/67567b40-0bf7-11e6-9b61-dc875160ccc1.png">
-
-* Be careful while interpreting such signs, these indicate that **left turn** cannot be taken when the signal is red, otherwise it is permitted to turn left. We are not adding such turn restrictions.
-
-![no_right_turn_on_red_sign](https://cloud.githubusercontent.com/assets/4470913/17021102/28acf658-4f63-11e6-8266-b380071706c4.jpeg)
-_Picture by Share Bear - Own work, Public Domain, https://commons.wikimedia.org/w/index.php?curid=8626974_
-
-* The location and bearing of the Mapillary photo is not reliable and is prone to usual GPS errors. Cross check the photograph with the map to confirm you are looking at the intersection from the correct bearing. This photograph is facing the reverse of actual heading.<br> 
-<img width="835" alt="screenshot 2016-04-27 12 28 12" src="https://cloud.githubusercontent.com/assets/126868/14844241/91873ce8-0c73-11e6-9785-a591f8534f89.png">
-
-* Mapillary will detect only one sign type per image. Lookout for multiple restrictions in the image<br>
-<img width="178" alt="screenshot 2016-04-27 17 49 34" src="https://cloud.githubusercontent.com/assets/126868/14851913/a6235e66-0ca0-11e6-8180-366006e7fc7b.png">
-
-* Sometimes the **turn restrictions plugin** does not detect the correct signs i.e. eventhough it's a `no-right-turn`, the plugin detects it as `no-left-turn`. So be extra sure before adding the restriction
-![turn_restrictions_plugin_bug](https://cloud.githubusercontent.com/assets/4470913/15529626/4f438044-226c-11e6-919e-02481acb5ad1.gif)
-
-* There might be an offset in the Mapillary images, that is the image may appear after/before the actual location. It is ideal to inspect the previous and next images and also look for road names and other clues from the satellite imagery to verify it's exact location and bearing.
-![offset_mapillary](https://cloud.githubusercontent.com/assets/4470913/15539155/712f0296-229e-11e6-8675-fecc95f4be51.png)
-
-
-* In the below image, there is a no_left_turn sign board as detected from the Mapillary image. This sign board means that there is a ```no_turn_restriction``` ahead. But this signage itself is not a turn restriction, so we are not mapping this.
-[![screenshot 2016-07-26 15 31 15](https://cloud.githubusercontent.com/assets/8921295/17133998/03bf2e10-5346-11e6-949f-dcd4f554560b.png)](https://cloud.githubusercontent.com/assets/8921295/17133964/e83159fc-5345-11e6-935a-5b535390f730.jpg)
-
-
-## Other cases
-
-**Case:1**
-
-* For the below image, the text on the sign board in French means "Wait for arrow to
-turn left" which we are ignoring. The ```no_u_turn``` is independent of the text sign board which we are mapping.
-
-[![screenshot 2016-07-26 14 34 36](https://cloud.githubusercontent.com/assets/8921295/17132558/efc2a398-533f-11e6-93d7-7dc0e87978ae.png)](https://d1cuyjsrcm0gby.cloudfront.net/4ZA3OT0nHoDQ7F7JILG-pg/thumb-2048.jpg)
-
-
-**Case:2**
-
-
-* In the below image, the first board for ```no_left_turn``` says Monday to Friday 8am-10am and 3pm-7pm (Lun-Ven 8h-10h,15h-19h in French). The second board is a ```no_u_turn``` **except authorized vehicles**. In this case, first one would be a conditional turn restriction; second, an absolute ```no_u_turn``` turn restriction.
-
-[![screenshot 2016-07-26 14 48 15](https://cloud.githubusercontent.com/assets/8921295/17132580/093ab860-5340-11e6-9863-ffe150f7c8c8.png)](https://d1cuyjsrcm0gby.cloudfront.net/IYi6WjwOQDnPW1HTTGyh8A/thumb-2048.jpg)
-
-**Case:3**
-
-* The below image indicates that all the drivers (no matter the lane they are on) must follow this/these direction(s) at the intersection. This means that the driver needs to only turn right/left on the days mentioned in the sign and during that duration of the day.
-
-**Syntax to be used:** `restriction:conditional=only_right_turn @ (Mo-Fr 07:00-09:00,16:00-18:00)`
-
-![image](https://cloud.githubusercontent.com/assets/3423533/17128539/0b5166e0-532b-11e6-96e6-69d21603f183.png)
-
+  ![screen shot 2016-05-06 at 2 57 43 pm](https://cloud.githubusercontent.com/assets/1933377/15074787/7c6594d4-13be-11e6-9c01-1d277070960e.png)
 
 
 

@@ -12,7 +12,7 @@ Tenga cuidado con la interpretación de señalización y siempre verificar la su
 Una restricción similar que se encuentra en Canadá muestra que la curva de la izquierda no se puede tomar cuando la señal es de color rojo, de lo contrario se le permite girar a la izquierda. No estamos añadiendo tales restricciones de giro.
 
 ![no_right_turn_on_red_sign](https://cloud.githubusercontent.com/assets/4470913/17021102/28acf658-4f63-11e6-8266-b380071706c4.jpeg)
-_Imagen por BearShare - Trabajo propio - [Dominio Públco](https://commons.wikimedia.org/w/index.php?curid=8626974)_
+_Imagen por BearShare - Trabajo propio - [Dominio Público](https://commons.wikimedia.org/w/index.php?curid=8626974)_
 
 **2. Localización y dirección de la superposición de la Señalización de Mapillary**
 

@@ -21,6 +21,39 @@ Símbolo | Descripción | Etiqueta OSM | Nodo/Camino/Relación |
 
  _Las dos últimas columnas de la tabla enumera la convención del etiquetado correcto para la adición de datos de tráfico a OpenStreetMap._
 
+## Usar el Mapa de navegación de OSM
+
+El [Mapa de navegación](http://mapbox.github.io/osm-navigation-map/) nos ayuda en el reconocimiento de la superposición de señalización detectada a partir de mapillary en el mapa. Estos letreros están representados mediante pequeños círculos en 3 colores:
+
+- **Verde** - para validar
+- **Azul** - revisado y validado
+- **Amarillo** - revisado y considerado redundante
+- **Rojo** - revisado e invalidado
+
+Cuando se hace clic en el círculo verde, el área se abre automáticamente en JOSM y se abre una ventana emergente  en el mapa de navegación para seleccionar la revisión. Lo mismo se puede abrir en el editor iD haciendo clic en el botón *Editar mapa* en la parte superior derecha de la ventana emergente. Una vez hecho esto con la revisión, por favor agregue su nombre de usuario de OSM.
+
+![](https://cloud.githubusercontent.com/assets/126868/16987647/ffa78c4a-4eaa-11e6-8bfd-b509b20e482b.gif)
+
+## Mapear restricciones de giro con el editor iD
+La nueva versión de iD, el editor web de OpenStreetMap, hace que sea aún más fácil de poner restricciones de giro a OpenStreetMap.
+
+### Agregar restricción de giro absolutas:
+![epl4xsg](https://cloud.githubusercontent.com/assets/17887418/17285386/fe7453f6-57df-11e6-9d1d-e65ba060bc0b.gif)
+
+### Adición de restricción de giro condicionales:
+ ![conditional tr](https://cloud.githubusercontent.com/assets/17887418/17285391/055b6240-57e0-11e6-9c9f-16880b5c6cd2.gif)
+
+#### Superposición de Mapillary y superposición de la señales de tráfico:
+Mapillary tiene una herramienta eficaz en iD que ayuda a ver las restricciones detectadas. He aquí cómo puede habilitarlo:
+ 
+ ![traffic overlay mapillary](https://cloud.githubusercontent.com/assets/17887418/17285393/069163a8-57e0-11e6-9564-293d91b276bc.gif)
+
+#### Puntos de dolor en la adición de restricciones de giro en el editor iD:
+1. El editor iD no proporciona ninguna manera de añadir una calle vía a `no_u_turn`. Si hay un camino vía de `no_u_turn`, hay que añadir que el uso de editor de JOSM..
+ 
+ ![image](https://cloud.githubusercontent.com/assets/17887418/17285567/1a145830-57e1-11e6-8e2f-0581bc16695e.png)
+
+2. En algunos casos, agregar [no_u_turn nodo vía de giro](https://github.com/mapbox/mapping/issues/213#issuecomment-234221535) tampoco es posible. Para estos casos, es mejor añadirla utilizando JOSM.
 
 ## Requisitos previos para el mapeo de restricciones de giro
 

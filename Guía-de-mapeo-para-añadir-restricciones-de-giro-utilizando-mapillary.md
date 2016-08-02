@@ -96,6 +96,7 @@ Con el fín de mapear fácilmente los datos de tráfico, hay algunos plugins con
 
 ![navigation](https://cloud.githubusercontent.com/assets/4470913/15466843/26bd5588-20f9-11e6-9eaa-0126e5c83c39.gif)
 - En la capa de Mapillary en JOSM, las señales de tráfico detectados están representados por un pequeño `triángulo rojo` junto a la flecha verde. Por favor tenga en cuenta que esta capa podría no estar actualizado.
+
 ![screen shot 2015-11-27 at 1 41 55 pm](https://cloud.githubusercontent.com/assets/4470913/11436699/1fa70b72-950d-11e5-8e05-9e09013c1f64.png)
 
 - Sondear las imágenes anteriores y siguientes , así como los datos de la imágen satélital para obtener una idea clara de los alrededores y luego compararlas con la imágen de mapillary existente para encontrar la ubicación exacta de la `señal de tráfico`.

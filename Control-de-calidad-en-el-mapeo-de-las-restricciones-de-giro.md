@@ -2,7 +2,7 @@ Durante el mapeo de restricciones de giro en varias ciudades, nos hemos encontra
 
 ----
 
-### Precaución con estas restricciones de giro 🚨 
+### Precaución con estas restricciones de giro
 
 **1. Restriciones en Rojo**
 

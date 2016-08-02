@@ -125,8 +125,25 @@ Con el fín de mapear fácilmente los datos de tráfico, hay algunos plugins con
 * Es posible que se produzca un desvío en las imágenes mapillary, es decir, la imagen puede aparecer después/antes de la ubicación real. Es ideal inspeccionar las imágenes anteriores y siguientes y también buscar nombres de calles y otras pistas de las imágenes satelitales para verificar su ubicación exacta.
 ![offset_mapillary](https://cloud.githubusercontent.com/assets/4470913/15539155/712f0296-229e-11e6-8675-fecc95f4be51.png)
 
+## Agregación de restricciones de giro condicionales
+
+**Casos especiales**
+* [Las restricciones condicionales](http://wiki.openstreetmap.org/wiki/Conditional_restrictions) durante las horas pico son comunes en San Francisco. Etiquetarlas como `restriction:conditional=no_left_turn @ (Mo-Sa 07:00-09:00,16:00-18:00)`<br>![](https://cloud.githubusercontent.com/assets/4470913/14850426/9d4643f8-0c96-11e6-8c0c-dc94887e1613.png)
+
+* La restricción condicional durante los partidos de béisbol. Ignorar<br>
+<img width="205" alt="screenshot 2016-04-27 16 51 33" src="https://cloud.githubusercontent.com/assets/126868/14850687/6208c57a-0c98-11e6-8535-2d434b9bf8fe.png">
+
+* En el caso siguiente, nos inclinamos hacia agregar esto como una `restricción` regular desde que se aplica para todos los vehículos personales regulares.
+
+  ![screenshot 2016-05-02 12 01 18](https://cloud.githubusercontent.com/assets/12103383/14948422/b9f1838a-105d-11e6-9604-2781de0d6d96.png)
+
+* Si se encuentra con el ejemplo de abajo, donde la restricción es aplicable sólo en los `días escuela`. Por discusión vamos a añadir la restricción de `Lunes - Viernes`
+
+  ![screen shot 2016-05-06 at 2 57 43 pm](https://cloud.githubusercontent.com/assets/1933377/15074787/7c6594d4-13be-11e6-9c01-1d277070960e.png)
 
 
+Revisa [la página de control de calidad en el mapeo de restricciones de giro](https://github.com/mapbox/mapping/wiki/Control-de-calidad-en-el-mapeo-de-las-restricciones-de-giro) para entender los casos especiales de restricciones de giro con los que se puede encontrar.
+ 
 **Referencia**
 
 - Etiquetas OSM para enrrutamiento http://wiki.openstreetmap.org/wiki/OSM_tags_for_routing

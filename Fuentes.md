@@ -1,6 +1,24 @@
 [« Guía: Mapeoando con OpenStreetMap](https://github.com/mapbox/mapping/wiki/Mapeando-con-OpenStreetMap)
 
-La mayoría de los datos de OpenStreetMap o bien es encuestada, trazada a partir de imágenes de satélite o importados de fuentes de terceros.
+Piense en las características del mundo real como calles, ríos, casas y ciudades. Cada característica en OpenStreetMap se deriva de una observación del mundo real. Las observaciones pueden ser hechas en estudios sobre el terreno, a través de sensores, como el GPS, a partir de imágenes de satélite, a partir de fotografías o pueden ser copiados de datos de terceros. Seleccinar la fuente _apropiada_ y traducirlo _correctamente_ en OpenStreetMap es sumamente importante - esta es la definición de gran mapeo.
+
+*Fuentes apropiadas*
+Mientras se mapea, es absolutamente importante asegurarse de que la información que se añade al mapa se obtiene adecuadamente - no importa la fuente de la que se traza ya sean imágenes o importaciones. No sirve de nada en absoluto agregar información al mapa que no podemos referenciar adecuadamente. Si no está seguro de si una fuente está bien para añadir, no lo agregue.
+
+Estos son algunos ejemplos de qué fuentes es conveniente añadir a OpenStreetMap:
+
+- El **conocimiento local** como primera mano por ejemplo a partir de una inspección sobre el terreno
+- **Las imágenes de satélite** de forma explícita a disposición de OpenStreetMap para el rastreo - por ejemplo, Bing o el satélite Mapbox
+- **Rutas GPS** explícitamente disponible para OpenStreetMap - por ejemplo trazos de GPS que recogió usted mismo, o rutas GPS subidas y disponibles en OpenStreetMap.org
+- Las fotos de **[Mapillary](http://mapillary.com/)**
+- **Información original** en los sitios web, tales como la dirección de una tienda en el sitio web de la tienda
+- **Datos de Licencia permisiva** tales como [Wikidata](http://www.wikidata.org/wiki/Wikidata:Main_Page) - una licencia permisiva sería [CC0](https://creativecommons.org/publicdomain/zero/1.0/) o cualquiera de los términos de uso que pasaran la [definición abierta](http://opendefinition.org/) _y_ no requieren compartir igualmente.
+
+**NO utilice estas fuentes:**
+
+- Mapas propietarios - la mayoría de mapas impresos o, por ejemplo los mapas de Google, incluyendo Google Street View
+- Cualquier fuente de datos sin términos de permisos claros
+- Siempre que no está seguro si una fuente es apropiado para usar o tal vez errónea
 
 ### Estudios sobre el terreno
 

@@ -52,23 +52,3 @@ Hay un gran volumen de datos de terceros disponibles por ahí, en su mayoría de
 ### Datos GPS probados 
 
 Ya hemos mencionado la recolección de rutas GPS como una técnica de encuesta de campo. Las grandes cantidades de datos GPS recogidos por ejemplo sistemáticamente de los coches pueden ser utilizados para más que eso. Ellos pueden ser agrupados y procesados para calcular caminos perdidos, carreteras mal alineadas, caminos de una sola via equivocadas, velocidad media y los límites de velocidad. Esta es una técnica bastante avanzada, pero se debe mencionar aquí, ya que no es una importación directa de datos, sino más bien un proceso indirecto de crear un conjunto de datos deducidos que se puede utilizar para mejorar OpenStreetMap.
-
-### Fuentes apropiadas
-
-Cuando se mapea, es absolutamente importante asegurarse de que la información que se añade al mapa esta apropiadamente conseguida - no importa si la fuente se traza como imágenes o importados. No sirve de nada en absoluto agregar información al mapa que no podemos conseguir apropiadamente. Si usted no está seguro que la fuente no es buena para añadir, no lo agregue.
-
-Estos son algunos ejemplos de qué fuentes, es conveniente añadir a OpenStreetMap:
-
-- Su **conocimiento local** de primera mano por ejemplo de una encuesta de campo
-- **imágenes satelitales** a trazar explícitamente disponibles en OpenStreetMap  - por ejemplo, Bing o Mapbox Satélite
-- **Los trazos GPS** explícitamente disponible para OpenStreetMap - por ejemplo rastreo GPS que has recogido por ud mismo o las rutas GPS disponibles de OpenStreetMap.org
-- **[Mapillary](http://mapillary.com/)** photos
-- **Informacion Original** en los sitios web, como la dirección de una tienda en el sitio web de la tienda
-- **Conjuntos de datos permisivamente licenciados** como [Wikidata](http://www.wikidata.org/wiki/Wikidata:Main_Page)
-- una licencia permisiva sería [CC0](https://creativecommons.org/publicdomain/zero/1.0/) o cualquiera de los términos de uso que pasarían la [definición abierta](http://opendefinition.org/) y no requieren   compartir.
-
-**NO utilice estas fuentes:**
-
-- Mapas privados - la mayoría de los mapas de papel o por ejemplo los mapas de Google, incluyendo Google Street View
-- Cualquier fuente de datos sin términos claros permisivos
-- Cada vez que usted no está seguro si una fuente es apropiado utilizar

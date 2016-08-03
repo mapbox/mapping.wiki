@@ -13,8 +13,8 @@ Estas guías han sido diseñados para ir de un principiante a un OpenStreetMappe
 - [Configuración](https://github.com/mapbox/mapping/wiki/Configuraci%C3%B3n)
 - [Fuentes](Fuentes)
 - [Modelo de datos](Modelo de datos)
-- [Características comunes](https://github.com/mapbox/mapping/wiki/Caracter%C3%ADsticas-comunes)
 - [Mapeo con JOSM](https://github.com/mapbox/mapping/wiki/Mapeo-con-JOSM)
+- [Características comunes](https://github.com/mapbox/mapping/wiki/Caracter%C3%ADsticas-comunes)
 - [Atajos de teclado JOSM](https://github.com/mapbox/mapping/wiki/Atajos-de-teclado-JOSM)
 - [Convertirse en un mapeador poderoso](https://github.com/mapbox/mapping/wiki/Convertirse-en-un-poderoso-mapeador)
 

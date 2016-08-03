@@ -4,7 +4,7 @@
 
 [OpenStreetMap](http://www.openstreetmap.org) es el mapa libre y editable del mundo, creado y mantenido por una gran comunidad internacional. Cualquiera puede crear una cuenta y empezar a editar en OpenStreetMap.org en cuestión de minutos. Para obtener más información, lea la [Introducción al proyecto OpenStreetMap](Introducción al proyecto OpenStreetMap)
 
-[![Pantalla 10/07/2015 10 28 15](https://camo.githubusercontent.com/f37df4557abce99c195329587f330b1f3d5f2663/68747470733a2f2f73332e616d617a6f6e6177732e636f6d2f662e636c2e6c792f6974656d732f325a3038316a304533523435324f3033306f33552f736d74772e676966)](http://osmlab.github.io/show-me-the-way/)
+![satellite-tracing](images/satellite-tracing.gif)
 
 *Ediciones de OpenStreetMap en [Muéstrame el camino](http://osmlab.github.io/show-me-the-way/).*
 

@@ -16,6 +16,7 @@ Estas guías han sido diseñados para ir de un principiante a un OpenStreetMappe
 - [Mapeo con JOSM](https://github.com/mapbox/mapping/wiki/Mapeo-con-JOSM)
 - [Características comunes](https://github.com/mapbox/mapping/wiki/Caracter%C3%ADsticas-comunes)
 - [Atajos de teclado JOSM](https://github.com/mapbox/mapping/wiki/Atajos-de-teclado-JOSM)
+- [Mapear para mejorar la navegación](https://github.com/mapbox/mapping/wiki/Mapear-para-mejorar-los-datos-de-navegaci%C3%B3n-en-OpenStreetMap)
 - [Convertirse en un mapeador poderoso](https://github.com/mapbox/mapping/wiki/Convertirse-en-un-poderoso-mapeador)
 
 ====

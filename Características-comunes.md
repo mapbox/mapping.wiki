@@ -2,11 +2,11 @@
 
 Este es un tutorial de las características más importantes que usted querrá mapear en OSM. Esta es una introducción para empezar a mapear pero no quiere decir que sea completo. Vamos a utilizar algunos términos específicos de OpenStreetMap aquí, si usted no está familiarizado con lo que son "nodos", "caminos" y "relaciones" , primero lea las guías anteriores.
 
-*¿Cómo puedo mapear X?*
+## ¿Cómo puedo mapear X?
 
 Nos estamos centrando en esta sección sobre las características más comunes de los mapas. Para una documentación completa, consulte la guía [OpenStreetMap Mapa Funciones](http://wiki.openstreetmap.org/wiki/Map_Features). Para buscar una rápida caracteristica específica de mapa , por ejemplo, cómo mapear una estación de ferrocarril, googlear con una consulta como "tag bus stop site:wiki.openstreetmap.org":
 
-![](Https://s3.amazonaws.com/f.cl.ly/items/3C3A0S3k011k1P3b2J0N/google.gif)
+![](https://s3.amazonaws.com/f.cl.ly/items/3C3A0S3k011k1P3b2J0N/google.gif)
 
 Un valioso recurso complementario es [taginfo.openstreetmap.org](http://taginfo.openstreetmap.org/).Tag info muestra el número de veces que una etiqueta específica se ha utilizado que te permite encontrar cuan establecido esta la etiqueta.
 

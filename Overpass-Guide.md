@@ -18,7 +18,7 @@ For bulk data downloads, use extracts from [OSM Planet](http://planet.osm.org/),
 
 ## Overpass Query Syntax
 
-Overpass API performs read-only queries to the OSM database, using the [Overpass Query Langauge(QL)](http://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_QL). 
+Overpass API performs read-only queries to the OSM database, using the [Overpass Query Language(QL)](http://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_QL). 
 
 ![screenshot 2016-06-20 18 15 15](https://cloud.githubusercontent.com/assets/12103383/16194815/2c245310-3714-11e6-96e9-46bdc94bd02a.png)
 

@@ -1,6 +1,6 @@
 # Quick guide to extracting data from OSM using Overpass Turbo
 
-[Overpass Turbo](overpass-turbo.eu) provides an interactive environment for live querying the OpenStreetMap database and visualise the results on a map. Results can be exported as a geojson or CSV for further analysis and visulizations for mapping projects.
+[Overpass Turbo](overpass-turbo.eu) provides an interactive environment for live querying the OpenStreetMap database and visualize the results on a map. Results can be exported as a GeoJSON or CSV for further analysis and visualizations for mapping projects.
 
 ### Overpass is great for
 
@@ -18,7 +18,7 @@ For bulk data downloads, use extracts from [OSM Planet](http://planet.osm.org/),
 
 ## Overpass Query Syntax
 
-Overpass API performs read-only queries to the OSM database, using the [Overpass Query Langauge(QL)](http://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_QL). 
+Overpass API performs read-only queries to the OSM database, using the [Overpass Query Language(QL)](http://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_QL). 
 
 ![screenshot 2016-06-20 18 15 15](https://cloud.githubusercontent.com/assets/12103383/16194815/2c245310-3714-11e6-96e9-46bdc94bd02a.png)
 
@@ -165,9 +165,9 @@ out skel qt;
 ```
 #### Turn Lanes
 
-Since we have custom polygons drawn for the cities in our list, our queries should also be run against the same boundary of work. All the below queries can be customised for use along with a rectangular bounding box or for current map view. 
+Since we have custom polygons drawn for the cities in our list, our queries should also be run against the same boundary of work. All the below queries can be customized for use along with a rectangular bounding box or for current map view. 
 
-In case of polygons, overpass query should have the boundaries specified as `(poly:lat1 long1 lat2 long2............latN longN lat1 long1)`. Coordinates (lat, long) at the beginning and at the end of the `poly` are the same signinfying that it is a closed polygon. If there is a mismatch here, query fails with an error message.
+In case of polygons, overpass query should have the boundaries specified as `(poly:lat1 long1 lat2 long2............latN longN lat1 long1)`. Coordinates (lat, long) at the beginning and at the end of the `poly` are the same signifying that it is a closed polygon. If there is a mismatch here, query fails with an error message.
 
 In case of turn lanes, there are three different tags taken into account for stats purpose. They are,
  - `turn:lanes`

@@ -35,7 +35,7 @@ In the above example, we are looking for all nodes, ways and relations edited by
 
 Here are some common uses:
 
-- [Custom bounding bbox](https://gist.github.com/ramyaragupathy/0ea96f06b3729fc21f4c417f1738860b#specify-a-custom-bounding-box)
+- [Custom bounding bbox](https://github.com/mapbox/mapping/wiki/Overpass-Guide#specify-a-custom-bounding-box)
 - [Search by feature id](https://gist.github.com/ramyaragupathy/0ea96f06b3729fc21f4c417f1738860b#specify-an-object-id)
 - [Search for particular tags](https://gist.github.com/ramyaragupathy/0ea96f06b3729fc21f4c417f1738860b#specify-particular-tags)
  - [Tags with/without particular sub tags](https://gist.github.com/ramyaragupathy/0ea96f06b3729fc21f4c417f1738860b#search-for-all-highways-without-name-tag)

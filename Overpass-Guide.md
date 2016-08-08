@@ -36,26 +36,26 @@ In the above example, we are looking for all nodes, ways and relations edited by
 Here are some common uses:
 
 - [Custom bounding bbox](https://github.com/mapbox/mapping/wiki/Overpass-Guide#specify-a-custom-bounding-box)
-- [Search by feature id](https://gist.github.com/ramyaragupathy/0ea96f06b3729fc21f4c417f1738860b#specify-an-object-id)
-- [Search for particular tags](https://gist.github.com/ramyaragupathy/0ea96f06b3729fc21f4c417f1738860b#specify-particular-tags)
- - [Tags with/without particular sub tags](https://gist.github.com/ramyaragupathy/0ea96f06b3729fc21f4c417f1738860b#search-for-all-highways-without-name-tag)
-- [Search within a specific geographic area](https://gist.github.com/ramyaragupathy/0ea96f06b3729fc21f4c417f1738860b#search-for-a-tag-within-a-particular-area)
-- [Changes in a given time period](https://gist.github.com/ramyaragupathy/0ea96f06b3729fc21f4c417f1738860b#changes-to-a-feature-in-a-given-time-period)
+- [Search by feature id](https://github.com/mapbox/mapping/wiki/Overpass-Guide#specify-an-object-id)
+- [Search for particular tags](https://github.com/mapbox/mapping/wiki/Overpass-Guide#specify-particular-tags)
+ - [Tags with/without particular sub tags](https://github.com/mapbox/mapping/wiki/Overpass-Guide#search-for-all-highways-without-name-tag)
+- [Search within a specific geographic area](https://github.com/mapbox/mapping/wiki/Overpass-Guide#search-for-a-tag-within-a-particular-area)
+- [Changes in a given time period](https://github.com/mapbox/mapping/wiki/Overpass-Guide#changes-to-a-feature-in-a-given-time-period)
 
 One common point in all the use cases above is that OSM features are specified in square brackets, e.g `[highway]`, `[name]`, `[amenity=cafe]` and the metadata is specified within round brackets, e.g `(user:OSMusername)`,`(changed:"2016-02-24T07:00:00Z","2016-03-01T07:01:00Z")`, `(boundarybox)`, `(objectid)`
 
 A few queries related to mapping projects
 
-- [Turn restrictions](https://gist.github.com/ramyaragupathy/0ea96f06b3729fc21f4c417f1738860b#turn-restrictions)
-  - [Number of turn restrictions in the current map view](https://gist.github.com/ramyaragupathy/0ea96f06b3729fc21f4c417f1738860b#number-of-turn-restrictions-in-the-current-map-view)
-  - [Conditional turn restrictions count](https://gist.github.com/ramyaragupathy/0ea96f06b3729fc21f4c417f1738860b#number-of-conditional-turn-restrictions-in-the-current-map-view)
-  - [Edited by a mapper in a given time period](https://gist.github.com/ramyaragupathy/0ea96f06b3729fc21f4c417f1738860b#search-for-turn-restrictions-edited-by-a-mapper-within-a-given-time-period-in-the-current-map-view) 
-  - [Conditional turn restrictions Edited by a mapper in a given time period](https://gist.github.com/ramyaragupathy/0ea96f06b3729fc21f4c417f1738860b#search-for-conditional-turn-restrictions-edited-by-a-mapper-within-a-given-time-period-in-the-current-map-view) 
+- [Turn restrictions](https://github.com/mapbox/mapping/wiki/Overpass-Guide#turn-restrictions)
+  - [Number of turn restrictions in the current map view](https://github.com/mapbox/mapping/wiki/Overpass-Guide#number-of-turn-restrictions-in-the-current-map-view)
+  - [Conditional turn restrictions count](https://github.com/mapbox/mapping/wiki/Overpass-Guide#number-of-conditional-turn-restrictions-in-the-current-map-view)
+  - [Edited by a mapper in a given time period](https://github.com/mapbox/mapping/wiki/Overpass-Guide#search-for-turn-restrictions-edited-by-a-mapper-within-a-given-time-period-in-the-current-map-view) 
+  - [Conditional turn restrictions Edited by a mapper in a given time period](https://github.com/mapbox/mapping/wiki/Overpass-Guide#search-for-conditional-turn-restrictions-edited-by-a-mapper-within-a-given-time-period-in-the-current-map-view) 
   
-- [Turn lanes](https://gist.github.com/ramyaragupathy/0ea96f06b3729fc21f4c417f1738860b#turn-lanes)
-  - [Number of turn lanes in a given polygon](https://gist.github.com/ramyaragupathy/0ea96f06b3729fc21f4c417f1738860b#search-for-all-turn-lanes-in-a-given-polygon)
-  - [Turn lanes edited by a mapper in a given polygon](https://gist.github.com/ramyaragupathy/0ea96f06b3729fc21f4c417f1738860b#search-for-all-turn-lanes-edited-by-a-mapper-in-a-given-polygon)
-  - [Turn lanes edited by a mapper within a given time period in a specified polygon](https://gist.github.com/ramyaragupathy/0ea96f06b3729fc21f4c417f1738860b#search-for-all-turn-lanes-edited-by-a-mapper-within-a-given-time-period-in-a-given-polygon)
+- [Turn lanes](https://github.com/mapbox/mapping/wiki/Overpass-Guide#turn-lanes)
+  - [Number of turn lanes in a given polygon](https://github.com/mapbox/mapping/wiki/Overpass-Guide#search-for-all-turn-lanes-in-a-given-polygon)
+  - [Turn lanes edited by a mapper in a given polygon](https://github.com/mapbox/mapping/wiki/Overpass-Guide#search-for-all-turn-lanes-edited-by-a-mapper-in-a-given-polygon)
+  - [Turn lanes edited by a mapper within a given time period in a specified polygon](https://github.com/mapbox/mapping/wiki/Overpass-Guide#search-for-all-turn-lanes-edited-by-a-mapper-within-a-given-time-period-in-a-given-polygon)
 
 #### Specify a custom bounding box
 

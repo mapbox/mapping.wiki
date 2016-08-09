@@ -129,6 +129,6 @@ Places to look for-
 
 #### Do's and don'ts 
 - Use `;` to separate multiple destination and refs.
--  Use the custom TMS layer to understand nearby `exit numbers`+`motorways` (`tms[22]:https://api.mapbox.com/v4/pratikyadav.3b94b1a9/{zoom}/{x}/{y}.png?access_token=pk.eyJ1IjoicHJhdGlreWFkYXYiLCJhIjoiMTA2YWUxNjRkNmFmZGQ4YzAxZWFiNDk0NDM1YjE1YjAifQ.4P6N5dNmA_WQXd3BsJvu5w`)
+-  Use the custom TMS layer to understand nearby `exit numbers`+`motorways` (`tms:https://api.mapbox.com/styles/v1/planemad/cijwpzx4m00ofcakw1m0f1ir1/tiles/256/{z}/{x}/{y}?access_token=pk.eyJ1IjoicGxhbmVtYWQiLCJhIjoiemdYSVVLRSJ9.g3lbg_eN0kztmsfIPxa9MQ`)
 -  Read more on [Highway intesection](https://en.wikipedia.org/wiki/Interchange_(road)) to understand them better.
 

@@ -2,7 +2,7 @@ During turn restrictions mapping in various cities, we have come across certain 
 
 ----
 
-### Caution with these turn restrictions
+# Be cautious when you come across these turn restrictions
 
 **1. Restrictions on Red**
 
@@ -47,11 +47,13 @@ In the below image, there is a no_left_turn sign board as detected from the Mapi
 [![screenshot 2016-07-26 15 31 15](https://cloud.githubusercontent.com/assets/8921295/17133998/03bf2e10-5346-11e6-949f-dcd4f554560b.png)](https://cloud.githubusercontent.com/assets/8921295/17133964/e83159fc-5345-11e6-935a-5b535390f730.jpg)
 
 
-## Other cases
+# Different conventions for turn restrictions in different countries
+
+## Canada
 
 **Case:1**
 
-The image below shows two signages, the first one is in French and translats to 'Wait for arrow to turn left' and the second one is a `no_u_turn`. In such cases, we ignore the the first signage and go ahead mapping `no_u_turn`.
+The image below shows two signages, the first one is in French and translates to 'Wait for arrow to turn left' and the second one is a `no_u_turn`. In such cases, we ignore the the first signage and go ahead mapping `no_u_turn`.
 
 [![screenshot 2016-07-26 14 34 36](https://cloud.githubusercontent.com/assets/8921295/17132558/efc2a398-533f-11e6-93d7-7dc0e87978ae.png)](https://d1cuyjsrcm0gby.cloudfront.net/4ZA3OT0nHoDQ7F7JILG-pg/thumb-2048.jpg)
 
@@ -70,4 +72,20 @@ The below image indicates that all the drivers (no matter the lane they are on) 
 ![image](https://cloud.githubusercontent.com/assets/3423533/17128539/0b5166e0-532b-11e6-96e6-69d21603f183.png)
 
 **Syntax to be used:** `restriction:conditional=only_right_turn @ (Mo-Fr 07:00-09:00,16:00-18:00)`
+
+## Germany
+
+In Germany, instead of signages to prohibit turns, the signages describe the legally allowed turns at the junction. Hence a signage for a no right turn will indicate only turns for left and straight.
+
+![screen shot 2016-08-17 at 4 12 05 pm](https://cloud.githubusercontent.com/assets/11845908/17733853/568ce2b6-6496-11e6-8665-8983fe1c94db.png)
+
+_An example of a `restriction=no_right_turn` traffic sign in Germany_
+
+### Turn restriction signs of Germany and what it means:
+
+![screen shot 2016-08-17 at 4 27 33 pm](https://cloud.githubusercontent.com/assets/11845908/17734070/a6125f5e-6497-11e6-8d70-d55248e938ec.png)
+
+*Courtesy: [German wiki](http://wiki.openstreetmap.org/wiki/DE:Relation:restriction)*
+
+
 

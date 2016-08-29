@@ -10,7 +10,7 @@ Overall the selection of a particular route or the optimum route depends on a va
 
 * Personal factors: fastest route, most scenic route, quietest route, shortest route, facilities requirement
 * Vehicle factors: mode of transport, physical category of vehicle, optimum traveling speed, riding surface requirements,    fueling requirements
-* Route factors (static): classification of road, access restrictions, speed limits, turn restrictions, oneway rules,        number of lanes
+* Route factors (static): classification of road, access restrictions, speed limits, turn restrictions, oneway rules, number of lanes
 * Traffic factors (dynamic): traffic conditions, traffic signal cycle duration, weather conditions
 * Riding surface factors: surface material, smoothness, barriers, speed breakers, road width, lane width, age
 

@@ -175,7 +175,7 @@ turn:lanes:backward=*
 
 Turn lanes can be mapped from high resolution satellite imagery sources and street level photos. An example of high density turn lane area in OSM is [Los Angeles](https://www.openstreetmap.org/#map=11/33.9883/-118.3303). This [overpass query]() can be used to extract turn lanes data from OSM
 
-[Mapping guide for mapping turn lanes](https://gist.github.com/abhisheksaikia/088cf30c1a72c16e2579bf9e21059d12): This is a detailed mapping guide for adding turn lanes in general with specific focus on US. It will be updated as more and more countries are mapped for lane information in OSM.
+[Mapping guide for mapping turn lanes](https://github.com/mapbox/mapping/wiki/Turn-Lane-Mapping-Guide): This is a detailed mapping guide for adding turn lanes in general with specific focus on US. It will be updated as more and more countries are mapped for lane information in OSM.
 
 
 

@@ -17,7 +17,9 @@ For a navigation device to incorporate the above features it should have three i
 
 The route shown on the map is dependent on the mode of transportation i.e. cars, bicycles, and foot, which have different routes and hence different routing profiles. A routing profile describes whether we are supposed to route along a particular way, or over a particular location, and also how quickly we'll be traveling when we follow its instructions. This feeds into the system where the routing graph is created and thus influences the output routes.
 
-> image representing the profile (https://en.wikipedia.org/wiki/GPS_navigation_device)
+![screenshot_20160831-124644](https://cloud.githubusercontent.com/assets/13744156/18119621/24b41a3c-6f79-11e6-950e-b12c2b766a43.png)
+
+*Different routing profiles: cars, walking, bicycle in Sirius Android*
 
 #### Route calculation:
 

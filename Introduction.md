@@ -47,6 +47,7 @@ Telemetry is the remote measurement or the remote collection of data which can b
 
  * **Turn Penalties:** The definition of optimum route is to identify the shortest route in the least possible time. Every destination has n-possible routes where there might be n-turns in which one turn takes more time to cross and the other takes lesser time to cross. The time taken to cross a turn is called *turn penalties* and we can calculate it using the telemetry data. Depending on this turn penalties, we can come up with the best route.
  * **Historic speed:** The travel speed of motor vehicles on highways roads varies depending on a variety of factors. For example, the speed of the vehicle on a rush hour will be different from the speed of the vehicle in non-rush hours, it may vary from weekdays to weekends due to the traffic conditions. This can be analyzed with the help of historic telemetry data collected and used in identifying the best routes for users.
+* **Missing street:** Telemetry data also helps us to identify gaps in map data e.g. missing streets. If there are reasonable telemetry traces in an area highlighting people movement but without map data there is a high probability that it could be a missing street.
 
  * **Real-time:** 
    * Traffic conditions: This is the major use of telemetry where we can get the live traffic conditions and suggest another route where there is lesser traffic.

@@ -203,7 +203,7 @@ Turn lanes can be mapped from high resolution satellite imagery sources and stre
 * `destination:ref:to` is to specify the reference of a major highway ahead.
 * `destination:street` refers to the main street the way exiting from the freeway leads to. 
 
-An example of a place with good exit/destination coverage in OSM is [Ottawa, Canada](http://www.openstreetmap.org/#map=11/45.4283/-75.8331). These overpass queries for [destination](http://overpass-turbo.eu/s/i61) and [exit numbers]() can be used to extract exit/destination data from OSM.
+An example of a place with good exit/destination coverage in OSM is [Ottawa, Canada](http://www.openstreetmap.org/#map=11/45.4283/-75.8331). These overpass queries for [destination](http://overpass-turbo.eu/s/i61) and [exit numbers](http://overpass-turbo.eu/s/i78) can be used to extract exit/destination data from OSM.
 
 The [detailed guide](https://github.com/mapbox/mapping/wiki/Exit-number-and-Destination-Mapping-Guide) on adding exit and destination numbers can be followed for adding exit/destinations. This guide is specifically focused on North America (US/Canada) for now.
 

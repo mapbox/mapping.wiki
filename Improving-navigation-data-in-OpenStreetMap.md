@@ -6,4 +6,4 @@ In a bid to improve navigation data in OpenStreetMap, various mapping sprints to
 
 3. [Road features mapping guide](https://github.com/mapbox/mapping/wiki/Road-features-mapping-guide)
 
-4. [Resources/references](https://github.com/mapbox/mapping/wiki/Resources-and-references)
+4. [Resources and references](https://github.com/mapbox/mapping/wiki/Resources-and-references)

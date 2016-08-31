@@ -78,7 +78,7 @@ We use [relations](http://wiki.openstreetmap.org/wiki/Relation) for different pu
 JOSM help us to handle them. But sometimes we are faced with not properly denoted relations. JOSM will inform about it while uploading our changes. You may [ignore messages of level "Warnings"](https://github.com/mapbox/mapping/issues/153#issuecomment-185679507) (if you only split ways and didn't edit relations manually) but you have to fix all "Errors".
 
 #### QA for Turn lanes:
- - [Turn lanes in US](https://gist.github.com/abhisheksaikia/ffe06f72b45c0b4669884bced058a606)
+ - [Turn lanes in US](https://github.com/mapbox/mapping/wiki/QA-for-Turn-Lane-Mapping)
 
 
 ### Further reading: 

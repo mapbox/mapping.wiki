@@ -148,7 +148,7 @@ In order to be able to map traffic data easily, there are some plugins that JOSM
 
 ## QA for turn restrictions
 
-Check out **[QA for turn restrictions page](https://gist.github.com/abhisheksaikia/6e12973daa5be78da3ef9ba6d21b8562)** to understand special cases of turn restrictions you may come across in different countries.
+Check out **[QA for turn restrictions page](https://github.com/mapbox/mapping/wiki/QA-for-Turn-Restriction-Mapping)** to understand special cases of turn restrictions you may come across in different countries.
  
 
 **Reference**

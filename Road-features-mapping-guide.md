@@ -68,7 +68,7 @@ The main resource for turn restriction data is [street view level images](https:
 
 [San Francisco](https://www.openstreetmap.org/#map=13/37.7696/-122.4891) in OSM has an excellent coverage of turn by turn restrictions at junctions. This [overpass query](http://overpass-turbo.eu/s/i4G) can be used to extract current turn restriction in a bounding box.
 
-[Mapping guide for turn restrictions](https://gist.github.com/abhisheksaikia/8da5ce7d61ee92d3825769ab0888b684): This guide contains the tools and setup, mapping workflow, QA workflow and any further reading required before starting to map turn restrictions. Dive in!
+[Mapping guide for turn restrictions](https://github.com/mapbox/mapping/wiki/Turn-Restriction-Mapping-Guide): This guide contains the tools and setup, mapping workflow, QA workflow and any further reading required before starting to map turn restrictions. Dive in!
 
 
 

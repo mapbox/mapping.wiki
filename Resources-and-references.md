@@ -1,6 +1,6 @@
 **Mapbox navigation mapping projects**
 
-Navigation mapping forms a large part of Mapbox's mapping sprints in recent times. Given below are a few examples of some of the latest navigation mapping efforts across US, Canada and Europe. To get an idea about all our historical mapping projects related to navigation in OSM, look into the [mapping repository](https://github.com/mapbox/mapping/issues). our mapping projects are conducted in the open with active participation, feedback and validation from the community.
+Navigation mapping forms a large part of Mapbox's mapping sprints in recent times. Given below are a few examples of some of the latest navigation mapping efforts across US, Canada, and Europe. To get an idea about all our historical mapping projects related to navigation in OSM, look into the [mapping repository](https://github.com/mapbox/mapping/issues). our mapping projects are conducted in the open with active participation, feedback, and validation from the community.
 
 #### Examples
 
@@ -22,7 +22,7 @@ Location | Description|Start|End(ETA)|Validation
 
 
 **Country specific navigation guide**
- - Images of traffic signs and road markings : Traffic signs and road markings may undergo small changes and specific cases when mapping turn restrictions using Mapillary. There are subtle differences in turn restrictions between Canada, US and Germany. *(This section is to be kept updated with new signages every time mapping is done in a separate country with new conventions)*
+ - Images of traffic signs and road markings : Traffic signs and road markings may undergo small changes and specific cases when mapping turn restrictions using Mapillary. There are subtle differences in turn restrictions between Canada, US, and Germany. *(This section is to be kept updated with new signages every time mapping is done in a separate country with new conventions)*
  
 1. **[Turn restriction images in US](https://gist.github.com/abhisheksaikia/7c9329a985816c128aabcba092747816)**
  

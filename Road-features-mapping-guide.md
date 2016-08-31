@@ -205,7 +205,7 @@ Turn lanes can be mapped from high resolution satellite imagery sources and stre
 
 An example of a place with good exit/destination coverage in OSM is [Ottawa, Canada](http://www.openstreetmap.org/#map=11/45.4283/-75.8331). These overpass queries for [destination](http://overpass-turbo.eu/s/i61) and [exit numbers]() can be used to extract exit/destination data from OSM.
 
-The [detailed guide](https://gist.github.com/abhisheksaikia/5ecd9e075676ad9ff6c9a2cee2750396) on adding exit and destination numbers can be followed for adding exit/destinations. This guide is specifically focused on North America (US/Canada) for now.
+The [detailed guide](https://github.com/mapbox/mapping/wiki/Exit-number-and-Destination-Mapping-Guide) on adding exit and destination numbers can be followed for adding exit/destinations. This guide is specifically focused on North America (US/Canada) for now.
 
 
 

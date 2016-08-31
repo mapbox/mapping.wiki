@@ -1,6 +1,6 @@
 > Hundreds of years ago, map makers mistakenly represented California as an island off the west coast of North America. Today’s digital cartographers wouldn’t dream of making such a huge mistake, but they’re not perfect either. As maps become more advanced and detailed, the technology to improve them also evolves"
  
-                                                                              -BY SPENCER MICHELS
+                                                                    -BY SPENCER MICHELS
 
 In the past people used to travel long destinations following paper maps for navigation but in today’s era of digital maps, the use of paper maps might seem a bit antiquated. Instead, they use Navigation devices which help people to travel from one place to another by using the best route in the form of spoken and visual instructions. The [Navigation map](https://en.wikipedia.org/wiki/Turn-by-turn_navigation) is a feature of [navigation devices](https://en.wikipedia.org/wiki/GPS_navigation_device), where directions for a selected route are continuously presented to the user. 
 

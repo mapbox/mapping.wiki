@@ -3,7 +3,7 @@
 
 **Routing features:**
 
-The key OpenStreetMap tags which influence navigation, such as the `type=restriction`, which prohibits the access to certain kinds of turns at junctions, `maxspeed=*`, which defines the default-speed to be followed in the path and so on. The key features to be mapped in OpenStreetMap can be broadly categorized into the following: classification of road, access restrictions, speed limits, turn restrictions, oneway rules, number of lanes
+The key OpenStreetMap tags which influence navigation, such as the `type=restriction`, which prohibits the access to certain kinds of turns at junctions, `maxspeed=*`, which defines the default speed to be followed in the path and so on. The key features to be mapped in OpenStreetMap can be broadly categorized into the following: classification of road, access restrictions, speed limits, turn restrictions, oneway rules, number of lanes
 
 
 **1. Road types: classification of roads**
@@ -36,7 +36,7 @@ For an example of an area with a very good concentration of different classes of
 
 **2. Maxspeed limits**
 
-The `maxspeed=*` tag defines the maximum legal speed limit for general traffic on a particular road, railway or waterway. The max speed values will be interpreted as kilometers per hour by default. The `maxspeed=*` is an important part of routing as it is used in determining the shortest time taken by a specific route to reach a destination. In case of two routes, the one with the shortest time take(higher maxspeed) and shortest distance will be considered as the optimum route.
+The `maxspeed=*` tag defines the maximum legal speed limit for general traffic on a particular road, railway or waterway. The max speed values will be interpreted as kilometers per hour by default. The `maxspeed=*` is an important part of routing as it is used in determining the shortest time taken by a specific route to reach a destination. In the case of two routes, the one with the shortest time take(higher maxspeed) and shortest distance will be considered as the optimum route.
 
 **Details on the `maxspeed=*` tag used in OSM can be found in the [OSM wiki](http://wiki.openstreetmap.org/wiki/Key:maxspeed).**
 
@@ -78,9 +78,9 @@ Apart from turn restrictions, there are access restrictions for different parts 
 
 ![749px-mutcd_r5-7](https://cloud.githubusercontent.com/assets/13744156/18048743/b688e696-6e01-11e6-80ae-e65ce6743830.png)
 
-*An `access=no` for non motorized traffic, ends up altering the route for bicycle profiles, source: US MUTDC*
+*An `access=no` for nonmotorized traffic, ends up altering the route for bicycle profiles, source: US MUTDC*
 
-All the `access=private` tags on OSM ways, which will not allow that segment of the way to be used in a route can be extracted from this [overpass query](http://overpass-turbo.eu/s/i4J). An example of well mapped access restrictions in OSM can be found in [London](https://www.openstreetmap.org/#map=13/51.5061/-0.1366).
+All the `access=private` tags on OSM ways, which will not allow that segment of the way to be used in a route can be extracted from this [overpass query](http://overpass-turbo.eu/s/i4J). An example of well-mapped access restrictions in OSM can be found in [London](https://www.openstreetmap.org/#map=13/51.5061/-0.1366).
 
 The sources for mapping access restrictions in OSM are: [street view photos](http://blog.mapillary.com/update/2016/05/24/use-mapillary-editing-OSM.html), local mapping drives.
 
@@ -98,7 +98,7 @@ Street view photos from Mapillary, local mapping drives using [OSM tracker](http
 
 **6. Oneways**
 
-There are some other tags apart from the above mentioned tags which play a significant role in routing. They are:
+There are some other tags apart from the above-mentioned tags which play a significant role in routing. They are:
 
 ``` xml
   oneway=yes
@@ -159,7 +159,7 @@ turn:lanes:both_ways=left
 
   ![trunk_link](https://cloud.githubusercontent.com/assets/369696/13229897/b09a811c-d9ab-11e5-935e-25906c94585b.png)
 
-[Turn lanes](http://wiki.openstreetmap.org/wiki/Key:turn#Turning_indications_per_lane) have an influence on the path finding and are one of the most vital components for proper guidance. Choosing the correct turn lane can have a big influence in navigation. In many cases, they only help to illustrate a turn better but other times, they are vitally important. In guidance, the aim is to provide a set of instructions, like keep right or keep left by describing the optimum route found by the routing algorithm to a driver.
+[Turn lanes](http://wiki.openstreetmap.org/wiki/Key:turn#Turning_indications_per_lane) have an influence on the path finding and are one of the most vital components for proper guidance. Choosing the correct turn lane can have a big influence in navigation. In many cases, they only help to illustrate a turn better but other times, they are vitally important. In the guidance, the aim is to provide a set of instructions, like keep right or keep left by describing the optimum route found by the routing algorithm to a driver.
 
 ![screen shot 2016-03-08 at 7 51 36 pm](https://cloud.githubusercontent.com/assets/8401827/13604319/236e84dc-e568-11e5-850a-cf398719db11.png)
 
@@ -173,9 +173,9 @@ turn:lanes:forward=*
 turn:lanes:backward=*
 ```
 
-Turn lanes can be mapped from high resolution satellite imagery sources and street level photos. An example of high density turn lane area in OSM is [Los Angeles](https://www.openstreetmap.org/#map=11/33.9883/-118.3303). This [overpass query]() can be used to extract turn lanes data from OSM
+Turn lanes can be mapped from high-resolution satellite imagery sources and street level photos. An example of the high density turn lane area in OSM is [Los Angeles](https://www.openstreetmap.org/#map=11/33.9883/-118.3303). This [overpass query]() can be used to extract turn lanes data from OSM
 
-[Mapping guide for mapping turn lanes](https://github.com/mapbox/mapping/wiki/Turn-Lane-Mapping-Guide): This is a detailed mapping guide for adding turn lanes in general with specific focus on US. It will be updated as more and more countries are mapped for lane information in OSM.
+[Mapping guide for mapping turn lanes](https://github.com/mapbox/mapping/wiki/Turn-Lane-Mapping-Guide): This is a detailed mapping guide for adding turn lanes in general with specific focus on the US. It will be updated as more and more countries are mapped for lane information in OSM.
 
 
 

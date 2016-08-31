@@ -4,6 +4,6 @@ In a bid to improve navigation data in OpenStreetMap, various mapping sprints to
 
 2. [Modeling roads for map navigation](https://github.com/mapbox/mapping/wiki/Modeling-Roads-for-Map-Navigation)
 
-3. Road features mapping guide
+3. [Road features mapping guide](https://github.com/mapbox/mapping/wiki/Road-features-mapping-guide)
 
 4. Resources/references

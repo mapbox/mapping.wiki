@@ -1,6 +1,6 @@
 To achieve our goal of making OpenStreetMap navigable, we carried out mapping sprints to map turn lanes, turn restrictions, exit and destination in various cities worldwide.
 
-These mapping sprints led to developing improved workflows for mapping navigation data OpenStreetMap. This guide was designed to help anyone map navigation features in OpenStreetMap from scratch. Let's dive in:
+These mapping sprints led to developing improved workflows for mapping navigation data in OpenStreetMap. This guide was designed to help anyone add navigation features in OpenStreetMap from scratch. Let's dive in:
 
 1. [Introduction](https://github.com/mapbox/mapping/wiki/Introduction)
 

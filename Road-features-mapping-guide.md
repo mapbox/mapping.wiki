@@ -1,14 +1,14 @@
-### Detailed documentation and guides on each navigation feature on OSM
+### Detailed documentation and guides on each navigation feature on OpenStreetMap
 
 
-**Routing features:**
+**Routing features**
 
-The key OpenStreetMap tags which influence navigation, such as the `type=restriction`, which prohibits the access to certain kinds of turns at junctions, `maxspeed=*`, which defines the default speed to be followed in the path and so on. The key features to be mapped in OpenStreetMap can be broadly categorized into the following: classification of road, access restrictions, speed limits, turn restrictions, oneway rules, number of lanes
+The key tags that influence navigation, such as the `type=restriction` prohibits the access to certain kinds of turns at junctions and `maxspeed=*` which defines the default speed to be followed in the path and so on. These features are broadly categorized into the following: classification of road, access restrictions, speed limits, turn restrictions, oneway rules, number of lanes
 
 
 **1. Road types: classification of roads**
 
-The way types are considered according to their order of importance. They are tagged with `highway=*` tag. The general order of importance for way types are:
+Roads are categorized  according to its order of importance. They are tagged with the `highway=*`. The general order of importance for way types are:
 
 ``` xml
 highway= motorway > trunk > primary > secondary > ... > living streets > ... > footway
@@ -17,56 +17,51 @@ highway= motorway > trunk > primary > secondary > ... > living streets > ... > f
 
 *`highway=primary` in San Francisco*
 
-The key highway=* is the main key used for identifying any kind of road, street or path. The value of the key helps indicate the importance of the highway within the road network as a whole. The importance ranges from the most important `motorway` to the least important `service`. The routing engine takes into account this importance of classification when determining optimum routes.
+The value of the key helps show the importance of the highway within the road network as a whole. The importance ranges from the most important `motorway` to the least important `service`. The routing engine takes into account this importance of classification when determining optimum routes.
 
-**Details on OSM tagging scheme followed worldwide can be found in the [OSM wiki on highways](http://wiki.openstreetmap.org/wiki/Key:highway).**
+**Details on road tagging scheme can be found in the [OpenStreetMap wiki on highways](http://wiki.openstreetmap.org/wiki/Key:highway).**
 
-The identification of classification of roads may vary slightly from country to country. The country specific use cases can be found in detail on separate OSM wikis. For example when mapping OSM roads for India, this [wiki](http://wiki.openstreetmap.org/wiki/India:Tags/Highway) hosts the information on highway classification in India.
+Road classification may varies from country to country. The country specific use cases can be found in detail on separate wiki pages. For example, when mapping roads in India, the local community refer to the [India road tagging wiki](http://wiki.openstreetmap.org/wiki/India:Tags/Highway).
 
 Examples:
 * [US roads classification](http://wiki.openstreetmap.org/wiki/United_States_Road_Classification)
 * [UK roads classification/numbering](https://en.wikipedia.org/wiki/Great_Britain_road_numbering_scheme)
 
-For an example of an area with a very good concentration of different classes of roads on OSM, look at [San Francisco](https://www.openstreetmap.org/#map=14/37.7788/-122.4375) area. This [osm query](http://overpass-turbo.eu/s/i4y) can be used to extract and gather numbers of all the highways present in a given bounding box on OSM.
+For an example of an area with a good concentration of different classes of roads on OpenStreetMap, look at [San Francisco](https://www.openstreetmap.org/#map=14/37.7788/-122.4375) area. This [osm query](http://overpass-turbo.eu/s/i4y) can be used to extract and gather numbers of all the highways present in a given bounding box on OpenStreetMap.
 
 [Department of Transportation](https://www.fhwa.dot.gov/about/webstate.cfm) websites and [wikipedia](https://en.wikipedia.org/wiki/United_States_Numbered_Highways) are some of the primary sources for highway information.
 
 
-
-
 **2. Maxspeed limits**
 
-The `maxspeed=*` tag defines the maximum legal speed limit for general traffic on a particular road, railway or waterway. The max speed values will be interpreted as kilometers per hour by default. The `maxspeed=*` is an important part of routing as it is used in determining the shortest time taken by a specific route to reach a destination. In the case of two routes, the one with the shortest time take(higher maxspeed) and shortest distance will be considered as the optimum route.
+The `maxspeed=*` tag defines the maximum legal speed limit for general traffic on a particular road, railway or waterway. The max speed values will be interpreted as kilometers per hour by default. The `maxspeed=*` is an important part of routing as it is used in determining the shortest time taken by a specific route to reach a destination. In the case of two routes, the one with the shortest time (higher maxspeed) and shortest distance will be considered as the optimum route.
 
-**Details on the `maxspeed=*` tag used in OSM can be found in the [OSM wiki](http://wiki.openstreetmap.org/wiki/Key:maxspeed).**
+**Details on the `maxspeed=*` tag used in OpenStreetMap can be found in the [OpenStreetMap wiki](http://wiki.openstreetmap.org/wiki/Key:maxspeed).**
 
 ![maxspeed](https://cloud.githubusercontent.com/assets/13744156/18046639/6602224c-6df6-11e6-8884-18a58bf4835a.jpg)
 
-*Maxspeed sign showing up in mapillary*
-
-![screen shot 2016-07-28 at 1 40 21 pm](https://cloud.githubusercontent.com/assets/8401827/17205488/f51f87d6-54c8-11e6-86ad-4a7761bde4ad.png)
-*Maxspeed being used by OSRM car profiles*
+*Maxspeed sign shown in Mapillary*
 
 The main data sources for detecting maxspeed signs are: [street view photos](https://www.mapbox.com/blog/mapillary-mapping/), [wikipedia](https://en.wikipedia.org/wiki/Speed_limits_in_Canada), [DOT documents](http://www.qld.gov.au/transport/safety/rules/speed-limits/index.html).
 
-The `maxspeed=*` data on OSM(example [London](https://www.openstreetmap.org/#map=14/51.5059/-0.1061)) in an area can be extracted by this [overpass query](http://overpass-turbo.eu/s/i4z).
+The `maxspeed=*` data on OpenStreetMap (for example, in [London](https://www.openstreetmap.org/#map=14/51.5059/-0.1061)) in an area can be extracted by this [overpass query](http://overpass-turbo.eu/s/i4z).
 
 **3. Turn-Restrictions**
 
-`type=restriction` is added to a relation in OpenStreetMap which is used to describe turn restrictions at junctions. The relation has a set of restriction tags, e.g. `no_left_turn`, `no_right_turn`, `no_u_turn`, etc which describes the type of turn restriction. These are traffic signs at junctions and this information must be present on the map to find the best route by the routing engine while planning a route.
+`type=restriction` is added to a relation in OpenStreetMap which is used to describe turn restrictions at junctions. The relation has a set of tags that describes the type of restriction, for example. `no_left_turn`, `no_right_turn`, `no_u_turn`, etc. These are traffic signs at junctions and this information must be present on the map to find the best route by the routing engine while planning a route.
 
 ![screen shot 2016-03-08 at 8 05 36 pm](https://cloud.githubusercontent.com/assets/8401827/13604633/ad8bff4a-e569-11e5-9198-3ac9c88e5619.png)
 
 *Turn restriction denoting `no left turn` along with conditions: opening and closing times*
 
-**Turn restriction mapping details in OSM can be found in these OSM wikis: [restriction](http://wiki.openstreetmap.org/wiki/Relation:restriction) and [discussion/talk wiki](http://wiki.openstreetmap.org/wiki/Talk:Relation:restriction)**
+**Turn restriction mapping details can be found in these wikipages: [restriction](http://wiki.openstreetmap.org/wiki/Relation:restriction) and [discussion/talk wiki](http://wiki.openstreetmap.org/wiki/Talk:Relation:restriction)**
 
 The main resource for turn restriction data is [street view level images](https://www.mapbox.com/blog/safer-market-street/), local mapping drives, [DOT websites](http://www1.toronto.ca/wps/portal/contentonly?vgnextoid=83f6e69ae554e410VgnVCM10000071d60f89RCRD)
 
 ![turn_restriction](https://cloud.githubusercontent.com/assets/13744156/18047415/7d9254c8-6dfa-11e6-94e6-9d85b58627c1.jpg)
 *turn restriction which denotes `no right turn` at the junction*
 
-[San Francisco](https://www.openstreetmap.org/#map=13/37.7696/-122.4891) in OSM has an excellent coverage of turn by turn restrictions at junctions. This [overpass query](http://overpass-turbo.eu/s/i4G) can be used to extract current turn restriction in a bounding box.
+[San Francisco](https://www.openstreetmap.org/#map=13/37.7696/-122.4891) in OpenStreetMap has an excellent coverage of turn by turn restrictions at junctions. This [overpass query](http://overpass-turbo.eu/s/i4G) can be used to extract current turn restriction in a bounding box.
 
 [Mapping guide for turn restrictions](https://github.com/mapbox/mapping/wiki/Turn-Restriction-Mapping-Guide): This guide contains the tools and setup, mapping workflow, QA workflow and any further reading required before starting to map turn restrictions. Dive in!
 
@@ -74,23 +69,23 @@ The main resource for turn restriction data is [street view level images](https:
 
 **4. Access-Restrictions**
 
-Apart from turn restrictions, there are access restrictions for different parts of highways. Some of these tags are `access=no`, `access=private` etc which will end up altering the route to be taken during the journey. For more information on the various kinds of `access=*` tags take a look at [Key:access](http://wiki.openstreetmap.org/wiki/Key:access) and [Conditional restrictions](http://wiki.openstreetmap.org/wiki/Conditional_restrictions) and [access restrictions](http://wiki.openstreetmap.org/wiki/OSM_tags_for_routing/Access-Restrictions)
+Apart from turn restrictions, there are access restrictions for different parts of highways. Some of these tags are `access=no`, `access=private` etc which will end up altering the route to be taken during the journey. For more information on the various kinds of `access=*` tags take a look at [Key:access](http://wiki.openstreetmap.org/wiki/Key:access) and [Conditional restrictions](http://wiki.openstreetmap.org/wiki/Conditional_restrictions) and [access restrictions](http://wiki.openstreetmap.org/wiki/OpenStreetMap_tags_for_routing/Access-Restrictions)
 
 ![749px-mutcd_r5-7](https://cloud.githubusercontent.com/assets/13744156/18048743/b688e696-6e01-11e6-80ae-e65ce6743830.png)
 
-*An `access=no` for nonmotorized traffic, ends up altering the route for bicycle profiles, source: US MUTDC*
+*An `access=no` for non-motorized traffic, ends up altering the route for bicycle profiles, source: US MUTDC*
 
-All the `access=private` tags on OSM ways, which will not allow that segment of the way to be used in a route can be extracted from this [overpass query](http://overpass-turbo.eu/s/i4J). An example of well-mapped access restrictions in OSM can be found in [London](https://www.openstreetmap.org/#map=13/51.5061/-0.1366).
+All the `access=private` tags on OpenStreetMap ways, which will not allow that segment of the way to be used in a route can be extracted from this [overpass query](http://overpass-turbo.eu/s/i4J). An example of well-mapped access restrictions in OpenStreetMap can be found in [London](https://www.openstreetmap.org/#map=13/51.5061/-0.1366).
 
-The sources for mapping access restrictions in OSM are: [street view photos](http://blog.mapillary.com/update/2016/05/24/use-mapillary-editing-OSM.html), local mapping drives.
+The sources for mapping access restrictions in OpenStreetMap are: [street view photos](http://blog.mapillary.com/update/2016/05/24/use-mapillary-editing-OpenStreetMap.html), local mapping drives.
 
 **5. Traffic signals**
 
-Traffic signals such as: `highway=traffic_signals`, `highway=stop` or `barrier=toll_booth` as well as `traffic_calming=*` are considered during routing. The `type=restriction` more commonly referred to as **turn restrictions** are traffic signage which prohibits certain turns in intersections are also a crucial component of a great `routing` engine. 
+Traffic signals such as: `highway=traffic_signals`, `highway=stop` or `barrier=toll_booth` as well as `traffic_calming=*` are considered during routing. The `type=restriction` more commonly referred to as **turn restrictions** are traffic signage which prohibits certain turns in intersections are also a crucial part of a great `routing` engine. 
 
-More details on mapping `traffic signals` for cars and pedestrians can be found in the [OSM wiki](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dtraffic_signals). 
+More details on mapping `traffic signals` for cars and pedestrians can be found in the [OpenStreetMap wiki](http://wiki.openstreetmap.org/wiki/Tag:highway%3Dtraffic_signals). 
 
-Street view photos from Mapillary, local mapping drives using [OSM tracker](http://wiki.openstreetmap.org/wiki/OSMTracker_(Android)) can be used as sources to map traffic signals in OSM.
+Street view photos from Mapillary, local mapping drives using [OpenStreetMap tracker](http://wiki.openstreetmap.org/wiki/OpenStreetMapTracker_(Android)) can be used as sources to map traffic signals in OpenStreetMap.
 
 ![800px-led_traffic_lights](https://cloud.githubusercontent.com/assets/13744156/18049581/cc237796-6e06-11e6-8d51-b8d446b2c3dc.jpg)
 
@@ -104,22 +99,22 @@ There are some other tags apart from the above-mentioned tags which play a signi
   oneway=yes
   oneway=reversible
 ```
-More details about `oneway=*` tag and mapping in OSM look into the [OSM wiki on oneways](http://wiki.openstreetmap.org/wiki/Key:oneway). 
+More details about `oneway=*` tag and mapping in OpenStreetMap look into the [OpenStreetMap wiki on oneways](http://wiki.openstreetmap.org/wiki/Key:oneway). 
 
 Oneways generally refer to road segments which allow traffic in only one direction. There are also streets which have oneway characteristics for only on certain times of the day to regulate traffic.
 
 ![screen shot 2016-08-29 at 5 47 47 pm](https://cloud.githubusercontent.com/assets/13744156/18051463/5fdc162c-6e12-11e6-8984-c48da11bf73f.png)
 
-*`oneway=yes` showing up in mapillary street view photos*
+*`oneway=yes` shown in Mapillary*
 
 The best source of mapping oneways are again street level photos.
 
-[San Francisco](https://www.openstreetmap.org/#map=12/37.7574/-122.4845) is one area which has been well mapped for oneways in OSM. This [overpass query](http://overpass-turbo.eu/s/i50) can be used to extract oneways from OSM data.
+[San Francisco](https://www.openstreetmap.org/#map=12/37.7574/-122.4845) is one area which has been well mapped for oneways in OpenStreetMap. This [overpass query](http://overpass-turbo.eu/s/i50) can be used to extract oneways from OpenStreetMap data.
 
 ## Guidance features
 
 
-For proper guidance, there are some key OSM tags being used in OpenStreetMap, such as `lanes=*` and `turn:lanes=*` tag to specify the lane to be chosen in the routing path. 
+For proper guidance, there are some key OpenStreetMap tags being used in OpenStreetMap, such as `lanes=*` and `turn:lanes=*` tag to specify the lane to be chosen in the routing path. 
 
 **1. Lane Guidance**
 
@@ -137,7 +132,7 @@ Example:
   lanes:backward=2
 ```
 
-In the image below, the number of lanes is two - `lanes=2`. Orange line is the center line of bidirectional way which represents main way direction. When the extra lane starts in a bidirectional way, that segment is tagged as `lanes=3`+`lanes:forward=2`+`lanes:backward=1`. Optionally we may specify [placement](https://wiki.openstreetmap.org/wiki/Proposed_features/placement) of the lanes relatively to OSM-way.
+In the image below, the number of lanes is two - `lanes=2`. Orange line is the center line of bidirectional way which is the main way direction. When the extra lane starts in a bidirectional way, that segment is tagged as `lanes=3`+`lanes:forward=2`+`lanes:backward=1`. Optionally, we specify [placement](https://wiki.openstreetmap.org/wiki/Proposed_features/placement) of the lanes relative to the way.
 
  ![residential_road_2](https://cloud.githubusercontent.com/assets/369696/13228435/ae570094-d9a4-11e5-9f3c-4737112a7932.png)
 
@@ -159,13 +154,13 @@ turn:lanes:both_ways=left
 
   ![trunk_link](https://cloud.githubusercontent.com/assets/369696/13229897/b09a811c-d9ab-11e5-935e-25906c94585b.png)
 
-[Turn lanes](http://wiki.openstreetmap.org/wiki/Key:turn#Turning_indications_per_lane) have an influence on the path finding and are one of the most vital components for proper guidance. Choosing the correct turn lane can have a big influence in navigation. In many cases, they only help to illustrate a turn better but other times, they are vitally important. In the guidance, the aim is to provide a set of instructions, like keep right or keep left by describing the optimum route found by the routing algorithm to a driver.
+[Turn lanes](http://wiki.openstreetmap.org/wiki/Key:turn#Turning_indications_per_lane) have an influence on the path finding and are one of the most vital components for proper guidance. Choosing the correct turn lane can have a big influence in navigation. Oftentimes, they only help to illustrate a turn better but other times, they are vitally important. In guidance, the aim is to provide a set of instructions, like keep right or keep left by describing the optimum route found by the routing algorithm to a driver.
 
 ![screen shot 2016-03-08 at 7 51 36 pm](https://cloud.githubusercontent.com/assets/8401827/13604319/236e84dc-e568-11e5-850a-cf398719db11.png)
 
-*How a driver views turn lanes from the car. For a single direction way, it will be tagged `turn:lanes=left|left;through` while for a bidirectional way it will be tagged `turn:lanes:forward/turn:lanes:backward=left|left|through` depending upon OSM way direction*
+*How a driver views turn lanes from the car. For a single direction way, it will be tagged `turn:lanes=left|left;through` while for a bidirectional way it will be tagged `turn:lanes:forward/turn:lanes:backward=left|left|through` depending upon OpenStreetMap way direction*
 
-There are three turn lanes tags in OSM:
+There are three turn lanes tags in OpenStreetMap:
 
 ``` xml
 turn:lanes=*
@@ -173,9 +168,9 @@ turn:lanes:forward=*
 turn:lanes:backward=*
 ```
 
-Turn lanes can be mapped from high-resolution satellite imagery sources and street level photos. An example of the high density turn lane area in OSM is [Los Angeles](https://www.openstreetmap.org/#map=11/33.9883/-118.3303). This [overpass query]() can be used to extract turn lanes data from OSM
+Turn lanes can be mapped from high-resolution satellite imagery sources and street level photos. An example of the high density turn lane area in OpenStreetMap is [Los Angeles](https://www.openstreetmap.org/#map=11/33.9883/-118.3303). This [overpass query]() can be used to extract turn lanes data from OpenStreetMap
 
-[Mapping guide for mapping turn lanes](https://github.com/mapbox/mapping/wiki/Turn-Lane-Mapping-Guide): This is a detailed mapping guide for adding turn lanes in general with specific focus on the US. It will be updated as more and more countries are mapped for lane information in OSM.
+[Mapping guide for mapping turn lanes](https://github.com/mapbox/mapping/wiki/Turn-Lane-Mapping-Guide): This is a detailed mapping guide for adding turn lanes in general with specific focus on the US. It will be updated as more and more countries are mapped for lane information in OpenStreetMap.
 
 
 
@@ -203,13 +198,13 @@ Turn lanes can be mapped from high-resolution satellite imagery sources and stre
 * `destination:ref:to` is to specify the reference of a major highway ahead.
 * `destination:street` refers to the main street the way exiting from the freeway leads to. 
 
-An example of a place with good exit/destination coverage in OSM is [Ottawa, Canada](http://www.openstreetmap.org/#map=11/45.4283/-75.8331). These overpass queries for [destination](http://overpass-turbo.eu/s/i61) and [exit numbers](http://overpass-turbo.eu/s/i78) can be used to extract exit/destination data from OSM.
+An example of a place with good exit/destination coverage in OpenStreetMap is [Ottawa, Canada](http://www.openstreetmap.org/#map=11/45.4283/-75.8331). These overpass queries for [destination](http://overpass-turbo.eu/s/i61) and [exit numbers](http://overpass-turbo.eu/s/i78) can be used to extract exit/destination data from OpenStreetMap.
 
 The [detailed guide](https://github.com/mapbox/mapping/wiki/Exit-number-and-Destination-Mapping-Guide) on adding exit and destination numbers can be followed for adding exit/destinations. This guide is specifically focused on North America (US/Canada) for now.
 
 
 
-The other important attributes in  addition to `turn:lanes` and `exit/destination` data required to provide the better guidance using OpenStreetMap data are:
+The other important attributes in besides `turn:lanes` and `exit/destination` data required to provide the better guidance using OpenStreetMap data are:
 ``` xml
 lanes=*
 name=*
@@ -217,4 +212,4 @@ ref=*
 relation:route
 ```
 
-Information for [lanes](http://wiki.openstreetmap.org/wiki/Key:lanes), [highway names](http://wiki.openstreetmap.org/wiki/Highways), [highway ref](http://wiki.openstreetmap.org/wiki/Key:ref) and [relation:route](http://wiki.openstreetmap.org/wiki/Relation:route) can be found in their respective OSM wikis.
+Information for [lanes](http://wiki.openstreetmap.org/wiki/Key:lanes), [highway names](http://wiki.openstreetmap.org/wiki/Highways), [highway ref](http://wiki.openstreetmap.org/wiki/Key:ref) and [relation:route](http://wiki.openstreetmap.org/wiki/Relation:route) can be found in their respective OpenStreetMap  wikis.

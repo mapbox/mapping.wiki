@@ -2,7 +2,7 @@ To achieve our goal of making OpenStreetMap navigable, we carried out mapping sp
 
 These mapping sprints led to developing improved workflows for mapping navigation data in OpenStreetMap. This guide was designed to help anyone add navigation features in OpenStreetMap from scratch. Let's dive in:
 
-1. [Introduction](https://github.com/mapbox/mapping/wiki/Introduction)
+1. [Introduction](https://github.com/mapbox/mapping/wiki/Introduction:Navigating-with-a-map)
 
 2. [Modeling roads for map navigation](https://github.com/mapbox/mapping/wiki/Modeling-Roads-for-Map-Navigation)
 

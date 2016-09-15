@@ -70,7 +70,7 @@ _High resolution imagery captured from [UAVs in Srilanka](https://www.mapbox.com
 
 ### Machine learning and image recognition
 
-![untitled2](https://cloud.githubusercontent.com/assets/126868/18557642/4fba4e8e-7b8d-11e6-85fb-c30092aac39b.gif)
+![untitled2](https://cloud.githubusercontent.com/assets/126868/18557642/4fba4e8e-7b8d-11e6-85fb-c30092aac39b.gif)<br>
 _Automatic image segmentation by [Mapillary](http://blog.mapillary.com/update/2016/05/19/austria.html)_
 
 Advances in [machine learning](https://en.wikipedia.org/wiki/Machine_learning) opens up opportunities to automate manual tasks like [digitization of roads from satellite](http://stateofthemap.us/2016/skynet/) imagery and can accelerate the creation and maintenance of map data.

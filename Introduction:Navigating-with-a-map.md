@@ -26,9 +26,12 @@ The navigation profile accurately describes the preferred types of roads to take
 
 *Different routing profiles: cars, walking, bicycle.*
 
-### Route finder
+### Routing
 
-Routing is the process of selecting the best path in a network interconnected of roads on the map. Every road segment on the map has a traveling speed calculated based on various road factors, and the fastest and safest route is selected from all possible combinations.
+[Routing](http://wiki.openstreetmap.org/wiki/Routing) is the process of selecting the best path in a network interconnected of roads on the map. Every road segment on the map has a traveling speed calculated based on various road factors, and the fastest and safest route is selected from all possible combinations.
+
+![](https://upload.wikimedia.org/wikipedia/commons/5/57/Dijkstra_Animation.gif)
+_Finding the fastest route between two points in a network using [Dijkstra's algorithm](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm)_
 
 The calculation of an accurate route depends on a variety of factors which are taken into account by the routing algorithm:
 

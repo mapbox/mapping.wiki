@@ -43,7 +43,10 @@ The calculation of an accurate route depends on a variety of factors which are t
 
 ### Guidance
 
-Guidance is used to lead a person through the determined path. Once the routing algorithm determines the best path, that route is converted into a set of human-readable instructions known as guidance. The guidance represents the street names, the turn lanes marked on the roads, exit numbers, and destinations shown on sign boards. Unlike routing, guidance is a separate entity which does not alter the travel time.
+![](https://cloud.githubusercontent.com/assets/12932279/16989362/402b3f44-4e94-11e6-8e8a-a60cf0b08705.png)
+_A route is converted into a series of easy to follow instructions for the user_
+
+Route guidance is used to lead a person through the determined path. Once the routing algorithm determines the best path, that route is converted into a set of human-readable instructions known as guidance. The guidance represents the street names, the turn lanes marked on the roads, exit numbers, and destinations shown on sign boards. Accurate and relevant guidance can greatly enhance the user experience of using the map for navigation.
 
 ## Navigating the future
 

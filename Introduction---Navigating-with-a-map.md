@@ -1,8 +1,7 @@
-In the past, people travel long destinations using paper maps for navigation but in today’s era of digital maps, using paper maps seem antiquated. Instead, they use digital navigation devices which help people to travel from one place to another by using the best route in the form of spoken and visual instructions. The [navigation map](https://en.wikipedia.org/wiki/Turn-by-turn_navigation) is a feature of [navigation devices](https://en.wikipedia.org/wiki/GPS_navigation_device), where directions for a selected route are continuously presented to the user. 
+The most basic use of a map is to find out where one is located. After that, one usually wants to use the map to find the best route to another location. On a [digital map](https://en.wikipedia.org/wiki/Digital_mapping), this usually provided with [turn by turn navigation](https://en.wikipedia.org/wiki/Turn-by-turn_navigation) using a [navigation device](https://en.wikipedia.org/wiki/GPS_navigation_device).
 
 ![navigation_optimized](https://cloud.githubusercontent.com/assets/13744156/18119269/76493c6c-6f77-11e6-8c18-a1daf7845f0b.gif)
-
-*Routing in San Francisco.*
+_Navigating using turn by turn instructions_
 
 ### Understanding navigation map:
 Most navigation devices are integrated with a display for representing navigation map, which acts as an interface to interact with the user. It keeps the user up-to-date about the best route to the destination and is often updated according to changing factors such as traffic and road conditions. It typically uses an electronic voice to inform the user whether to turn left or right, the street name and how much distance to the turn and visualize it on the map.

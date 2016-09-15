@@ -1,9 +1,8 @@
-### Detailed documentation and guides on each navigation feature on OpenStreetMap
+Detailed guide mapping features for navigation on the OpenStreetMap project. Before you start, please read the guide on [Mapping with OpenStreetMap](https://www.mapbox.com/mapping/).
 
+## Routing features
 
-**Routing features**
-
-The key tags that influence navigation, such as the `type=restriction` prohibits the access to certain kinds of turns at junctions and `maxspeed=*` which defines the default speed to be followed in the path and so on. These features are broadly categorized into the following: classification of road, access restrictions, speed limits, turn restrictions, oneway rules, number of lanes
+These are features that help the routing engine find the safest and fastest route between two points.
 
 
 **1. Road types: classification of roads**

@@ -1,12 +1,21 @@
-The most basic use of a map is to find out where one is located. After that, one usually wants to use the map to find the best route to another location. On a [digital map](https://en.wikipedia.org/wiki/Digital_mapping), this usually provided with [turn by turn navigation](https://en.wikipedia.org/wiki/Turn-by-turn_navigation) using a [navigation device](https://en.wikipedia.org/wiki/GPS_navigation_device).
+The most basic use of a map is to find out where one is located. After that, one usually wants to use the map to find the best route to another location. On a [digital map](https://en.wikipedia.org/wiki/Digital_mapping), this is usually provided with [turn by turn navigation](https://en.wikipedia.org/wiki/Turn-by-turn_navigation) using a [navigation device](https://en.wikipedia.org/wiki/GPS_navigation_device).
 
 ![navigation_optimized](https://cloud.githubusercontent.com/assets/13744156/18119269/76493c6c-6f77-11e6-8c18-a1daf7845f0b.gif)
-_Navigating using turn by turn instructions_
+_Let the computer find the best route for you!_
 
-### Understanding navigation map:
-Most navigation devices are integrated with a display for representing navigation map, which acts as an interface to interact with the user. It keeps the user up-to-date about the best route to the destination and is often updated according to changing factors such as traffic and road conditions. It typically uses an electronic voice to inform the user whether to turn left or right, the street name and how much distance to the turn and visualize it on the map.
+### Components of map navigation
+A navigations system has user facing components that interact with the user and back end components that computes the best route based on the user input and available data. In this guide we will focus on the back end components that rely on map data.
 
-For a navigation device to incorporate the above features, it should have three important components, **navigation profiles, route calculations** and **guidance**. 
+**User facing components**
+- User interface controls for setting the the origin and destination
+- Map display that visually represents the route to take
+- Turn by turn instructions that accurately describe the navigation maneuvers at the appropriate time
+- Route status that includes current progress and the estimated time of arrival (ETA) at the destination
+
+**Back end components**
+- A navigation profile that describes the mode of transport to use for the routing algorithm (eg. truck, cycle or foot) 
+- A route finder that finds the best possible route between the origin and destination for the selected navigation profile
+- A guidance system that converts the route into instructions for turn by turn navigation
 
 #### Navigation profile
 

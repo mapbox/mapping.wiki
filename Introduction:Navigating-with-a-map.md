@@ -30,8 +30,8 @@ The navigation profile accurately describes the preferred types of roads to take
 
 [Routing](http://wiki.openstreetmap.org/wiki/Routing) is the process of selecting the best path in a network interconnected of roads on the map. Every road segment on the map has a traveling speed calculated based on various road factors, and the fastest and safest route is selected from all possible combinations.
 
-![](https://upload.wikimedia.org/wikipedia/commons/5/57/Dijkstra_Animation.gif)<br>
-_Finding the fastest route between two points in a network using [Dijkstra's algorithm](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm)_
+![](https://farm4.staticflickr.com/3814/12241013316_df99a4ff83_o.png)<br>
+_Finding the route between two points involves complex calculations on a [routing graph](https://www.mapbox.com/blog/smart-directions-with-osrm-graph-model/)_
 
 The calculation of an accurate route depends on a variety of factors which are taken into account by the routing algorithm:
 

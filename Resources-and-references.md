@@ -29,6 +29,8 @@ Location | Description|Start|End(ETA)|Validation
 2. **[Turn restrictions images in Germany](https://gist.github.com/abhisheksaikia/646b918fc64f9d8109b5d62a8137e86a)**
 
 3. **[Turn restrictions in Canada](https://gist.github.com/abhisheksaikia/bcfbf4ea0dc1e100337244867b2524fc)**
+
+4. **[Turn restrictions in France](https://gist.github.com/jothirnadh/3d0245816dabbf395c447130877c538c)**
  
 
 For more details on cases for turn restrictions and signages in different countries take a look at [QA for mapping turn restrictions](https://gist.github.com/abhisheksaikia/6e12973daa5be78da3ef9ba6d21b8562)

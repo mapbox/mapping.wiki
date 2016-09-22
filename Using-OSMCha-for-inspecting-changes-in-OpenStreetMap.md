@@ -1,6 +1,6 @@
->This is the workflow followed by the Mapbox data team for continuous [monitoring and validation of OpenStreetMap](https://github.com/mapbox/mapping/wiki/Validating-OpenStreetMap)
+This part of the Mapbox OpenStreetMap validation guide focuses on the specific use of OSMCha to identify and investigate problematic edits.
 
-## Finding suspicious map edits using OSMCha
+# Finding suspicious map edits using OSMCha
 
 **[OSM Changeset Analyzer](http://osmcha.mapbox.com/)** or OSMCha is a tool to filter and analyze changesets on OpenStreetMap using the [changeset metadata](https://www.openstreetmap.org/api/0.6/changeset/41775489/download). The tool has a live listing of every changeset on the map, flags potentially suspicious edits and has various filters to find changesets that match a certain criteria.
 
@@ -89,23 +89,4 @@ _Finding DWG reverts using OSMCha_
 
 - We can query all changesets from revert accounts of DWG members such Woodpeck_repair, pnorman_mechanical etc.
 
-## Responding to suspicious changesets and vandalism
-
-**Contact the mapper**
-
-The general idea is to appreciate the user's contribution, point out the mistakes and how they could be corrected. Any further action is when the user is unresponsive to changeset comments.
-
-**Escalate serious issues**
-
-We consider changesets that are unreplied to by the user actionable [after a period of time.](https://www.openstreetmap.org/user/manoharuss/diary/39285) This is when we go onto fixing or reverting these changesets.
-
-- **Fixing**
-
- - When only small part of a changeset is bad and for issues that are fixable(modifications); we go onto fix mapping mistakes.
-
-- **Reverts**
-
- - We revert the changeset and upload our revert into OSM. We mention the user why changeset had to be reverted pointing to our revert changeset. Appropriate changeset comment for revert is given.
-
-- **Case Reports and requesting blocks from DWG**
- - In certain cases when the changesets from a user have been consistently bad, we put together a case report to request an appropriate block on the user from the DWG.  Example: [Case report](https://gist.github.com/planemad/4564615005572071fb0ad81bce0397be)
+See more about the [full validation workflow here]().

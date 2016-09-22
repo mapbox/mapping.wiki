@@ -1,8 +1,8 @@
->This is the workflow followed by the Mapbox data team for continous [monitoring and validation of OpenStreetMap](https://github.com/mapbox/mapping/wiki/Validating-OpenStreetMap)
+>This is the workflow followed by the Mapbox data team for continuous [monitoring and validation of OpenStreetMap](https://github.com/mapbox/mapping/wiki/Validating-OpenStreetMap)
 
 ## Finding suspicious map edits using OSMCha
 
-**[OSM Changeset Analyzer](http://osmcha.mapbox.com/)** or OSMCha is a tool to filter and analyze changesets on OpenStreetMap using the [changeset metadata](https://www.openstreetmap.org/api/0.6/changeset/41775489/download). The tool has a live listing of every changeset on the map, flags potentially suspicous edits and has various filters to find changesets that match a certain criteria.
+**[OSM Changeset Analyzer](http://osmcha.mapbox.com/)** or OSMCha is a tool to filter and analyze changesets on OpenStreetMap using the [changeset metadata](https://www.openstreetmap.org/api/0.6/changeset/41775489/download). The tool has a live listing of every changeset on the map, flags potentially suspicious edits and has various filters to find changesets that match a certain criteria.
 
 ![screenshot 2016-09-06 16 00 06](https://cloud.githubusercontent.com/assets/8921295/18270541/0de8330c-744b-11e6-8582-7e49d6acec9d.png)
 _Latest changesets listed in OSMCha_
@@ -29,15 +29,15 @@ OSMCha uses [Changeset map](https://github.com/osmlab/changeset-map/) to visuall
 <img width="408" alt="screenshot 2016-08-22 15 16 17" src="https://cloud.githubusercontent.com/assets/126868/17850564/66919236-687b-11e6-8fe7-85a5605ec04f.png"><br>
 _A [changeset](http://osmlab.github.io/changeset-map/#41576998/way/24464264) showing a object that incorrectly made into a circle_
 
-## Workflow to find suspicous changes
+## Workflow to find suspicious changes
 
-### Suspicous editing behaviour
+### Suspicious editing behavior
 
 **Inexperienced users, deletions and imports**
 - [Edits from Maps.me editor](http://osmcha.mapbox.com/?editor__icontains=Maps.Me&is_suspect=False&is_whitelisted=True&harmful=False&checked=False)
 - [Mass deletions](http://osmcha.mapbox.com/?is_suspect=False&is_whitelisted=True&harmful=False&checked=False&reasons=3)
 - [Mass deletions + iD editor](http://osmcha.mapbox.com/?editor__icontains=iD&is_suspect=False&is_whitelisted=True&harmful=False&checked=False&reasons=3)
-- [Mass modificatons + iD editor](http://osmcha.mapbox.com/?editor__icontains=iD&is_suspect=False&is_whitelisted=True&harmful=False&checked=False&reasons=4)
+- [Mass modifications + iD editor](http://osmcha.mapbox.com/?editor__icontains=iD&is_suspect=False&is_whitelisted=True&harmful=False&checked=False&reasons=4)
 - [Mass creations + iD editor](http://osmcha.mapbox.com/?editor__icontains=iD&is_suspect=False&is_whitelisted=True&harmful=False&checked=False&reasons=2)/ [Possible import](http://osmcha.mapbox.com/?is_suspect=False&is_whitelisted=True&harmful=False&checked=False&reasons=2)
 
 **Strategy for filters**
@@ -59,8 +59,7 @@ _A [changeset](http://osmlab.github.io/changeset-map/#41576998/way/24464264) sho
 6. Clever acts of vandalism are hard to detect as the changesets may not be big. We can verify these modifications to `name` tags, deletion of tags from [small changesets that are iD editor contributions](http://osmcha.mapbox.com/?modify__lte=50&editor__icontains=iD&is_suspect=False&is_whitelisted=True&harmful=False&checked=False) or through [random search in OSMCha](http://osmcha.mapbox.com/). Example harmful changeset [1](http://www.openstreetmap.org/node/4331919989), [2](http://www.openstreetmap.org/node/4353068192/history).
 
 
-
-### Sucpicous changeset keywords
+### Suspicious changeset keywords
 
 There are [certain keywords we have stored](https://docs.google.com/spreadsheets/d/1dqIKycRCwzrEnp-mFv6wnfPc0-V3XjOcm07BrI6kqkw/edit#gid=626639085) to quickly look through changesets that have these words in the changeset comments. For example: Google, Cuss words.
 

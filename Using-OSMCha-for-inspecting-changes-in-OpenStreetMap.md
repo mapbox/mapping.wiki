@@ -89,4 +89,4 @@ _Finding DWG reverts using OSMCha_
 
 - We can query all changesets from revert accounts of DWG members such Woodpeck_repair, pnorman_mechanical etc.
 
-See more about the [full validation workflow here]().
+See more about the [full validation workflow here](https://github.com/mapbox/mapping/wiki/Validating-OpenStreetMap).

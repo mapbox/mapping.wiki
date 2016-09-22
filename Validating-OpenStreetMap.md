@@ -3,16 +3,19 @@ At Mapbox, we map as well inspect the data that is coming into OpenStreetMap for
 # Contents
 
 1. [What is a problematic edit?](https://github.com/mapbox/mapping/wiki/Validating-OpenStreetMap#1-what-is-a-problematic-edit)
-2. Identifying problematic edits.
+2. [Identifying problematic edits.](https://github.com/mapbox/mapping/wiki/Validating-OpenStreetMap#2-identifying-problematic-edits
+)
  * OSMCha
  * OSM Lint
  * OSM Communication Channels
-3. Investigation.
+3. [Investigation.](https://github.com/mapbox/mapping/wiki/Validating-OpenStreetMap#3-investigation
+)
  * Inspecting the change.
  * Understanding the user.
  * Inspecting the changeset.
-4. Response
-5. Common Scenarios
+4. [Response](https://github.com/mapbox/mapping/wiki/Validating-OpenStreetMap#4-response
+)
+5. [Common Scenarios](https://github.com/mapbox/mapping/wiki/Validating-OpenStreetMap#5-common-scenarios)
 
 
 # 1. What is a problematic edit?

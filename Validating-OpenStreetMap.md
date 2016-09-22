@@ -2,7 +2,7 @@ At Mapbox, we map as well inspect the data that is coming into OpenStreetMap for
 
 # Contents
 
-1. What is a problematic edit?
+1. [What is a problematic edit?](https://github.com/mapbox/mapping/wiki/Validating-OpenStreetMap#1-what-is-a-problematic-edit)
 2. Identifying problematic edits.
  * OSMCha
  * OSM Lint

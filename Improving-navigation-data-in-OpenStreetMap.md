@@ -1,4 +1,4 @@
-*This guide is available at http://bit.ly/navigation-mapping*
+*Shortlink: http://bit.ly/navigation-mapping*
 
 This guide was designed to help anyone add navigation features in OpenStreetMap from scratch. Let's dive in:
 

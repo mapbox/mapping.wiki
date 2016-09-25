@@ -7,6 +7,9 @@ These are features that help the routing engine find the safest and fastest rout
 
 ### 1. Functional Road Class
 
+* `highway=*`
+* [OSM Wiki](http://wiki.openstreetmap.org/wiki/Key:highway)
+
 Roads are categorized  according to its order of importance. They are tagged with the `highway=*`. The general order of importance for way types are:
 
 ``` xml
@@ -17,8 +20,6 @@ highway= motorway > trunk > primary > secondary > ... > living streets > ... > f
 *`highway=primary` in San Francisco*
 
 The value of the key helps show the importance of the highway within the road network as a whole. The importance ranges from the most important `motorway` to the least important `service`. The routing engine takes into account this importance of classification when determining optimum routes.
-
-**Details on road tagging scheme can be found in the [OpenStreetMap wiki on highways](http://wiki.openstreetmap.org/wiki/Key:highway).**
 
 Road classification may varies from country to country. The country specific use cases can be found in detail on separate wiki pages. For example, when mapping roads in India, the local community refer to the [India road tagging wiki](http://wiki.openstreetmap.org/wiki/India:Tags/Highway).
 
@@ -32,13 +33,8 @@ For an example of an area with a good concentration of different classes of road
 
 ### 2. Oneways
 
-There are some other tags apart from the above-mentioned tags which play a significant role in routing. They are:
-
-``` xml
-  oneway=yes
-  oneway=reversible
-```
-More details about `oneway=*` tag and mapping in OpenStreetMap look into the [OpenStreetMap wiki on oneways](http://wiki.openstreetmap.org/wiki/Key:oneway). 
+* `oneway=yes`
+* [OSM Wiki](http://wiki.openstreetmap.org/wiki/Key:oneway)
 
 Oneways generally refer to road segments which allow traffic in only one direction. There are also streets which have oneway characteristics for only on certain times of the day to regulate traffic.
 
@@ -52,13 +48,15 @@ The best source of mapping oneways are again street level photos.
 
 ### 3. Turn-Restrictions
 
+* `type=restriction`
+* [OSM Wiki](http://wiki.openstreetmap.org/wiki/Relation:restriction)
+* [Mapping guide](https://github.com/mapbox/mapping/wiki/Turn-Restriction-Mapping-Guide)
+
 `type=restriction` is added to a relation in OpenStreetMap which is used to describe turn restrictions at junctions. The relation has a set of tags that describes the type of restriction, for example. `no_left_turn`, `no_right_turn`, `no_u_turn`, etc. These are traffic signs at junctions and this information must be present on the map to find the best route by the routing engine while planning a route.
 
 ![screen shot 2016-03-08 at 8 05 36 pm](https://cloud.githubusercontent.com/assets/8401827/13604633/ad8bff4a-e569-11e5-9198-3ac9c88e5619.png)
 
 *Turn restriction denoting `no left turn` along with conditions: opening and closing times*
-
-**Turn restriction mapping details can be found in these wikipages: [restriction](http://wiki.openstreetmap.org/wiki/Relation:restriction) and [discussion/talk wiki](http://wiki.openstreetmap.org/wiki/Talk:Relation:restriction)**
 
 The main resource for turn restriction data is [street view level images](https://www.mapbox.com/blog/safer-market-street/), local mapping drives, [DOT websites](http://www1.toronto.ca/wps/portal/contentonly?vgnextoid=83f6e69ae554e410VgnVCM10000071d60f89RCRD)
 
@@ -67,14 +65,13 @@ The main resource for turn restriction data is [street view level images](https:
 
 [San Francisco](https://www.openstreetmap.org/#map=13/37.7696/-122.4891) in OpenStreetMap has an excellent coverage of turn by turn restrictions at junctions. This [overpass query](http://overpass-turbo.eu/s/i4G) can be used to extract current turn restriction in a bounding box.
 
-[Mapping guide for turn restrictions](https://github.com/mapbox/mapping/wiki/Turn-Restriction-Mapping-Guide): This guide contains the tools and setup, mapping workflow, QA workflow and any further reading required before starting to map turn restrictions. Dive in!
-
-
 ### 4. Speed limits
+
+* `maxspeed=60` or `maxpseed=40 mph`
+* [OSM Wiki](http://wiki.openstreetmap.org/wiki/Key:maxspeed)
 
 The `maxspeed=*` tag defines the maximum legal speed limit for general traffic on a particular road, railway or waterway. The max speed values will be interpreted as kilometers per hour by default. The `maxspeed=*` is an important part of routing as it is used in determining the shortest time taken by a specific route to reach a destination. In the case of two routes, the one with the shortest time (higher maxspeed) and shortest distance will be considered as the optimum route.
 
-**Details on the `maxspeed=*` tag used in OpenStreetMap can be found in the [OpenStreetMap wiki](http://wiki.openstreetmap.org/wiki/Key:maxspeed).**
 
 ![maxspeed](https://cloud.githubusercontent.com/assets/13744156/18046639/6602224c-6df6-11e6-8884-18a58bf4835a.jpg)
 
@@ -86,6 +83,9 @@ The `maxspeed=*` data on OpenStreetMap (for example, in [London](https://www.ope
 
 
 ### 5. Access-Restrictions
+
+* `access=*`
+* [OSM Wiki](http://wiki.openstreetmap.org/wiki/Key:access)
 
 Apart from turn restrictions, there are access restrictions for different parts of highways. Some of these tags are `access=no`, `access=private` etc which will end up altering the route to be taken during the journey. For more information on the various kinds of `access=*` tags take a look at [Key:access](http://wiki.openstreetmap.org/wiki/Key:access) and [Conditional restrictions](http://wiki.openstreetmap.org/wiki/Conditional_restrictions) and [access restrictions](http://wiki.openstreetmap.org/wiki/OpenStreetMap_tags_for_routing/Access-Restrictions)
 

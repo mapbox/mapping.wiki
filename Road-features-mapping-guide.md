@@ -112,10 +112,35 @@ Street view photos from Mapillary, local mapping drives using [OpenStreetMap tra
 
 ## Guidance features
 
+## 1. Exit & destination signs
 
-For proper guidance, there are some key OpenStreetMap tags being used in OpenStreetMap, such as `lanes=*` and `turn:lanes=*` tag to specify the lane to be chosen in the routing path. 
+**What are exit numbers?**
+   * An exit number is a number assigned to a road junction, usually an exit from a freeway. It is usually marked on the same sign as the destinations of the exit, as well as a sign in the gore.
+   
+  ![](https://slack-imgs.com/?c=1&url=https%3A%2F%2Fcloud.githubusercontent.com%2Fassets%2F17470597%2F15181512%2F4ff5546c-17a5-11e6-83ff-bea9cfa20493.jpg)
+   
+**Different tags for exit numbers:**
+* `ref=*` is used when the exit has a specific number assigned to it.
+* `noref=yes` is used when the exit doesn't have any official number assigned to it.
 
-**1. Lane Guidance**
+**What are destination tags?**
+
+* Destination tags describe the content of signposts or ground writing indicating the names of the locations that a certain exit from the freeway or a highway is heading to. 
+* The key `destination=*` describes where a certain exit leads to. Thus navigation systems can refer to road signs that the driver actually sees.
+
+![24-wa_i-5_n_exit_164a__1_](https://cloud.githubusercontent.com/assets/17887418/15180428/2f96a4c4-179f-11e6-88ee-4b4e8857c441.jpg)
+
+#### Different tags for destinations:
+* `destination` tag refers to the place that the way exiting from the freeway leads to.
+* `destination:ref` is the reference of the roads directly ahead. 
+* `destination:ref:to` is to specify the reference of a major highway ahead.
+* `destination:street` refers to the main street the way exiting from the freeway leads to. 
+
+An example of a place with good exit/destination coverage in OpenStreetMap is [Ottawa, Canada](http://www.openstreetmap.org/#map=11/45.4283/-75.8331). These overpass queries for [destination](http://overpass-turbo.eu/s/i61) and [exit numbers](http://overpass-turbo.eu/s/i78) can be used to extract exit/destination data from OpenStreetMap.
+
+The [detailed guide](https://github.com/mapbox/mapping/wiki/Exit-number-and-Destination-Mapping-Guide) on adding exit and destination numbers can be followed for adding exit/destinations. This guide is specifically focused on North America (US/Canada) for now.
+
+### 2. Turn Lanes
 
 As discussed in `Modeling Roads for navigation` page, there are two types of roads: unidirectional and bidirectional. `lanes=*` tag is used to count the number of lanes in both these type of roads.
 
@@ -172,36 +197,7 @@ Turn lanes can be mapped from high-resolution satellite imagery sources and stre
 [Mapping guide for mapping turn lanes](https://github.com/mapbox/mapping/wiki/Turn-Lane-Mapping-Guide): This is a detailed mapping guide for adding turn lanes in general with specific focus on the US. It will be updated as more and more countries are mapped for lane information in OpenStreetMap.
 
 
-
-**2. Exit/destination:**
-
-**What are exit numbers?**
-   * An exit number is a number assigned to a road junction, usually an exit from a freeway. It is usually marked on the same sign as the destinations of the exit, as well as a sign in the gore.
-   
-  ![](https://slack-imgs.com/?c=1&url=https%3A%2F%2Fcloud.githubusercontent.com%2Fassets%2F17470597%2F15181512%2F4ff5546c-17a5-11e6-83ff-bea9cfa20493.jpg)
-   
-**Different tags for exit numbers:**
-* `ref=*` is used when the exit has a specific number assigned to it.
-* `noref=yes` is used when the exit doesn't have any official number assigned to it.
-
-**What are destination tags?**
-
-* Destination tags describe the content of signposts or ground writing indicating the names of the locations that a certain exit from the freeway or a highway is heading to. 
-* The key `destination=*` describes where a certain exit leads to. Thus navigation systems can refer to road signs that the driver actually sees.
-
-![24-wa_i-5_n_exit_164a__1_](https://cloud.githubusercontent.com/assets/17887418/15180428/2f96a4c4-179f-11e6-88ee-4b4e8857c441.jpg)
-
-#### Different tags for destinations:
-* `destination` tag refers to the place that the way exiting from the freeway leads to.
-* `destination:ref` is the reference of the roads directly ahead. 
-* `destination:ref:to` is to specify the reference of a major highway ahead.
-* `destination:street` refers to the main street the way exiting from the freeway leads to. 
-
-An example of a place with good exit/destination coverage in OpenStreetMap is [Ottawa, Canada](http://www.openstreetmap.org/#map=11/45.4283/-75.8331). These overpass queries for [destination](http://overpass-turbo.eu/s/i61) and [exit numbers](http://overpass-turbo.eu/s/i78) can be used to extract exit/destination data from OpenStreetMap.
-
-The [detailed guide](https://github.com/mapbox/mapping/wiki/Exit-number-and-Destination-Mapping-Guide) on adding exit and destination numbers can be followed for adding exit/destinations. This guide is specifically focused on North America (US/Canada) for now.
-
-
+--
 
 The other important attributes in besides `turn:lanes` and `exit/destination` data required to provide the better guidance using OpenStreetMap data are:
 ``` xml

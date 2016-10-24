@@ -15,7 +15,7 @@ These guides have been designed to get you from a complete beginner to an advanc
 - [The OpenStreetMap Data Model](The OpenStreetMap Data Model)
 - [Mapping with JOSM](Mapping with JOSM)
 - [Mapping Common Features](Mapping Common Features)
-- [Improveing Navigation data](https://github.com/mapbox/mapping/wiki/Improving-navigation-data-in-OpenStreetMap)
+- [Improving Navigation data](https://github.com/mapbox/mapping/wiki/Improving-navigation-data-in-OpenStreetMap)
 - [Becoming a power mapper](Becoming a power mapper)
 
 

@@ -1,11 +1,4 @@
+This guide has been moved to **https://www.mapbox.com/mapping/mapping-for-navigation/**
+<img width="380" alt="screenshot 2016-10-24 21 56 32" src="https://cloud.githubusercontent.com/assets/126868/19654118/c23d9f18-9a34-11e6-9701-d5b7d95654ff.png">
+
 *Shortlink: http://bit.ly/navigation-mapping*
-
-This guide was designed to help anyone add navigation features in OpenStreetMap from scratch. Let's dive in:
-
-1. [Introduction](https://github.com/mapbox/mapping/wiki/Introduction:Navigating-with-a-map)
-
-2. [Modeling roads for map navigation](https://github.com/mapbox/mapping/wiki/Modeling-Roads-for-Map-Navigation)
-
-3. [Road features mapping guide](https://github.com/mapbox/mapping/wiki/Road-features-mapping-guide)
-
-4. [Resources and references](https://github.com/mapbox/mapping/wiki/Resources-and-references)

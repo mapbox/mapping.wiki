@@ -1,6 +1,6 @@
 ## Out statements in Query Language
 
-In general `out;` or `out body;` in a query, generates features/elements for that query  with associated ids, tags, relation members & its roles, and geometries. However all these are produced without any meta information. Here's [an example query](http://overpass-turbo.eu/s/kVV)
+In general `out;` or `out body;` in a query, generates features/elements for that query  with associated ids, tags, relation members & its roles, and geometries. However all these are produced without any meta information. Here's [an example query](http://overpass-turbo.eu/s/kVV).
 
 Additional parameters can be supplied to this default statement, to control the verbosity & order of the result generated.
 

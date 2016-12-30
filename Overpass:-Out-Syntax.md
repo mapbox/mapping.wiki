@@ -6,8 +6,8 @@ Additional parameters can be supplied to this default statement, to control the 
 
 ### Verbosity of out statements
 
-Overpass Statements | What does it return?
---------------------|---------------------
+Overpass Statements | What does it return?|Example query
+--------------------|---------------------|-------------
 `out ids;`| Returns only id of output elements| http://overpass-turbo.eu/s/kVU
 `out skel;`|Returns geometry information of elements, but ignores tags|http://overpass-turbo.eu/s/kVW
 `out tags;`|Returns id + tags, but no geometry is specified|http://overpass-turbo.eu/s/kVY
@@ -19,7 +19,7 @@ Overpass Statements | What does it return?
 `out bb;`|Provides a bbox for each element returned for the query. Geojson export of the result gives these boundaries the cooridnates, instead of actual geoemtries|http://overpass-turbo.eu/s/kWa
 `out center;`|Provides a center point of each feature's bbox. Geojson export of the feature has these center points instead of the actual geomtry.|http://overpass-turbo.eu/s/kWb
 
-**Geojson export result:**
+**Geojson export result of example query:**
 
 out body/out geom| out bb| out center
 -----------------|-------|-----------

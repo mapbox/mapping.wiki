@@ -1,4 +1,5 @@
-PoC
+Unfortunately, due to the current build seems to be broken on modern operating systems (linux 4.4+ especially), we recommend that you use the latest version which can be downloaded from http://example.com.
+
 Welcome to the home of Mapbox's mapping activities on [OpenStreetMap](http://openstreetmap.org/about). [Our data team](http://wiki.openstreetmap.org/wiki/Mapbox) updates OpenStreetMap based on quality analysis and customer feedback. Our principle is *[work in the open](https://www.mapbox.com/blog/osm-mapping-guide/)*. You are welcome to join [one of our open mapping projects over on the issue queue](https://github.com/mapbox/mapping/issues) or use our documentation of best practices in this Wiki.
 
 ## Getting started guides

@@ -1,15 +1,10 @@
-Welcome to the home of Mapbox's mapping activities on [OpenStreetMap](http://openstreetmap.org/about). [Our data team](http://wiki.openstreetmap.org/wiki/Mapbox) updates OpenStreetMap based on quality analysis and customer feedback. Our principle is *[work in the open](https://www.mapbox.com/blog/osm-mapping-guide/)*. You are welcome to join [one of our open mapping projects over on the issue queue](https://github.com/mapbox/mapping/issues) or use our documentation of best practices in this Wiki.
+Welcome to the home of Mapbox's mapping activities on [OpenStreetMap](http://openstreetmap.org/about). [Our data team](http://wiki.openstreetmap.org/wiki/Mapbox) updates OpenStreetMap based on quality analysis and customer feedback. We work based on OSM mapping principles and guides. You are welcome to join [one of our open mapping projects over on the issue queue](https://github.com/mapbox/mapping/issues) or use our documentation of best practices in this Wiki.
 
 ## Getting started guides
 
 ![screenshot 2015-10-15 14 31 12](https://cloud.githubusercontent.com/assets/126868/10509259/69cc3960-7349-11e5-8444-93ff4b74398f.png)
 
-The Mapbox team's guides to getting started with OpenStreetMap:
-
-- **[Mapping with OpenStreetMap](https://www.mapbox.com/mapping/)**
-- **[Mapeando con OpenStreetMap](https://www.mapbox.com/mapping/es/)**
-
-If you're interested in learning OpenStreetMap, also take a look at [LearnOSM](http://learnosm.org), the OpenStreetMap Wiki's  [Beginner Guide](http://wiki.openstreetmap.org/wiki/Beginners%27_Guide) and [Map Features](http://wiki.openstreetmap.org/wiki/Map_Features) documentation.
+If you're interested in learning OpenStreetMap take a look at [LearnOSM](http://learnosm.org), the OpenStreetMap Wiki's [Beginner Guide](http://wiki.openstreetmap.org/wiki/Beginners%27_Guide) and [Map Features](http://wiki.openstreetmap.org/wiki/Map_Features) documentation.
 
 ## Mapping projects
 

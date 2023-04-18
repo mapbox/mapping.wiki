@@ -1,5 +1,5 @@
 - [Home](https://github.com/mapbox/mapping/wiki)
- - [Common Features](https://www.mapbox.com/mapping/mapping-common-features/)
+ - [Common Map Features](https://wiki.openstreetmap.org/wiki/Map_features)
 - [Mapeando / OpenStreetMap](https://github.com/mapbox/mapping/wiki/Mapeando-con-OpenStreetMap)
  - [Características comunes](https://github.com/mapbox/mapping/wiki/Caracter%C3%ADsticas-comunes)
 - [Engagement in HOT Activations](https://github.com/mapbox/mapping/wiki/Mapbox-engagement-in-HOT-Activations)

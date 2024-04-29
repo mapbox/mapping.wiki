@@ -50,6 +50,7 @@
 |[vladislav471yakovlev](https://www.openstreetmap.org/user/vladislav471yakovlev)|Editor|
 |[uladzislau_yakuta](https://www.openstreetmap.org/user/uladzislau_yakuta)|Editor|
 |[Valeria Yukovich](https://www.openstreetmap.org/user/Valeria%20Yukovich)|Editor|
+|[Vadzim Rahouski](https://www.openstreetmap.org/user/Vadzim%20Rahouski)|Editor|
 |[MaqIMap](https://www.openstreetmap.org/user/MaqIMap)|Editor|
 |[volha_kryvanos](https://www.openstreetmap.org/user/volha_kryvanos)|Editor|
 |[Yana Lauryk](https://www.openstreetmap.org/user/Yana%20Lauryk)|Editor|
@@ -121,6 +122,11 @@
 |[Ivan Shunto](https://www.openstreetmap.org/user/Ivan%20Shunto)|Editor|
 |[Uladzimir Safonau](https://www.openstreetmap.org/user/Uladzimir%20Safonau)|Editor|
 |[aliaksandra_sauko](https://www.openstreetmap.org/user/aliaksandra_sauko)|Editor|
+|[Oksana Karsuro](https://www.openstreetmap.org/user/Okatsuro)|Editor|
+|[Vlad Martsinivich](https://www.openstreetmap.org/user/yuliya_plyhauka)|Editor|
+|[Yuliya Plyhauka](https://www.openstreetmap.org/user/yuliya_plyhauka)|Editor|
+|[Vladimir Vlasau](https://www.openstreetmap.org/user/Wlasovvladimir1385)|Editor|
+|[Maria Dzialendzik](https://www.openstreetmap.org/user/Maria%20Dzialendzik)|Editor|
 |[LBond93](https://www.openstreetmap.org/user/LBond93)|Editor|
 |[AskingAndrea](https://www.openstreetmap.org/user/AskingAndrea)|Editor|
 |[Anton Valodzin](https://www.openstreetmap.org/user/Anton%20Valodzin)|Editor|
@@ -169,7 +175,8 @@
 |[Edman92](https://www.openstreetmap.org/user/Edman92)|Editor|
 |[Jurygr](https://www.openstreetmap.org/user/Jurygr)|Editor|
 |[ZhannaB](https://www.openstreetmap.org/user/ZhannaB)|Editor|
-
+|[Andrej Piskun](https://www.openstreetmap.org/user/squeaker_andrus)|Editor|
+|[Larysa Biahliuk](https://www.openstreetmap.org/user/LarysaBiah)|Editor|
 
 ## Previous Team Members
 

@@ -4,7 +4,7 @@
 | [Takogin](https://www.openstreetmap.org/user/Takogin) | Manager OSM |
 | [mirikaaa](https://www.openstreetmap.org/user/mirikaaa) | OSM assistant |
 
-**Progect Managers**
+**Project Managers**
 | OSM Username | **Role** |
 |--|--|
 |[IreneAlkh](https://www.openstreetmap.org/user/IreneAlkh) | Project Manager |

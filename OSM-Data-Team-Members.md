@@ -142,8 +142,6 @@
 |[Nadzeya_](https://www.openstreetmap.org/user/Nadzeya_)|Editor|
 |[Olga_Kovalevskaya](https://www.openstreetmap.org/user/Olga_Kovalevskaya)|Editor|
 |[tamara_v](https://www.openstreetmap.org/user/tamara_v)|Editor|
-|[Olga_Kovalevskaya](https://www.openstreetmap.org/user/Olga_Kovalevskaya)|Editor|
-|[tamara_v](https://www.openstreetmap.org/user/tamara_v)|Editor|
 |[dksht](https://openstreetmap.org/user/dksht)|Editor|
 |[Viika](https://www.openstreetmap.org/user/Viika)|Editor|
 |[vinevzorova](https://www.openstreetmap.org/user/vinevzorova)|Editor|

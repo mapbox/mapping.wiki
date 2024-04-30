@@ -175,6 +175,9 @@
 |[ZhannaB](https://www.openstreetmap.org/user/ZhannaB)|Editor|
 |[Andrej Piskun](https://www.openstreetmap.org/user/squeaker_andrus)|Editor|
 |[Larysa Biahliuk](https://www.openstreetmap.org/user/LarysaBiah)|Editor|
+|[ihar_zhukavets](https://www.openstreetmap.org/user/ihar_zhukavets)|Editor|
+|[Christina Karchynskaya](https://www.openstreetmap.org/user/Christina%20Karchynskaya)|Editor|
+|[panchmik](https://www.openstreetmap.org/user/panchmik)|Editor|
 
 ## Previous Team Members
 

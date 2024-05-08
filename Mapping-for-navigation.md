@@ -20,7 +20,7 @@ A navigations system has user facing components that interact with the user and 
 - A route finder that finds the best possible route between the origin and destination for the selected navigation profile
 - A guidance system that converts the route into instructions for turn by turn navigation
 
-#### Navigation profile
+##### Navigation profile
 
 The navigation profile accurately describes the preferred types of roads to take based on the mode of transport used. A walking profile will have a fairly constant walking speed on any type of road, while a car profile will have avery high traveling speed on a motorway and will be much slower on a residential road. This has a large influence on the route finder.
 

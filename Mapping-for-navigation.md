@@ -5,7 +5,7 @@ The most basic use of a map is to find out where one is located. After that, one
 ![navigation_optimized](https://cloud.githubusercontent.com/assets/13744156/18119269/76493c6c-6f77-11e6-8c18-a1daf7845f0b.gif)
 _Let the computer find the best route for you!_
 
-#### Components of map navigation
+### Components of map navigation
 
 A navigations system has user facing components that interact with the user and back end components that computes the best route based on the user input and available data. In this guide we will focus on the back end components that rely on map data.
 
@@ -50,7 +50,7 @@ _A route is converted into a series of easy to follow instructions for the user_
 
 Route guidance is used to lead a person through the determined path. Once the routing algorithm determines the best path, that route is converted into a set of human-readable instructions known as guidance. The guidance represents the street names, the turn lanes marked on the roads, exit numbers, and destinations shown on sign boards. Accurate and relevant guidance can greatly enhance the user experience of using the map for navigation.
 
-#### Navigating the future
+### Navigating the future
 
 Providing accurate navigation using maps is dependent on having detailed and updated data about the world. The world is transforming every second and the next generation of navigation will need to have the latest information about the world that will come from various sources.
 
@@ -108,7 +108,7 @@ If `A to C` is a primary road which is crossing through a service road `B to D` 
  
 ![screen shot 2016-08-30 at 8 30 14 pm](https://cloud.githubusercontent.com/assets/8401827/18094299/9d9f5454-6ef0-11e6-85de-4f74a43d5657.png)
 
-#### OpenStreetMap data model:
+### OpenStreetMap data model:
 
 The OpenStreetMap data model consists of nodes, ways, relations, and tags. A detailed description of the data model can be found in the [The OpenStreetMap Data Model](https://github.com/mapbox/mapping/wiki/The%20OpenStreetMap%20Data%20Model) guide.
 
@@ -138,7 +138,7 @@ Navigation data is similarly a combination of nodes, ways, relations, and tags. 
 
 Examples are: `destination=*`, `ref=*`, `turn:lanes=*`, `restriction=*`, etc.
 
-#### Tracing roads
+### Tracing roads
 
 Before tracing, we need to inspect the start and endpoints of the road segment. We need to identify the road direction, general numbers of lanes and the places where there are extra lanes. Based on this we choose our strategy for tracing.
 

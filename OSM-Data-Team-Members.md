@@ -179,6 +179,7 @@
 |[Christina Karchynskaya](https://www.openstreetmap.org/user/Christina%20Karchynskaya)|Editor|
 |[panchmik](https://www.openstreetmap.org/user/panchmik)|Editor|
 |[Katsiaryna_bus](https://www.openstreetmap.org/user/Katsiaryna_bus)|Editor|
+|[Helena Polazava](https://www.openstreetmap.org/user/Helena%20Polazava)|Editor|
 
 ## Previous Team Members
 

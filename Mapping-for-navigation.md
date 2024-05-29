@@ -89,32 +89,32 @@ Advances in [machine learning](https://en.wikipedia.org/wiki/Machine_learning) o
 
 A navigation map is influenced by several road characteristics, such as the turn restrictions, improper way of road tracing and road classification. The most important ones among those are:
 
-##### Road geometry
+#### Road geometry
 Roads are the main features that are used for rendering a route in all navigational applications. Correct road mapping leads not only to the well-looking map but also to better  navigation experience. With the change in the shape of the traced road, the distance covered will be altered which affects the route. The common approach for road mapping is to trace roads following the center-line from satellite imagery.
 
 ![road_with_two_lanes](https://cloud.githubusercontent.com/assets/369696/13230189/1bc4b308-d9ad-11e5-88b7-f85fcd290926.png)
 
 *Roads on satellite imagery*
 
-##### Road connectivity / topology:
+#### Road connectivity / topology:
 If you want to travel from point A to point E as shown in the below image, you can either travel from `A to B, B to C and then C to E` or `A to B, B to D and then D to E`.
 
 ![screen shot 2016-08-30 at 6 51 58 pm](https://cloud.githubusercontent.com/assets/8401827/18090553/e4e4eabc-6ee2-11e6-9908-8c9064c833af.png)
 
 But, if you have a restriction to enter D from A, the only possible route will be `A to B, B to C and then C to E`. This is where connectivity plays a major role in deciding the final route.
 
-##### Road attributes / properties:
+#### Road attributes / properties:
 If `A to C` is a primary road which is crossing through a service road `B to D` and you want to travel from `A to E`, the navigation map comes up with the route traveling from `A to B, B to C and then C to E` and completely avoids `A to B, B to D and then D to E` because the travel on Primary road is much efficient than a narrow service road. This is how the attributes / properties with which the road is assigned with plays a crucial role in deciding the final route.
  
 ![screen shot 2016-08-30 at 8 30 14 pm](https://cloud.githubusercontent.com/assets/8401827/18094299/9d9f5454-6ef0-11e6-85de-4f74a43d5657.png)
 
-#### OpenStreetMap data model:
+### OpenStreetMap data model:
 
 The OpenStreetMap data model consists of nodes, ways, relations, and tags. A detailed description of the data model can be found in the [The OpenStreetMap Data Model](https://github.com/mapbox/mapping/wiki/The%20OpenStreetMap%20Data%20Model) guide.
 
 Navigation data is similarly a combination of nodes, ways, relations, and tags. Some of the examples are illustrated below:
 
-##### Examples
+#### Examples
 
 * Nodes: 
  - Exit numbers: 
@@ -138,7 +138,7 @@ Navigation data is similarly a combination of nodes, ways, relations, and tags. 
 
 Examples are: `destination=*`, `ref=*`, `turn:lanes=*`, `restriction=*`, etc.
 
-#### Tracing roads
+### Tracing roads
 
 Before tracing, we need to inspect the start and endpoints of the road segment. We need to identify the road direction, general numbers of lanes and the places where there are extra lanes. Based on this we choose our strategy for tracing.
 
@@ -152,7 +152,7 @@ We are not able to draw a road on its center line,  especially if roads join/for
 
   _Tracing based on road direction_
   
-##### Tracing roads with more than two lanes
+#### Tracing roads with more than two lanes
 
 There are two cases:
 - Dual carriageway roads

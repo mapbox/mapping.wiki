@@ -932,7 +932,7 @@ S.No| Mapillary Image | JOSM representation | OSM tags
 * Shield marks of state routes changes from state to state. Refer to the [shield dictionary](https://wiki.openstreetmap.org/wiki/United_States_roads_tagging/Routes).
 * Use [checkautopista2](https://k1wiosm.github.io/checkautopista2/) for identifying missing junctions
 
-### Short forms of common words on sign boards:
+#### Short forms of common words on sign boards:
 
 |  **Short-form** | **Full-form** |
 |  ------ | ------ |

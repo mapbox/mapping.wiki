@@ -300,7 +300,7 @@ Street view photos from Mapillary, local mapping drives using [OpenStreetMap tra
 
 ![24-wa_i-5_n_exit_164a__1_](https://cloud.githubusercontent.com/assets/17887418/15180428/2f96a4c4-179f-11e6-88ee-4b4e8857c441.jpg)
 
-#### Different tags for destinations:
+##### Different tags for destinations:
 * `destination` tag refers to the place that the way exiting from the freeway leads to.
 * `destination:ref` is the reference of the roads directly ahead. 
 * `destination:ref:to` is to specify the reference of a major highway ahead.

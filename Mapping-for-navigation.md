@@ -28,7 +28,7 @@ The navigation profile accurately describes the preferred types of roads to take
 
 *Different routing profiles: cars, walking, bicycle.*
 
-##### Routing
+#### Routing
 
 [Routing](http://wiki.openstreetmap.org/wiki/Routing) is the process of selecting the best path in a network interconnected of roads on the map. Every road segment on the map has a traveling speed calculated based on various road factors, and the fastest and safest route is selected from all possible combinations.
 
@@ -43,18 +43,18 @@ The calculation of an accurate route depends on a variety of factors which are t
 * Traffic factors (dynamic): traffic conditions, traffic signal cycle duration, weather conditions
 * Riding surface factors: surface material, smoothness, barriers, speed breakers, road width, lane width, age
 
-##### Guidance
+#### Guidance
 
 ![](https://cloud.githubusercontent.com/assets/12932279/16989362/402b3f44-4e94-11e6-8e8a-a60cf0b08705.png)
 _A route is converted into a series of easy to follow instructions for the user_
 
 Route guidance is used to lead a person through the determined path. Once the routing algorithm determines the best path, that route is converted into a set of human-readable instructions known as guidance. The guidance represents the street names, the turn lanes marked on the roads, exit numbers, and destinations shown on sign boards. Accurate and relevant guidance can greatly enhance the user experience of using the map for navigation.
 
-#### Navigating the future
+### Navigating the future
 
 Providing accurate navigation using maps is dependent on having detailed and updated data about the world. The world is transforming every second and the next generation of navigation will need to have the latest information about the world that will come from various sources.
 
-##### Telemetry
+#### Telemetry
 
 <img width="798" alt="screenshot 2016-09-15 21 27 43" src="https://cloud.githubusercontent.com/assets/126868/18557117/46f4f328-7b8b-11e6-856d-c545e21c49ef.png">
 _Telemetry traces of Strava users from [Strava Globalheatmap](http://labs.strava.com/heatmap/#14/-74.02871/40.70159/blue/both)_
@@ -62,21 +62,21 @@ _Telemetry traces of Strava users from [Strava Globalheatmap](http://labs.strava
 Telemetry is the remote collection of data which can be physical, environmental or biological. Most internet and GPS enabled phones collect location and other environmental data and reports it to a central service that can aggregate the data to determine traffic conditions on a road. 
 
 
-##### Forward facing cameras & Street-view
+#### Forward facing cameras & Street-view
 
 ![untitled2](https://cloud.githubusercontent.com/assets/126868/18557457/a667474c-7b8c-11e6-844b-e308c650a8b1.gif)
 _Crowdsourced streetview photographs from [narrow alleys in India using Mapillary](https://www.mapillary.com/app/?lat=23.018631999999997&lng=72.595325&z=17&pKey=4tjlrGmABA2sxmLLmAIq9Q&focus=photo)_
 
 Street view images from dashcams, mounted cameras in vehicles using apps gives highly detailed 360° view of streets. This can help detect traffic signage, access restrictions, traffic signals, road markings to help add and confirm ground features into a map. Opensource street view photos include [Mapillary](https://www.mapillary.com/) and [OpenStreetView](http://openstreetview.com/).
 
-##### Live Aerial & Drone Imagery
+#### Live Aerial & Drone Imagery
 
 <img width="676" alt="screenshot 2016-09-15 21 34 33" src="https://cloud.githubusercontent.com/assets/126868/18557357/364ae05e-7b8c-11e6-81b4-dc9ff629c7a5.png"><br>
 _High resolution imagery captured from [UAVs in Srilanka](https://blog.mapbox.com/sri-lanka-uav-survey-for-disaster-preparedness-c6ce3056fcb3)_
 
 [Aerial imagery](https://en.wikipedia.org/wiki/Aerial_photography) using drones can capture the changing surface of the earth at a much higher resolution and lower cost compared to traditional satellite imagery that is expensive to acquire and are updated less frequently.
 
-##### Machine learning and image recognition
+#### Machine learning and image recognition
 
 ![untitled2](https://cloud.githubusercontent.com/assets/126868/18557642/4fba4e8e-7b8d-11e6-85fb-c30092aac39b.gif)<br>
 _Automatic image segmentation by [Mapillary](http://blog.mapillary.com/update/2016/05/19/austria.html)_

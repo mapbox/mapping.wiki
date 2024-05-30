@@ -1484,7 +1484,7 @@ On a four-way intersection where there are two dual-carriageways changing to a b
 
 | ✅ **Recommended**  | ❌ **Not recommended** |
 |---|---|
-| .[![.][9099d2d8]][9099d2d8]. | .[ ![.][057cf80b]][057cf80b]. |
+| .[![][9099d2d8]][9099d2d8]. | .[ ![][057cf80b]][057cf80b]. |
 
   [9099d2d8]: ../../images/intersection-modeling/4way_2dual_carriageways_and_2bidir.png "Intersection between two dual carriageways and two bidirectional road (fullsize view)"
   [057cf80b]: ../../images/intersection-modeling/4way_2dual_carriageways_and_2bidir_bowtie.png "1"

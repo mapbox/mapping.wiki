@@ -213,3 +213,11 @@ Select the `.jos` you saved.
 NOTE: Do not save any OSM data within your `.jos` file.  Always load new data to avoid data conflicts. 
 
 Examples of session files we use in the [/mapping repo](https://github.com/mapbox/mapping/tree/master/JOSM/sessions).
+
+---
+title: Reverting changes
+---
+
+* https://help.openstreetmap.org/questions/731/how-can-i-revert-a-changeset
+* http://wiki.openstreetmap.org/wiki/JOSM/Plugins/Reverter
+

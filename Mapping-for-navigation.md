@@ -1,11 +1,13 @@
-## Introduction
+---
+title: Introduction
+---
 
 The most basic use of a map is to find out where one is located. After that, one usually wants to use the map to find the best route to another location. On a [digital map](https://en.wikipedia.org/wiki/Digital_mapping), this is usually provided with [turn by turn navigation](https://en.wikipedia.org/wiki/Turn-by-turn_navigation) using a [navigation device](https://en.wikipedia.org/wiki/GPS_navigation_device).
 
 ![navigation_optimized](https://cloud.githubusercontent.com/assets/13744156/18119269/76493c6c-6f77-11e6-8c18-a1daf7845f0b.gif)
 _Let the computer find the best route for you!_
 
-### Components of map navigation
+## Components of map navigation
 
 A navigations system has user facing components that interact with the user and back end components that computes the best route based on the user input and available data. In this guide we will focus on the back end components that rely on map data.
 
@@ -20,7 +22,7 @@ A navigations system has user facing components that interact with the user and 
 - A route finder that finds the best possible route between the origin and destination for the selected navigation profile
 - A guidance system that converts the route into instructions for turn by turn navigation
 
-#### Navigation profile
+### Navigation profile
 
 The navigation profile accurately describes the preferred types of roads to take based on the mode of transport used. A walking profile will have a fairly constant walking speed on any type of road, while a car profile will have avery high traveling speed on a motorway and will be much slower on a residential road. This has a large influence on the route finder.
 
@@ -28,7 +30,7 @@ The navigation profile accurately describes the preferred types of roads to take
 
 *Different routing profiles: cars, walking, bicycle.*
 
-#### Routing
+### Routing
 
 [Routing](http://wiki.openstreetmap.org/wiki/Routing) is the process of selecting the best path in a network interconnected of roads on the map. Every road segment on the map has a traveling speed calculated based on various road factors, and the fastest and safest route is selected from all possible combinations.
 
@@ -43,18 +45,18 @@ The calculation of an accurate route depends on a variety of factors which are t
 * Traffic factors (dynamic): traffic conditions, traffic signal cycle duration, weather conditions
 * Riding surface factors: surface material, smoothness, barriers, speed breakers, road width, lane width, age
 
-#### Guidance
+### Guidance
 
 ![](https://cloud.githubusercontent.com/assets/12932279/16989362/402b3f44-4e94-11e6-8e8a-a60cf0b08705.png)
 _A route is converted into a series of easy to follow instructions for the user_
 
 Route guidance is used to lead a person through the determined path. Once the routing algorithm determines the best path, that route is converted into a set of human-readable instructions known as guidance. The guidance represents the street names, the turn lanes marked on the roads, exit numbers, and destinations shown on sign boards. Accurate and relevant guidance can greatly enhance the user experience of using the map for navigation.
 
-### Navigating the future
+## Navigating the future
 
 Providing accurate navigation using maps is dependent on having detailed and updated data about the world. The world is transforming every second and the next generation of navigation will need to have the latest information about the world that will come from various sources.
 
-#### Telemetry
+### Telemetry
 
 <img width="798" alt="screenshot 2016-09-15 21 27 43" src="https://cloud.githubusercontent.com/assets/126868/18557117/46f4f328-7b8b-11e6-856d-c545e21c49ef.png">
 _Telemetry traces of Strava users from [Strava Globalheatmap](http://labs.strava.com/heatmap/#14/-74.02871/40.70159/blue/both)_
@@ -62,21 +64,21 @@ _Telemetry traces of Strava users from [Strava Globalheatmap](http://labs.strava
 Telemetry is the remote collection of data which can be physical, environmental or biological. Most internet and GPS enabled phones collect location and other environmental data and reports it to a central service that can aggregate the data to determine traffic conditions on a road. 
 
 
-#### Forward facing cameras & Street-view
+### Forward facing cameras & Street-view
 
 ![untitled2](https://cloud.githubusercontent.com/assets/126868/18557457/a667474c-7b8c-11e6-844b-e308c650a8b1.gif)
 _Crowdsourced streetview photographs from [narrow alleys in India using Mapillary](https://www.mapillary.com/app/?lat=23.018631999999997&lng=72.595325&z=17&pKey=4tjlrGmABA2sxmLLmAIq9Q&focus=photo)_
 
 Street view images from dashcams, mounted cameras in vehicles using apps gives highly detailed 360° view of streets. This can help detect traffic signage, access restrictions, traffic signals, road markings to help add and confirm ground features into a map. Opensource street view photos include [Mapillary](https://www.mapillary.com/) and [OpenStreetView](http://openstreetview.com/).
 
-#### Live Aerial & Drone Imagery
+### Live Aerial & Drone Imagery
 
 <img width="676" alt="screenshot 2016-09-15 21 34 33" src="https://cloud.githubusercontent.com/assets/126868/18557357/364ae05e-7b8c-11e6-81b4-dc9ff629c7a5.png"><br>
 _High resolution imagery captured from [UAVs in Srilanka](https://blog.mapbox.com/sri-lanka-uav-survey-for-disaster-preparedness-c6ce3056fcb3)_
 
 [Aerial imagery](https://en.wikipedia.org/wiki/Aerial_photography) using drones can capture the changing surface of the earth at a much higher resolution and lower cost compared to traditional satellite imagery that is expensive to acquire and are updated less frequently.
 
-#### Machine learning and image recognition
+### Machine learning and image recognition
 
 ![untitled2](https://cloud.githubusercontent.com/assets/126868/18557642/4fba4e8e-7b8d-11e6-85fb-c30092aac39b.gif)<br>
 _Automatic image segmentation by [Mapillary](http://blog.mapillary.com/update/2016/05/19/austria.html)_
@@ -84,37 +86,37 @@ _Automatic image segmentation by [Mapillary](http://blog.mapillary.com/update/20
 Advances in [machine learning](https://en.wikipedia.org/wiki/Machine_learning) opens up opportunities to automate manual tasks like [digitization of roads from satellite](http://stateofthemap.us/2016/skynet/) imagery and can accelerate the creation and maintenance of map data.
 
 ---
-## Modeling Roads for Map Navigation
+title: Modeling Roads for Map Navigation
 ---
 
 A navigation map is influenced by several road characteristics, such as the turn restrictions, improper way of road tracing and road classification. The most important ones among those are:
 
-#### Road geometry
+### Road geometry
 Roads are the main features that are used for rendering a route in all navigational applications. Correct road mapping leads not only to the well-looking map but also to better  navigation experience. With the change in the shape of the traced road, the distance covered will be altered which affects the route. The common approach for road mapping is to trace roads following the center-line from satellite imagery.
 
 ![road_with_two_lanes](https://cloud.githubusercontent.com/assets/369696/13230189/1bc4b308-d9ad-11e5-88b7-f85fcd290926.png)
 
 *Roads on satellite imagery*
 
-#### Road connectivity / topology:
+### Road connectivity / topology:
 If you want to travel from point A to point E as shown in the below image, you can either travel from `A to B, B to C and then C to E` or `A to B, B to D and then D to E`.
 
 ![screen shot 2016-08-30 at 6 51 58 pm](https://cloud.githubusercontent.com/assets/8401827/18090553/e4e4eabc-6ee2-11e6-9908-8c9064c833af.png)
 
 But, if you have a restriction to enter D from A, the only possible route will be `A to B, B to C and then C to E`. This is where connectivity plays a major role in deciding the final route.
 
-#### Road attributes / properties:
+### Road attributes / properties:
 If `A to C` is a primary road which is crossing through a service road `B to D` and you want to travel from `A to E`, the navigation map comes up with the route traveling from `A to B, B to C and then C to E` and completely avoids `A to B, B to D and then D to E` because the travel on Primary road is much efficient than a narrow service road. This is how the attributes / properties with which the road is assigned with plays a crucial role in deciding the final route.
  
 ![screen shot 2016-08-30 at 8 30 14 pm](https://cloud.githubusercontent.com/assets/8401827/18094299/9d9f5454-6ef0-11e6-85de-4f74a43d5657.png)
 
-### OpenStreetMap data model:
+## OpenStreetMap data model:
 
 The OpenStreetMap data model consists of nodes, ways, relations, and tags. A detailed description of the data model can be found in the [The OpenStreetMap Data Model](https://github.com/mapbox/mapping/wiki/The%20OpenStreetMap%20Data%20Model) guide.
 
 Navigation data is similarly a combination of nodes, ways, relations, and tags. Some of the examples are illustrated below:
 
-#### Examples
+### Examples
 
 * Nodes: 
  - Exit numbers: 
@@ -138,7 +140,7 @@ Navigation data is similarly a combination of nodes, ways, relations, and tags. 
 
 Examples are: `destination=*`, `ref=*`, `turn:lanes=*`, `restriction=*`, etc.
 
-### Tracing roads
+## Tracing roads
 
 Before tracing, we need to inspect the start and endpoints of the road segment. We need to identify the road direction, general numbers of lanes and the places where there are extra lanes. Based on this we choose our strategy for tracing.
 
@@ -152,7 +154,7 @@ We are not able to draw a road on its center line,  especially if roads join/for
 
   _Tracing based on road direction_
   
-#### Tracing roads with more than two lanes
+### Tracing roads with more than two lanes
 
 There are two cases:
 - Dual carriageway roads
@@ -169,13 +171,20 @@ These are bidirectional roads which have a physical separation between the lanes
   ![bidirectional_road](https://cloud.githubusercontent.com/assets/369696/13230341/9f9db6c0-d9ad-11e5-9f5d-53dd80b40f67.png)
 *Road carrying traffic in both directions*
 
-## Road Features Mapping Guide
+---
+title: Road Features Mapping Guide
+---
 
-### Routing features
+*Detailed guide mapping features for navigation on the OpenStreetMap project. Before you start, please read the guide on [Mapping with OpenStreetMap](https://www.mapbox.com/mapping/)*
+
+[Query OpenStreetMap for Navigation Data via Overpass](http://overpass-turbo.eu/s/iyB)
+
+## Routing features
+
 These are features that help the routing engine find the safest and fastest route between two points.
 
 
-#### 1. Functional Road Class
+### 1. Functional Road Class
 
 * `highway=*`
 * [OSM Wiki](http://wiki.openstreetmap.org/wiki/Key:highway)
@@ -202,7 +211,7 @@ For an example of an area with a good concentration of different classes of road
 
 [Department of Transportation](https://www.fhwa.dot.gov/about/webstate.cfm) websites and [wikipedia](https://en.wikipedia.org/wiki/United_States_Numbered_Highways) are some of the primary sources for highway information.
 
-#### 2. Oneways
+### 2. Oneways
 
 * `oneway=yes`
 * [OSM Wiki](http://wiki.openstreetmap.org/wiki/Key:oneway)
@@ -217,7 +226,7 @@ The best source of mapping oneways are again street level photos.
 
 [San Francisco](https://www.openstreetmap.org/#map=12/37.7574/-122.4845) is one area which has been well mapped for oneways in OpenStreetMap. This [overpass query](http://overpass-turbo.eu/s/i50) can be used to extract oneways from OpenStreetMap data.
 
-#### 3. Turn-Restrictions
+### 3. Turn-Restrictions
 
 * `type=restriction`
 * [OSM Wiki](http://wiki.openstreetmap.org/wiki/Relation:restriction)
@@ -236,7 +245,7 @@ The main resource for turn restriction data is [street view level images](https:
 
 [San Francisco](https://www.openstreetmap.org/#map=13/37.7696/-122.4891) in OpenStreetMap has an excellent coverage of turn by turn restrictions at junctions. This [overpass query](http://overpass-turbo.eu/s/i4G) can be used to extract current turn restriction in a bounding box.
 
-#### 4. Speed limits
+### 4. Speed limits
 
 * `maxspeed=60` or `maxpseed=40 mph`
 * [OSM Wiki](http://wiki.openstreetmap.org/wiki/Key:maxspeed)
@@ -253,7 +262,7 @@ The main data sources for detecting maxspeed signs are: [street view photos](htt
 The `maxspeed=*` data on OpenStreetMap (for example, in [London](https://www.openstreetmap.org/#map=14/51.5059/-0.1061)) in an area can be extracted by this [overpass query](http://overpass-turbo.eu/s/i4z).
 
 
-#### 5. Access-Restrictions
+### 5. Access-Restrictions
 
 * `access=*`
 * [OSM Wiki](http://wiki.openstreetmap.org/wiki/Key:access)
@@ -268,7 +277,7 @@ All the `access=private` tags on OpenStreetMap ways, which will not allow that s
 
 The sources for mapping access restrictions in OpenStreetMap are: [street view photos](http://blog.mapillary.com/update/2016/05/24/use-mapillary-editing-OpenStreetMap.html), local mapping drives.
 
-#### 6. Traffic signals
+### 6. Traffic signals
 
 Traffic signals such as: `highway=traffic_signals`, `highway=stop` or `barrier=toll_booth` as well as `traffic_calming=*` are considered during routing. The `type=restriction` more commonly referred to as **turn restrictions** are traffic signage which prohibits certain turns in intersections are also a crucial part of a great `routing` engine. 
 
@@ -280,9 +289,10 @@ Street view photos from Mapillary, local mapping drives using [OpenStreetMap tra
 
 *Traffic signal in a junction*
 
-### Guidance features
 
-#### 1. Exit & destination signs
+## Guidance features
+
+## 1. Exit & destination signs
 
 **What are exit numbers?**
    * An exit number is a number assigned to a road junction, usually an exit from a freeway. It is usually marked on the same sign as the destinations of the exit, as well as a sign in the gore.
@@ -300,7 +310,7 @@ Street view photos from Mapillary, local mapping drives using [OpenStreetMap tra
 
 ![24-wa_i-5_n_exit_164a__1_](https://cloud.githubusercontent.com/assets/17887418/15180428/2f96a4c4-179f-11e6-88ee-4b4e8857c441.jpg)
 
- Different tags for destinations:
+#### Different tags for destinations:
 * `destination` tag refers to the place that the way exiting from the freeway leads to.
 * `destination:ref` is the reference of the roads directly ahead. 
 * `destination:ref:to` is to specify the reference of a major highway ahead.
@@ -310,7 +320,7 @@ An example of a place with good exit/destination coverage in OpenStreetMap is [O
 
 The [detailed guide](../adding-exit-and-destination-signs/) on adding exit and destination numbers can be followed for adding exit/destinations. This guide is specifically focused on North America (US/Canada) for now.
 
-#### 2. Turn Lanes
+### 2. Turn Lanes
 
 As discussed in `Modeling Roads for navigation` page, there are two types of roads: unidirectional and bidirectional. `lanes=*` tag is used to count the number of lanes in both these type of roads.
 
@@ -379,16 +389,20 @@ relation:route
 
 Information for [lanes](http://wiki.openstreetmap.org/wiki/Key:lanes), [highway names](http://wiki.openstreetmap.org/wiki/Highways), [highway ref](http://wiki.openstreetmap.org/wiki/Key:ref) and [relation:route](http://wiki.openstreetmap.org/wiki/Relation:route) can be found in their respective OpenStreetMap  wikis.
 
-## Explicit Turn Restrictions
+---
+title: Explicit Turn Restrictions
+permalink: /adding-turn-restrictions/
+layout: post
+---
 
-### Turn restrictions
+## Turn restrictions
 When navigating a street network, it is important to know which maneuver you are permitted to make. Turn restrictions are communicated through road signage and are placed to regulate traffic flow at intersections by restricting certain maneuver. When mapped in OpenStreetMap data, these restrictions have a dramatic impact on an OpenStreetMap based routing experience.
 
 Example, the routing improvement when a missing Not Left Turn restriction (left), is added to the map (right):
 
 ![Impact of mapped turn restriction on routing experience.]({{site.baseurl}}/images/explicit-turn-restrictions/turn_restriction_example.png)
 
-### Common turn restrictions found in the US
+## Common turn restrictions found in the US
 
 Turn restrictions come in many forms and combinations, and can vary from country to country. To start things off, this guide focuses on mapping turn restrictions in the United States.
 
@@ -407,9 +421,9 @@ In the US you will largely find prohibitory turn restriction signage and sometim
 
 In this guide we’ll focus on how to map the six most common US turn restrictions described above, then move into the mapping of conditional turn restrictions and a couple less non-standard turn restrictions you may see.
 
-### Mapping an explicit turn restriction in the iD editor
+## Mapping an explicit turn restriction in the iD editor
 
-** Restriction as relation**.
+#### Restriction as relation
 
 **Every turn restriction is a relation made of ways and node**.
 
@@ -429,9 +443,9 @@ Members of No U Turn (via way) Relation | Members of No U Turn (via node) Relati
 
 Once you have identified the location of an un-mapped turn restriction you are ready to create a turn restriction relation.
 
-#### Regular turn restrictions
+### Regular turn restrictions
 
-##### No Left Turn / No Right Turn
+#### No Left Turn / No Right Turn
 
 ![No Left Turn]({{site.baseurl}}/images/explicit-turn-restrictions/no-left-turn.png) 
 
@@ -466,7 +480,7 @@ Once you have identified the location of an un-mapped turn restriction you are r
 
     ![]({{site.baseurl}}/images/explicit-turn-restrictions/upload-changes.png)
 
-##### No Straight On
+#### No Straight On
 
 ![]({{site.baseurl}}/images/explicit-turn-restrictions/no-straight-on.png)
 
@@ -496,7 +510,7 @@ Once you have identified the location of an un-mapped turn restriction you are r
 
     ![]({{site.baseurl}}/images/explicit-turn-restrictions/upload-changes.png)
 
-##### No Turns / Only Straight On
+#### No Turns / Only Straight On
 
 ![]({{site.baseurl}}/images/explicit-turn-restrictions/no-turns.png)
 
@@ -533,7 +547,7 @@ Once you have identified the location of an un-mapped turn restriction you are r
     ![]({{site.baseurl}}/images/explicit-turn-restrictions/upload-changes.png)
 
 
-##### No U Turn
+#### No U Turn
 
 ---- | ----
 ![Classic No U Turn signage]({{site.baseurl}}/images/explicit-turn-restrictions/no-u-turn.png)  ![Alternate No U Turn signage]({{site.baseurl}}/images/explicit-turn-restrictions/Alt-No-U-Turn.png)  ![Alternate No U Turn signage]({{site.baseurl}}/images/explicit-turn-restrictions/alt-u-turn-2.png) | ![new u turn]({{site.baseurl}}/images/explicit-turn-restrictions/no-u-turn-left.png)
@@ -590,7 +604,7 @@ Inspect the existing road geometry, if it is a [bidirectional way](https://en.wi
 
     ![]({{site.baseurl}}/images/explicit-turn-restrictions/upload-changes.png)
 
-##### No U Turn nor Left Turn
+#### No U Turn nor Left Turn
 
 ![No U Turn nor Left Turn]({{site.baseurl}}/images/explicit-turn-restrictions/no-U-nor-left.png)
 
@@ -626,7 +640,7 @@ When you encounter multiple turn restrictions contained within a single sign, it
     ![]({{site.baseurl}}/images/explicit-turn-restrictions/upload-changes.png)
 
 
-#### Conditional turn restrictions
+### Conditional turn restrictions
 
 Some turn restrictions are only applicable under certain conditions. The most common conditions are:
 
@@ -642,7 +656,7 @@ For all conditional restrictions you map the restriction as you would for a regu
 
 `restriction:conditional`=`<regular restriction name> @ <condition>`
 
-##### Day/Time Conditions
+#### Day/Time Conditions
 
 **Day Conditions**
 
@@ -694,7 +708,7 @@ The basic syntax of a day/time conditional turn restriction is as follows:
 | ![]({{site.baseurl}}/images/explicit-turn-restrictions/no-left-day-exception.png) | No Left Turn | 7AM-6PM<br />except Sunday and Public Holiday | `restriction:conditional=no_left_turn @ (Mo-Sa 07:00-18:00; PH off)` |
 | ![]({{site.baseurl}}/images/explicit-turn-restrictions/no-right-sa-su-ph.png) | No Right Turn | 7AM-9AM<br />except Sunday, Saturday and Holidays | `restriction:conditional=no_right_turn @ (Mo-Fr 07:00-09:00; PH off)` |
 
-##### Vehicle Type Conditions
+#### Vehicle Type Conditions
 
 Occasionally you will find signs that specify that a particular vehicle type is excluded from signed turn restriction. In these cases you must add an additional `except=<vehicle type>` tag.
 
@@ -732,7 +746,7 @@ _Note : `bus`, `metro` vehicle types are classified as `psv`._
 | ![]({{site.baseurl}}/images/explicit-turn-restrictions/exceptmultiple.png) | No Left Turn | except buses, taxis, bicycles and commercial vehicles | `restriction=no_left_turn`<br />`except=bus;bicycle;taxi;commercial_vehicle` |
 | ![]({{site.baseurl}}/images/explicit-turn-restrictions/exceptmuni.png) | No Left Turn | except MUNI | `restriction=no_left_turn`<br />`except=psv` |
 
-##### Traffic Signal conditions
+#### Traffic Signal conditions
 
 In the US there are many situations where a right turn is generally permitted except for when the traffic signal is red. We do not map these turn restrictions.
 
@@ -741,7 +755,7 @@ In the US there are many situations where a right turn is generally permitted ex
 | ![]({{site.baseurl}}/images/explicit-turn-restrictions/right-on-red.png) | No Right Turn | On Red | DO NOT MAP |
 | ![]({{site.baseurl}}/images/explicit-turn-restrictions/right-on-red-alt.png) | No Right Turn | On Red | DO NOT MAP |
 
-##### Vehicle Weight/Height Conditions
+#### Vehicle Weight/Height Conditions
 
 Weight and height conditions are used to restrict the access of large vehicles, notably trucks from certain roads. The vehicle weight and height will be limited by specifying the number in units which the country follows. This guide more focused on car based restriction. Do not map turn restrictions which limits for height or weight of any vehicle type.
 
@@ -752,9 +766,9 @@ Weight and height conditions are used to restrict the access of large vehicles, 
 | ![]({{site.baseurl}}/images/explicit-turn-restrictions/no-right-truck.png) | No Right Turn | For vehicles over 12,000 lbs | DO NOT MAP |
 
 
-#### Look out for
+### Look out for
 
-##### Redundant turn restrictions
+#### Redundant turn restrictions
 
 Redundant turn restriction can exist in two ways -
 
@@ -775,7 +789,7 @@ There are cases where Only Straight Turn is added, In such cases there is no nee
 _Note : Always map what is signed at the intersection and do not imply turn restriction. If implied turn restriction is already present, do not delete it and also do not map._
 
 
-##### Lane-specific restrictions
+#### Lane-specific restrictions
 
 
 | Sign<br />(Source: Mapillary) | Turn Restriction Type | Condition | Tag |
@@ -783,7 +797,7 @@ _Note : Always map what is signed at the intersection and do not imply turn rest
 | ![]({{site.baseurl}}/images/explicit-turn-restrictions/lanes-turn.png) | No U Turn | Right lane | DO NOT MAP |
 
 
-##### Gate Conditions
+#### Gate Conditions
 
 
 | Sign<br />(Source: Mapillary) | Turn Restriction Type | Condition | Tag |
@@ -791,7 +805,7 @@ _Note : Always map what is signed at the intersection and do not imply turn rest
 | ![]({{site.baseurl}}/images/explicit-turn-restrictions/gate-cond.png) | No Right Turn | When gate is closed. | DO NOT MAP |
 
 
-##### Specified to way
+#### Specified to way
 
 
 | Sign<br />(Source: Mapillary) | Turn Restriction Type | Condition | Tag |
@@ -799,7 +813,7 @@ _Note : Always map what is signed at the intersection and do not imply turn rest
 | ![]({{site.baseurl}}/images/explicit-turn-restrictions/to-way.png) | No Right Turn | to Virgil Avenue | `restriction=no_left_turn`<br />Virgil Avenue is mapped as the `to` way |
 
 
-##### Temporary Turn Restrictions
+#### Temporary Turn Restrictions
 
 
 | Sign<br />(Source: Mapillary) | Turn Restriction Type | Condition | Tag |
@@ -808,21 +822,21 @@ _Note : Always map what is signed at the intersection and do not imply turn rest
 | ![]({{site.baseurl}}/images/explicit-turn-restrictions/temp-2.png) | No Right Turn | temporary | DO NOT MAP |
 
 
-##### Restriction-ahead Warnings
+#### Restriction-ahead Warnings
 
 
 | Sign<br />(Source: Mapillary) | Turn Restriction Type | Condition | Tag |
 |---|---|---|---|
 | ![]({{site.baseurl}}/images/explicit-turn-restrictions/ahead-1.png) | No Left Turn | ahead | DO NOT MAP |
 
-##### Event-Specific Turn Restrictions
+#### Event-Specific Turn Restrictions
 
 | Sign<br />(Source: Mapillary) | Turn Restriction Type | Condition | Tag |
 |---|---|---|---|
 | ![]({{site.baseurl}}/images/explicit-turn-restrictions/event.png) | No Left Turn | After Ball Park Events<br />Except Taxis | DO NOT MAP |
 
 
-##### Removing an explicit turn restriction in the iD editor
+#### Removing an explicit turn restriction in the iD editor
 
 Occasionally you'll find an incorrect turn restriction relation. To remove an incorrect relation you must make sure to delete each member of the relation.
 
@@ -850,22 +864,24 @@ Occasionally you'll find an incorrect turn restriction relation. To remove an in
 
     ![]({{site.baseurl}}/images/explicit-turn-restrictions/upload-changes.png)
 
-## Adding exit and destination signs
+---
+title: Adding exit and destination signs
+---
 
-### Exit number and destination mapping
+# Exit number and destination mapping
 
 Exit numbers and destinations are used as a part of guidance in routing engine. They help the driver in navigation guidance through on-ramps and off-ramps while routing on major roads.
 
 ![image](https://user-images.githubusercontent.com/8401827/28310471-359dfff4-6bca-11e7-85a9-7f2a4942c9b6.png)
 
-### What are exit numbers?
+## What are exit numbers?
 
 An exit number is a unique alpha-numeric identity assigned to a road junction, usually an exit from where a freeway starts. It is usually marked on the same sign as the destinations of the exit, as well as a sign in the [gore](https://en.wikipedia.org/wiki/Gore_(road)). OpenStreetMap based guidance systems such as OSRM can use exit numbers as a way to guide drivers to take the right exit during navigation.
 
 ![image](https://d2mxuefqeaa7sj.cloudfront.net/s_9E15E3C9473E7DCE0777B5A1E9261280CC984DAB5FF2C792D39F0C17D7C1920E_1499941784379_I-4_east_exits_111A-B.jpg)
 
 
-#### Different tags for mapping exit numbers:
+### Different tags for mapping exit numbers:
 
 - `highway=motorway_junction` → is used in representing the specific node as a junction where the exiting way starts
 - `ref=*` → is used when the exit has a specific number assigned to it
@@ -874,14 +890,14 @@ An exit number is a unique alpha-numeric identity assigned to a road junction, u
 
 **In California**, exit number signage is inconsistent. The state is gradually adding exit numbers. In the meantime, it’s common for a freeway exit to lack any exit number sign, even if Wikipedia provides an exit number. If there’s already a `ref` tag on the `highway=motorway_junction` node but no exit number sign appears in Mapillary imagery from within the past year, replace the `ref` tag with `unsigned_ref`. Sometimes there’s no exit number at the exit, but an advance guide sign (the one that says “½ mile” or “1 mile”) does display an exit number. In that case, leave the exit number in `ref`, because a driver would be able to use that information while navigating.
 
-### What are destinations?
+## What are destinations?
 
 Destination tags describe the content of road signposts or ground information indicating the names of the locations that a certain exit from the freeway or a highway is heading to, or that a certain entrance to the freeway is heading to. The `destination` tag refers to the place the entering/exiting way is leading to. Thus navigation systems can represent correct guidance with the respect to road signs that the driver actually sees when driving. The destination references are also  alpha-numeric identities which changes from state to state in US. For reference check [the shield dictionary](https://wiki.openstreetmap.org/wiki/United_States_roads_tagging/Routes) to understand how highway shields are represented in different states of US. If you can’t figure out how to map a particular highway shield, look at the `ref` tags on the way that the `motorway_link` way leads to.
 
 ![image](https://d2mxuefqeaa7sj.cloudfront.net/s_9E15E3C9473E7DCE0777B5A1E9261280CC984DAB5FF2C792D39F0C17D7C1920E_1499946385542_I-4_east_exits_111A-B+1.jpg)
 
 
-#### Different tags for mapping destination signs:
+### Different tags for mapping destination signs:
 
 - `destination=*` → is referring to the place/street that the ramp (link way) leads to.
 - `destination:ref=*` → is the route number of the roads that the ramp leads to
@@ -889,18 +905,18 @@ Destination tags describe the content of road signposts or ground information in
 - `destination:street=*` → is an alternative name for the numbered route – **only use in Florida, Kentucky, and Maryland**
 - `destination:lanes=*`, `destination:ref:lanes`, etc. → Often the destinations of a road differ from lane to lane. To specify those for every lane, `destination:lanes=*` is used.
 
-#### Cardinal direction:
+### Cardinal direction:
 Every dual carriage way has two oneways roads having traffic in opposite directions. Considering a dual carriage way as a destination, it is important to provide the cardinal direction of the way to which the route is navigating the user. To get this information we need to add cardinal directions to the `destination:ref` tags of the exit/entrance ways.
 
 <img width="632" alt="screen shot 2017-09-13 at 10 55 21 am" src="https://user-images.githubusercontent.com/8401827/30361068-97d03028-9872-11e7-9f89-f62439cb9b27.png"> 
 
 The [cardinal direction](https://en.wikipedia.org/wiki/Cardinal_direction) of the road is the direction in which a road is linearly-referenced in increasing order. It is an important feature in navigation and helps in guiding the user in write direction.
 
-### How to map exit numbers and destinations?
+## How to map exit numbers and destinations?
 
 Ground based imagery or a field survey is the only way one can verify freeway junctions and road signs. For imagery, Mapillary imagery can be used as a reference to verify and add exit numbers and destinations to mapped highways on OpenStreetMap. Sometimes [the pavement is marked with a route shield in each lane](http://www.knoxnews.com/story/news/traffic/2016/10/27/knoxville-road-shields-guide--40-drivers/92823646/), indicating the destination ref, in which case you can also use aerial imagery.
 
-#### Node:
+### Node:
 Exit numbers are mapped as nodes at the junction's on highways where freeways have exit ways.
 
 | S.No | Mapillary Image | JOSM representation | Tags
@@ -911,7 +927,7 @@ Exit numbers are mapped as nodes at the junction's on highways where freeways ha
 4| <img width="411" alt="screen shot 2017-07-20 at 12 28 02 pm" src="https://user-images.githubusercontent.com/8401827/28404474-1d175cea-6d47-11e7-88be-ae06eb21af9e.png"> | <img width="279" alt="screen shot 2017-07-20 at 12 28 49 pm" src="https://user-images.githubusercontent.com/8401827/28404498-389d7224-6d47-11e7-9d24-b0f920ec3efe.png"> | {::nomarkdown}<ul><li><code>highway=motorway_junction</code></li><li><code>ref=56</code></li></ul>{:/} Note: Some times exit numbers are placed separately
 5| <img width="800" alt="screen shot 2017-07-31 at 1 42 19 pm" src="https://user-images.githubusercontent.com/8401827/28768656-1d649778-75f6-11e7-9631-4cab102fefec.png"> |<img width="294" alt="screen shot 2017-07-31 at 5 18 22 pm" src="https://user-images.githubusercontent.com/8401827/28776451-51729e84-7614-11e7-929d-6e109ff52852.png">| {::nomarkdown}<ul><li><code>highway=motorway_junction</code></li><li><code>ref=236</code></li><li><code>name=Gettysburg Pike<code></li></ul>{:/}
 
-#### Way:
+### Way:
 Destinations are mapped on the `highway=motorway_link` ways that start from the `highway=motorway_junction` node and connect with another road. These are called off-ramps or freeway exits. Destinations are also mapped on the `highway=motorway_link` ways that start from another road and end on the `highway=motorway` way (without a `highway=motorway_junction` node). These are called on-ramps or freeway entrances.
 
 S.No| Mapillary Image | JOSM representation | OSM tags
@@ -928,11 +944,11 @@ S.No| Mapillary Image | JOSM representation | OSM tags
 * Cardinal direction can be found on the sigh boards but this is not the same in all cases. In case, the cardinal direction is missing on the sign board do look into the route relation of the connecting motorway of the exit/entrance way and get the cardinal direction.
 * If you come across missing street level imagery, get the `destination` and `destination:ref` information from the connecting motorway of the exit/entrance way along with the cardinal direction of the way.
 
-#### References:
+### References:
 * Shield marks of state routes changes from state to state. Refer to the [shield dictionary](https://wiki.openstreetmap.org/wiki/United_States_roads_tagging/Routes).
 * Use [checkautopista2](https://k1wiosm.github.io/checkautopista2/) for identifying missing junctions
 
-#### Short forms of common words on sign boards:
+### Short forms of common words on sign boards:
 
 |  **Short-form** | **Full-form** |
 |  ------ | ------ |
@@ -955,16 +971,18 @@ S.No| Mapillary Image | JOSM representation | OSM tags
 | Co | County |
 | Tr | Trail
 
-## Adding turn lanes
+---
+title: Adding turn lanes
+---
 
-### What is a turn lane
+## What is a turn lane
 
 A turn lane is an auxiliary lane demarcated on the road to specify directions to ongoing vehicles.
 Turn lanes serve two purposes:
  * Provide directional information to the ongoing vehicles and
  * Provide the lane information to be chosen for the vehicles changing their direction
 
-#### Types of turn lanes
+### Types of turn lanes
 
 There are a total of 12 different turn lanes demarcated on the roads. They are:
 
@@ -986,7 +1004,7 @@ turn:lanes:both_ways = * | ![turn lanes both ways](https://cloud.githubuserconte
 ![]({{site.baseurl}}/images/m_1.18_4.jpg)
  _road markings on the ground_ - © [pdd.ua](http://pdd.ua/ua/34/1.18/)
 
-#### Pre-requirements for mapping a turn lane in JOSM
+### Pre-requirements for mapping a turn lane in JOSM
 
 Before mapping turn lanes activate the following preferences in JOSM to visualize the mapped turn lanes: `preferences > Map Settings`
 * *`Map Paint Styles > Lane and road attributes`*
@@ -1004,7 +1022,7 @@ Before mapping turn lanes activate the following preferences in JOSM to visualiz
 * Knife-tool: https://gist.github.com/jothirnadh/a10daeaef1498537ea56f0a65f7fdbc2
 * TurnLanes-tagging plugin: `JOSM Preferences > Plugins > turnlanes-tagging`
 
-#### Mapping a turn lane
+### Mapping a turn lane
 
 * Check all roads in the imagery for turn lanes at junction points
 
@@ -1036,13 +1054,13 @@ We use [relations](http://wiki.openstreetmap.org/wiki/Relation) for different pu
 ​
 JOSM help us to handle them. But sometimes we are faced with not properly denoted relations. JOSM will inform about it while uploading our changes. You may [ignore messages of level "Warnings"](https://github.com/mapbox/mapping/issues/153#issuecomment-185679507) (if you only split ways and didn't edit relations manually) but you have to fix all "Errors".
 
-### QA for turn lanes mapping
+## QA for turn lanes mapping
 
 While mapping turn lanes, there are a lot of scenarios are encountered in [#153](https://github.com/mapbox/mapping/issues/153) and [#144](https://github.com/mapbox/mapping/issues/144) mapping repos. All these scenarios are drafted in one place for validation purposes.
 
-### Different scenarios we came across while mapping
+## Different scenarios we came across while mapping
 
-#### 1. Parking lanes
+### 1. Parking lanes
 
 In the U.S., when parallel parking spaces are marked, they are marked in one of [three ways](http://mutcd.fhwa.dot.gov/htm/2009/part3/fig3b_21_longdesc.htm):
 
@@ -1052,31 +1070,31 @@ Here’s an example of the box marking style:
 
   [![boxes](https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/J.S._Shingler_Bldg_%28East_face%29%2C_McLendon_St%2C_Ashburn.JPG/320px-J.S._Shingler_Bldg_%28East_face%29%2C_McLendon_St%2C_Ashburn.JPG)](https://commons.wikimedia.org/wiki/File:J.S._Shingler_Bldg_%28East_face%29,_McLendon_St,_Ashburn.JPG)
 
-#### 2. Counting number of turn lanes
+### 2. Counting number of turn lanes
 
 If there are no clear cut demarcations on the road and yet cars are parked on either sides of the road, consider them as drive lanes. Case below:
 
  ![number_of_lanes](https://cloud.githubusercontent.com/assets/8401827/13142482/5b26d0a0-d663-11e5-90cd-4a65d75e7248.png)
 
-#### 3. Starting a turn lane
+### 3. Starting a turn lane
 
  Turn lanes should begin exactly as per the marking in the imagery, not before or after.
 
   ![turn:lanes_start](https://cloud.githubusercontent.com/assets/8401827/13110125/0fe83ad0-d5a4-11e5-82ff-00245d0ba043.png)
 
-#### 4. Ending a turn lane
+### 4. Ending a turn lane
 
 Turn lanes should terminate at the first highway junction after the start of the turn lane.
 
   ![turn:lanes_end](https://cloud.githubusercontent.com/assets/8401827/13143057/4ff2b3c6-d667-11e5-8069-b028fabf7587.png)
 
-#### 5. Turn lane forward
+### 5. Turn lane forward
 
 In case of bi-directional ways, the key [turn:lanes:forward=*](http://wiki.openstreetmap.org/wiki/Forward_%26_backward,_left_%26_right) describes only the turning indications on the lanes in the same direction as the osm-way; while adding this we must view the road in the direction to the osm-way(**on the direction where the osm-way arrow is pointing**).
 
   ![turn:lanes:forward](https://cloud.githubusercontent.com/assets/8401827/13175904/c5c922fc-d733-11e5-91b1-c0f9e5181fda.gif)
 
-#### 6. Turn lane backward
+### 6. Turn lane backward
 
 In case of bi-directional ways, the key [turn:lanes:backward=*](http://wiki.openstreetmap.org/wiki/Forward_%26_backward,_left_%26_right) describes only the turning indications on the lanes in the opposite direction as the osm-way; while adding this we must view the road in the oppoiste direction to the osm-way(**opposite to direction where the osm-way arrow is pointing**).
 
@@ -1084,7 +1102,7 @@ In case of bi-directional ways, the key [turn:lanes:backward=*](http://wiki.open
 
   *Adding a `turn:lanes:backward` tag*
 
-#### 7. Adding dual carriageways:
+### 7. Adding dual carriageways:
 
 When finding roads mapped as single carriageway while the imagery shows clear separation between roads, split the road where the physical separation starts and add dual carriageways.
 
@@ -1098,7 +1116,7 @@ When finding roads mapped as single carriageway while the imagery shows clear se
 - Add `turn:lanes` tag to both the ways.
 
 
-#### 8. Bicycle lanes and road shoulders
+### 8. Bicycle lanes and road shoulders
 
 Road shoulders and bicycle lanes are ignored from the lane count. Both these roads are `lanes=2`
 
@@ -1117,13 +1135,13 @@ Road shoulders and bicycle lanes are ignored from the lane count. Both these roa
 * Additionally, `Strava global-heat cycle` layer can used to verify if a particular lane is a cycle-way.
 `tms[16]:http://globalheat.strava.com/tiles/cycling/color3/{zoom}/{x}/{y}.png`
 
-#### 9. Lane marked as a separate way
+### 9. Lane marked as a separate way
 
 Do not add turn lanes in these cases where the only turn lane is already a mapped as a separate way.
 
   ![lane_as_separate_way](https://cloud.githubusercontent.com/assets/13744156/13173428/6694c468-d723-11e5-96be-b95502b9f58a.png)
 
-#### 10. Bidirectional turn lanes
+### 10. Bidirectional turn lanes
 
 These are the lanes marked with symbol representing both directions at a time.
 
@@ -1136,7 +1154,7 @@ Yellow lines on both sides of a lane also gives an indication of `turn:lanes:bot
 ![screen shot 2016-05-16 at 4 12 49 pm](https://cloud.githubusercontent.com/assets/1933377/15287587/8dd24396-1b81-11e6-8527-b84814804175.png)
 
 ![screen shot 2016-05-16 at 4 13 00 pm](https://cloud.githubusercontent.com/assets/1933377/15287591/9165c50a-1b81-11e6-9521-93cea4b7be16.png)
-#### 11. Mapillary Plugin to verify turn lanes
+### 11. Mapillary Plugin to verify turn lanes
 
 The imagery at some places is not very clear and at-times the turn-lanes are covered by cars. In situations like these `Mapillary plugin` can be used. If there is Mapillary imagery coverage in that area, they can used to verify the presence of turn-lanes.
 
@@ -1144,7 +1162,7 @@ The imagery at some places is not very clear and at-times the turn-lanes are cov
 
   ![turnlanes_mapillary](https://cloud.githubusercontent.com/assets/4470913/12884912/6b405d1e-ce87-11e5-8d0f-cd8a8a8b3dfd.gif)
 
-#### 12. Lanes with restricted access
+### 12. Lanes with restricted access
 
 These are the areas on streets which are restricted for vehicular traffic.
 
@@ -1156,13 +1174,13 @@ These are the areas on streets which are restricted for vehicular traffic.
 
 In the above cases the areas with markings on the roads are not considered as a lane
 
-#### 13. Reverse direction turn lanes
+### 13. Reverse direction turn lanes
 
 These are the lanes specifically categorized to take U-turn or reverse-turn.
 
 ![screen shot 2016-03-14 at 2 25 28 pm](https://cloud.githubusercontent.com/assets/8401827/13776502/84944b6c-ead0-11e5-92fa-0bb2951760ef.png)
 
-#### 14. The order of the directions and valid combinations of values
+### 14. The order of the directions and valid combinations of values
 
   - `none` itself is valid value but **not** in conjunction with other
 
@@ -1192,18 +1210,24 @@ transit:lanes=continue|new_on_right
 
  - `reverse` (u-turn) have to be on the leftmost lane for right-hand traffic or on the rightmost lane for right-hand
 
-#### Further reading:
+### 15.
+
+_to be continued …_
+
+### Further reading:
 * [Mapping turn lanes: OSM wiki](http://wiki.openstreetmap.org/wiki/Key:turn)
 * [Mapping turn lanes in OpenStreetMap by Andrey Golovin](https://blog.mapbox.com/mapping-turn-lanes-in-openstreetmap-5da9bf764f0d)
 * Diary post by @Andygol : [Mapping turn lanes in OpenStreetMap](http://www.openstreetmap.org/user/andygol/diary/35489#)
 
-## Resources and References
+---
+title: Resources and References
+---
 
 **Mapbox navigation mapping projects**
 
 Navigation mapping forms a large part of Mapbox's mapping sprints in recent times. Given below are a few examples of some of the latest navigation mapping efforts across US, Canada, and Europe. To get an idea about all our historical mapping projects related to navigation in OSM, look into the [mapping repository](https://github.com/mapbox/mapping/issues). Our mapping projects are conducted in the open with active participation, feedback, and validation from the community.
 
-Examples
+#### Examples
 
 Location | Description|Start|End(ETA)|Validation
 ---|---|---|---|---|
@@ -1246,15 +1270,17 @@ For more details on cases for turn restrictions and signages in different countr
 - **Wikipedia**: Exit and destination numbers, highways, highway refs. *(must be verified on ground or with official sources)*
 - High resolution satellite imagery: Bing, Mapbox, USGS, open satellite datasets ([Landsat](http://landsat.usgs.gov/), [Sentinel2](http://www.esa.int/Our_Activities/Observing_the_Earth/Copernicus/Sentinel-2/Data_products), [LISS](http://bhuvan.nrsc.gov.in/data/download/index.php), government opendata portals).
 
-## Mapping implicit turn-restrictions
+---
+title: Mapping implicit turn-restrictions
+---
 
-### What are implicit turn-restrictions?
+## What are implicit turn-restrictions?
 
 Implicit turn restrictions are turn restrictions that are _implied_ by local laws, safe driving norms, or the real-world physical layout of roads, but are not accompanied by explicit signs (posts or road paint). When a junction is missing an implicit turn restriction, a routing engine may direct the driver to make an illegal or dangerous maneuver.
 
-### Types of implicit turn-restrictions
+## Types of implicit turn-restrictions
 
-#### Sharp turns between ramps or slip roads
+### Sharp turns between ramps or slip roads
 
 Where highway exit ramps join a road implicit turn restrictions are often need. Often a highway _off-ramp_ enters a road from one direction, and an _on-ramp_ branches off in the opposite direction at the same spot or very close by. In these situations, it is sometimes logically possible in the road network to navigate from an off-ramp directly onto an opposing on ramp:
 
@@ -1271,7 +1297,7 @@ Here's another example, where the highway off-ramp and the on-ramp meet the road
 
 ![]({{site.baseurl}}/images/implicit-trs/image14.png)
 
-#### Sharp turns against the grain of a slip road
+### Sharp turns against the grain of a slip road
 
 Where a slip road leaves or meets a main road, you will usually need to add up to two turn restrictions. 
 
@@ -1285,23 +1311,23 @@ These are a little tricky, make sure you understand both restrictions in the dia
 
 ![]({{site.baseurl}}/images/implicit-trs/image7.png)
 
-#### Single/dual carriageway transitions
+### Single/dual carriageway transitions
 
 In general, U-turns are allowed on dual carriageways. However, things get a little tricky when dual carriageways transition to single carriageways.
 
-##### Transitions elsewhere than an intersection
+#### Transitions elsewhere than an intersection
 
 Sometimes a dual carriageway transitions to a single carriageway because without a real intersection -- the road is simply narrowing. In these cases a routing engine will interpret the node as an intersection and allow U-turns. We need to override that behavior by mapping a no-u-turn restriction at the intersection.
 
 ![]({{site.baseurl}}/images/implicit-trs/image15.png)
 
-##### Transitions at an intersection
+#### Transitions at an intersection
 
 In contrast, where a dual carriageway becomes a single carriageway at an intersection with other roads, it is treated just like any other dual carriageway intersection. In these cases, no implicit turn restriction is needed.
 
 ![]({{site.baseurl}}/images/implicit-trs/image5.png)
 
-##### "Sausage Roads"
+#### "Sausage Roads"
 
 Sometimes, dual carriageway intersections is modeled like "sausage links", meaning a mapper has collapsed the road down to a single link at each intersection. This looks like a dual-carriageway to single-carriageway transition, but really nothing has changed.
 
@@ -1315,7 +1341,7 @@ We should remodel these as proper dual-carriageway intersections.
 
 Once the road has been remodeled, apply turn restrictions for highway ramps and slip roads as normal.
 
-#### Complex intersections and micro-loops
+### Complex intersections and micro-loops
 
 Where multiple dual carriageways, ramps, slip roads, and/or single carriageways join, the complex network of crossing ways can create unpredictable routes. For example, "micro-loops" can enable unintended U-turn options:
 
@@ -1323,7 +1349,7 @@ Where multiple dual carriageways, ramps, slip roads, and/or single carriageways 
 
 When working with an intersection like this, keep a close eye on all possible maneuvers at each node, and see if each should be permitted or restricted. Test your work in the routing engine to make sure it behaves as you expect, and don't hesitate to ask for a second set of eyes.
 
-### Mapping implicit turn-restrictions
+## Mapping implicit turn-restrictions
 
 Mapping implicit turn restrictions is the same as adding a regular turn-restriction with one addition: we add an extra `implicit=yes` tag to implicit turn restrictions to differentiate them from explicitly signed restrictions.
 
@@ -1335,7 +1361,9 @@ Just as for regular turn restrictions, there are situations where implicit turn 
 |--- | --- |
 | ![]({{site.baseurl}}/images/implicit-trs/image10.png) Add a `no_u_turn` via the node between `from` and `to`  ramps| ![]({{site.baseurl}}/images/implicit-trs/image9.png)  Add `only_straight_on` via the node.|
 
-## Intersection Modeling
+---
+title: Intersection Modeling
+---
 
 An Intersection is where two or more highways meet or cross each other. The traced highway should represent the traffic flow for a navigation software to provide turn-by-turn instruction.
 
@@ -1344,9 +1372,9 @@ _Source Wikipedia By Mike Gonzalez [CC BY-SA 3.0](https://creativecommons.org/li
 
 Over the history of OpenStreetMap, mappers have used different approaches to model various types of intersections. The more the number of roads intersect, the more complex the intersection becomes. In this guide we are capturing different cases of intersections with some best practices and recommendations to follow during mapping.
 
-### Intersection types
+## Intersection types
 
-#### Intersection of two bi-directional ways
+### Intersection of two bi-directional ways
 
 A bi-directional highway allows traffic flow in both directions without any physical separation. All the ways passing through the intersection should intersect at a common point to form a junction.
 
@@ -1357,7 +1385,7 @@ A bi-directional highway allows traffic flow in both directions without any phys
   [efa2ef0b]: ../../images/intersection-modeling/simple_intersection.png "Simple intersection (fullsize view)"
   [ba05460f]: ../../images/intersection-modeling/simple_intersection_error.png "Not recommended drawing of the simple intersection (fullsize view)"
 
-#### Bi-directional intersection with traffic island
+### Bi-directional intersection with traffic island
 
 Bi-directional highway intersection with small traffic island do not require separation in the road geometry. Instead, add the [`traffic_calming=island`](https://wiki.openstreetmap.org/wiki/Tag:traffic_calming%3Disland) tag on the node where the divider begins.
 
@@ -1368,7 +1396,7 @@ Bi-directional highway intersection with small traffic island do not require sep
   [76c562c6]: ../../images/intersection-modeling/simple_intersection_with_the_safety_islands.png "Simple intersection with the traffic islands (fullsize view)"
   [787f1fd3]: ../../images/intersection-modeling/simple_intersection_with_the_safety_islands_error.png "Not recommended drawing of the simple intersection with the traffic islands (fullsize view)"
 
-#### Intersection between a bi-directional highway and dual-carriageway
+### Intersection between a bi-directional highway and dual-carriageway
 
 A dual-carriageway is a physically divided highway where the traffic flows in opposite directions. When a dual-carriageway and a bi-directional highway
 intersect at a junction, they should be modeled to follow the traffic flow rule by intersecting in parallel and perpendicular to each other. Merging the highway nodes (in a sausage shape) in the middle of the junction leads to confusing turn announcement and route line.
@@ -1380,7 +1408,7 @@ intersect at a junction, they should be modeled to follow the traffic flow rule 
   [ac1e486c]: ../../images/intersection-modeling/bi-dir_dual_carriageway_intersection.png "Intersection of a bi-directional and dual carriageway roads (fullsize view)"
   [14300d5a]: ../../images/intersection-modeling/bi-dir_dual_carriageway_intersection_error.png "Not recommended drawing of the intersection of a bi-directional and dual carriageway roads (fullsize view)"
 
-#### Intersection between dual-carriageways
+### Intersection between dual-carriageways
 
 An intersection where two dual-carriageways intersect should be perpendicular to each other (in the form of **`#`**). Avoid merging the two ways in the middle of the junction.
 
@@ -1392,11 +1420,11 @@ An intersection where two dual-carriageways intersect should be perpendicular to
   [0c2aea64]: ../../images/intersection-modeling/2x_dual_carriageway_intersection_error.png "1st case of not recommended drawing of the intersection of dual carriageway roads (fullsize view)"
   [07cf7615]: ../../images/intersection-modeling/2x_dual_carriageway_intersection_error_1.png "2nd case of not recommended drawing of the intersection of dual carriageway roads (fullsize view)"
 
-#### Three-way intersection
+### Three-way intersection
 
 A three-way intersection has three arms meeting at a single point forming a **T-shape** (perpendicular connection) or **Y-shape** (non-perpendicular connection). It is not necessary that the highways meeting this junction should be perpendicular to each other but they should not be merged in the middle of the junction.
 
-##### Y-shaped intersection
+#### Y-shaped intersection
 
 | ✅ **Recommended**  | ❌ **Not recommended** |
 |---|---|
@@ -1427,7 +1455,7 @@ A three-way intersection has three arms meeting at a single point forming a **T-
   [56845a9e]: ../../images/intersection-modeling/3way_bidir_and_dual_carriageway_intersection_double_point.png "Three way T-shape dual carriageway and bi-directional roads double point intersection (fullsize view)"
   [b739d579]: ../../images/intersection-modeling/3way_bidir_and_dual_carriageway_intersection_double_point_err.png "Not recommended drawing of the three way T-shape dual carriageway and bi-directional roads double point intersection (fullsize view)"
 
-##### T-shaped intersection
+#### T-shaped intersection
 
 | ✅ **Recommended**  | ❌ **Not recommended** |
 |---|---|
@@ -1443,21 +1471,21 @@ A three-way intersection has three arms meeting at a single point forming a **T-
   [fae561f7]: ../../images/intersection-modeling/3way_bidir_and_dual_carriageway_intersection_double_point_1.png "Three way T-shape dual carriageway and bi-directional roads intersection (fullsize view)"
   [902f4aee]: ../../images/intersection-modeling/3way_bidir_and_dual_carriageway_intersection_double_point_err_1.png "Not recommended drawing of the three way T-shape dual carriageway and bi-directional roads intersection (fullsize view)"
 
-### Merging after intersection
+## Merging after intersection
 
 In the real world, there are dual-carriageway which becomes a bi-directional highway after crossing the junction. These intersectiona are tricky to map as there are many ways of modeling such intersection which will replicate the actual traffic  flow. After testing different models, merging the junction after crossing the intersection worked well in cases of turn announcement and guidance.
 
 The merging of dual to bi-directional highway shouldn't make a sharp angle too close to junction - keep  a distance of 10-20 meters from the intersection. This type of modeling keeps the balance between cartography and navigation approach to mapping. (_Based on the [discussion in the US-Talk mailing list](https://lists.openstreetmap.org/pipermail/talk-us/2013-October/011899.html)_)
 
 <!---
-#### Intersection between multiple dual-carriageways and multiple bi-directional highways
+### Intersection between multiple dual-carriageways and multiple bi-directional highways
 
 Intersection where multiple carriageways with different traffic flow meets gets complicated to decide on when and how to merge them after the junction. Best way to model these intersections is by keeping the **`#`** shaped junction in the middle of the intersection and based on the incoming carriageway types we need to decide on which roads need merging after crossing the junction.
 
 Commenting for now, the examples below should be enough or until we provide good screenshot for more complex merging.
 -->
 
-#### Intersection between dual-carriageways and bi-directional highways
+### Intersection between dual-carriageways and bi-directional highways
 
 Here are several examples of highways changing from dual-carriageway to bi-directional highway. Best practice is to form a  **`#`** in the middle of the junction then merge the dual-carriageway afterwards.
 
@@ -1468,7 +1496,7 @@ Here are several examples of highways changing from dual-carriageway to bi-direc
   [eb9d8681]: ../../images/intersection-modeling/3way_bidir_and_dual_carriageway_intersection_squared.png "Three way T-shape dual carriageway and bi-directional roads double point intersection (fullsize view)"
   [3a4e88da]: ../../images/intersection-modeling/3way_bidir_and_dual_carriageway_intersection_double_point_err_2.png "Not recommended drawing of the three way T-shape dual carriageway and bi-directional roads double point intersection (fullsize view)"
 
-#### Intersection between three dual-carriageways and one bi-directional road
+### Intersection between three dual-carriageways and one bi-directional road
 
 
 | ✅ **Recommended**  | ❌ **Not recommended** |
@@ -1478,7 +1506,7 @@ Here are several examples of highways changing from dual-carriageway to bi-direc
   [dcb8bcea]: ../../images/intersection-modeling/4way_3dual_carriageways_and_bidir_square.png "Intersection of 3 dual carriageways and 1 bi-drectional road (fullsize view)"
   [e5c6b7e5]: ../../images/intersection-modeling/4way_3dual_carriageways_and_bidir_err.png "Not recommended drawing of the intersection of 3 dual carriageways and 1 bi-drectional road (fullsize view)"
 
-#### Intersection between two dual-carriageways and two bi-directional roads
+### Intersection between two dual-carriageways and two bi-directional roads
 
 On a four-way intersection where there are two dual-carriageways changing to a bi-directional highway, form a  **`#`** at the intersection then merge both the dual-carriageways after the crossing.
 
@@ -1489,7 +1517,9 @@ On a four-way intersection where there are two dual-carriageways changing to a b
   [9099d2d8]: ../../images/intersection-modeling/4way_2dual_carriageways_and_2bidir.png "Intersection between two dual carriageways and two bidirectional road (fullsize view)"
   [057cf80b]: ../../images/intersection-modeling/4way_2dual_carriageways_and_2bidir_bowtie.png "1"
 
-## Modeling Circular Junctions
+---
+title: Modeling Circular Junctions
+---
 
 A **roundabout** is a type of circular junction where multiple roads meet and vehicles are directed around an island at the center of the junction in a one-way traffic flow.
 
@@ -1500,9 +1530,9 @@ A **roundabout** is a type of circular junction where multiple roads meet and ve
 
 <sup> \*&nbsp;<https://www.wsdot.wa.gov/Safety/roundabouts/BasicFacts.htm></sup>
 
-### Roundabout types
+## Roundabout types
 
-#### Mini-roundabout
+### Mini-roundabout
 
 **Mini-roundabouts**, are smaller than typical roundabouts, have a _right of way_ and a _[traversable](https://wiki.openstreetmap.org/wiki/Traversable)_ center island. The center island can be a painted circle or a low dome but **must be fully traversable** by vehicles. They are also often replaced by stop signs at four-way intersections to slow traffic speeds and reduce accidents in residential neighborhoods that are not designed to accommodate larger vehicles. Vehicles are required to treat the center island as if it were a solid island and drive around it.
 
@@ -1557,7 +1587,7 @@ What is not a mini-roundabout?
 
 See examples of mini-roundabouts in the [OpenStreetMap Wiki](https://wiki.openstreetmap.org/wiki/Tag:highway%3Dmini_roundabout#Mini-roundabouts).
 
-#### Roundabout
+### Roundabout
 
 A [roundabout](https://en.wikipedia.org/wiki/Roundabout) is a generally circular road [junction](https://wiki.openstreetmap.org/wiki/Junctions) where the traffic inside circle has right of way. These are tagged with **[junction][f14df547]**=**[roundabout](https://wiki.openstreetmap.org/wiki/Tag:junction%3Droundabout)** tag. This tag is only used for road intersections where traffic in the roundabout has right of way in the absence of a traffic signal.
 
@@ -1600,7 +1630,7 @@ Roundabouts are not necessarily circular in shape: there are roundabouts that ar
 
 See examples of roundabouts in the [OpenStreetMap Wiki](https://wiki.openstreetmap.org/wiki/Tag:junction%3Droundabout#Roundabouts).
 
-#### Traffic circle
+### Traffic circle
 
 A **traffic circle** is a type of intersection that directs both turning and through traffic onto a [one-way circular roadway](https://www.openstreetmap.org/user/daniel-j-h/diary/40101). Contrary to a roundabout, where entering traffic always yields to traffic already in the circle and merges in directly, the entrances to traffic circles are three-way intersections often controlled either by stop signs or traffic signals, but not in all cases.
 
@@ -1623,9 +1653,9 @@ If a traffic circle or roundabout is bisected by further roads that use differen
 
   [8d6d5862]: ../../images/intersection-modeling/roundabouts/roundabout_traffic_circle_paris.png "Place Charles de Gaulle."
 
-### Junctions that are not roundabouts
+## Junctions that are not roundabouts
 
-#### Hamburger roundabout/throughabout/cut-through
+### Hamburger roundabout/throughabout/cut-through
 
 In spite of their name, [Hamburger roundabouts](https://wiki.openstreetmap.org/wiki/Hamburger_roundabout), also known as [throughabout or cut-through](http://en.wikipedia.org/wiki/Roundabout#Hamburger_roundabout), are not roundabouts. In this situation the tag **[junction][f14df547]**=**[roundabout](https://wiki.openstreetmap.org/wiki/Tag:junction%3Droundabout)** has to be avoided..
 
@@ -1636,7 +1666,7 @@ In spite of their name, [Hamburger roundabouts](https://wiki.openstreetmap.org/w
   [2ff2d8eb]: ../../images/intersection-modeling/roundabouts/roundabout_throughabout_kyiv.png
   [b421c5e4]: ../../images/intersection-modeling/roundabouts/roundabout_throughabout.png
 
-#### Turning circle
+### Turning circle
 
 A Turning circle is a circular feature with a traversable center point, which allows vehicles to turn around – **[highway][1108080d]**=**[turning_circle][496a5a09]**
 
@@ -1644,7 +1674,7 @@ A Turning circle is a circular feature with a traversable center point, which al
 
   [86003e49]: ../../images/intersection-modeling/roundabouts/roundabout_turning_circle.png
 
-#### Turning loop
+### Turning loop
 
 A turning loop is similar to a turning circle but with a non-traversable center point.
 
@@ -1661,7 +1691,7 @@ The tag **[highway][1108080d]**=**[turning_loop][e1236adf]** is used for a node 
   [41dbfb48]: ../../images/intersection-modeling/roundabouts/roundabout_turning_loop_circle.png
   [aaf28646]: ../../images/intersection-modeling/roundabouts/roundabout_turning_loop_node.png
 
-#### "Magic" roundabouts or ring junctions
+### "Magic" roundabouts or ring junctions
 
 "Magic roundabouts" direct traffic in both directions around the central island. In order to connect the inner and outer ring with the adjacent roads, small roundabouts or mini-roundabouts are used. Drivers on mini-roundabouts have the right of way, unlike those who are on the inner or outer ring of the magic roundabout. Each nodal element of such a structure, represented by a roundabout, can be considered as an independent intersection that is connected to the rest of the intersections (roundabouts) via link roads.
 
@@ -1676,7 +1706,7 @@ The tag **[highway][1108080d]**=**[turning_loop][e1236adf]** is used for a node 
   [bbc5e25f]: ../../images/intersection-modeling/roundabouts/roundabout_magic__colchester.png
   [8c1b9238]: ../../images/intersection-modeling/roundabouts/roundabout_magic_swindon_denham.png
 
-See also
+## See also
 
 -   [Wikipedia article about roundabouts](http://en.wikipedia.org/wiki/Roundabout)
 -   [UK Highways Agency Design Manual for Roads and Bridges](http://www.standardsforhighways.co.uk/dmrb/vol6/section2/td1607.pdf) – Volume 6, Section 2, Part 3: Geometric Design of Roundabouts
@@ -1690,7 +1720,9 @@ See also
 
 [11be223c]: https://wiki.openstreetmap.org/wiki/Tag:highway%3Dmini_roundabout
 
-## Remodeling Dual-carriageways
+---
+title: Remodeling Dual-carriageways
+---
 
 ![]({{site.baseurl}}/images/dual-carriageway/1200px-German_Autobahn_1936_1939.jpg)
 
@@ -1721,10 +1753,10 @@ Satellite imagery is the common reference to identify the physical barriers pres
 This guide distills best practices in identifying these road separators and improving road network in OpenStreetMap by re-mapping bi-directional highways to dual-carriageways under various scenarios of existing data.
 
 
-### Mapping bi-directional highway to a dual-carriageway
+## Mapping bi-directional highway to a dual-carriageway
 
 
-#### General approach
+### General approach
 
 <!-- https://www.openstreetmap.org/#map=18/37.955426/-121.281075 -->
 
@@ -1763,7 +1795,7 @@ In the above example, physical barrier is present at East Weber Avenue from Nort
 
 ![]({{site.baseurl}}/images/dual-carriageway/parallel-a-way.gif)
 
-#### When turn lanes are present
+### When turn lanes are present
 
 <!-- https://www.openstreetmap.org/#map=20/37.83716908954435/-122.30457356404747 -->
 
@@ -1791,7 +1823,7 @@ Powell street was mapped as a bi-directional road. Turn lanes were added later o
     for the reference. ![]({{site.baseurl}}/images/dual-carriageway/turnlanes-addturnlanes.gif)
 7.  Add the turn-lanes for all the other highways.
 
-#### When turn restrictions are present
+### When turn restrictions are present
 
 <!-- https://www.openstreetmap.org/edit?editor=remote#map=18/26.06462/-80.25637 -->
 
@@ -1817,13 +1849,13 @@ Taking a U-turn along Griffin Road is illegal. Griffin Road was mapped as bi-dir
     Click **Add all object selected ...** to include them in the relation. ![]({{site.baseurl}}/images/dual-carriageway/tr-rel-add-members.gif)
 7.  In the **Members** dialog, add the roles. Once completed, click **OK**. ![]({{site.baseurl}}/images/dual-carriageway/tr-rel-add-roles.gif)
 
-#### When route relations are present
+### When route relations are present
 
 Route relation describes a predetermined route for different type of transport like state routes, bus routes, bicycle routes and many more ([OpenStreetMap Wiki](https://wiki.openstreetmap.org/wiki/Relation:route)).  These are oftentimes long and affects many feature along the route.
 
 Before re-mapping any highway as dual-carriageway, check the tags and relations the highway is part of.
 
-##### Check data for tags/relations
+#### Check data for tags/relations
 
 - Select the highway segment which needs remodeling as dual-carriageway and check the tags/relations highway contains.
 
@@ -1838,7 +1870,7 @@ Before re-mapping any highway as dual-carriageway, check the tags and relations 
 - Once all the members of relation are downloaded, extend the downloaded area around the intersections where re-mapping is required.
 ![]({{site.baseurl}}/images/dual-carriageway/remapping-section.png)
 
-##### Re-mapping to dual-carriageway
+#### Re-mapping to dual-carriageway
 
 - Change the bi-directional highway to a dual-carriageway using the **Make parallel copies of ways** (<kbd>Shift</kbd>+<kbd>P</kbd>).
 
@@ -1848,7 +1880,7 @@ Before re-mapping any highway as dual-carriageway, check the tags and relations 
 | ----------------------------------------------------------------- | ---------------------------------------------------------------- |
 | ![]({{site.baseurl}}/images/dual-carriageway/rel-dual-before.png) | ![]({{site.baseurl}}/images/dual-carriageway/rel-dual-after.png) |
 
-##### Fixing members of route relation after re-mapping
+#### Fixing members of route relation after re-mapping
 
 The re-mapping added new segments which should be part of the existing relation. All members of the relation should be connected and not broken in the middle.
 
@@ -1887,7 +1919,7 @@ The re-mapping added new segments which should be part of the existing relation.
 
 <!-- Need to add how to add member roles steps. Looking for example. -->
 
-### Mapping crossroads
+## Mapping crossroads
 
 Dual-carriageway crossroads are important to provide turns where there are available turns in longer stretches of highways. If these roads are left unmapped the routing engine often recommends longer routes instead of using the crossroads to reach destination faster.
 
@@ -1898,7 +1930,7 @@ Crossroads found in areas that is not a intersection serves as a channel to take
 |**With/without lane indications** - This type of crossroads are not connected to any other highway but acts as turning channel for drivers to make U-Turn. | ![]({{site.baseurl}}/images/dual-carriageway/cross-road1.png) ![]({{site.baseurl}}/images/dual-carriageway/cross-road2.png)|
 **With/without directional lane bays** - This type of crossroads are often connected to service roads and have traffic island to separate the similar traffic flow from opposite direction. | ![]({{site.baseurl}}/images/dual-carriageway/cross-road-3.png) |
 
-##### Mapping crossroads with/without lane indications
+#### Mapping crossroads with/without lane indications
 
 - Trace the road based on satellite imagery (refer to [Mapping roads and paths](https://www.mapbox.com/mapping/mapping-common-features/#tracing-roads) guide).
 - Tagging of crossroad must follow the `*_link` of the highway it is connects.
@@ -1911,7 +1943,7 @@ Crossroads found in areas that is not a intersection serves as a channel to take
 | -------------------------------------------------------------------- | ------------------------------------------------------------------- |
 | ![]({{site.baseurl}}/images/dual-carriageway/cross-road1-before.png) | ![]({{site.baseurl}}/images/dual-carriageway/cross-road1-after.png) |
 
-##### Mapping crossroads with directional lane bays
+#### Mapping crossroads with directional lane bays
 
 - Trace the road based on satellite imagery.
 - Directional lane bay crossroads must be oneway.
@@ -1925,7 +1957,7 @@ Crossroads found in areas that is not a intersection serves as a channel to take
 | -------------------------------------------------------------------- | ------------------------------------------------------------------- |
 | ![]({{site.baseurl}}/images/dual-carriageway/cross-road2-before.png) | ![]({{site.baseurl}}/images/dual-carriageway/cross-road2-after.png) |
 
-See also
+## See also
 
 - [Mapping Roads and paths](https://www.mapbox.com/mapping/mapping-common-features/#roads-and-paths)
 - [Intersection Modelling]({{site.baseurl}}/mapping-for-navigation/modeling-intersections-for-map-navigation/)

@@ -18,7 +18,7 @@ It is useful to include:
 
 Here is a good example:
 
-![osm-profile-description-example]({{site.baseurl}}/images/osm-profile-description-example.png)
+![image](https://github.com/mapbox/mapping/assets/78322165/ef15b4ee-eb39-439c-aeb4-50ede1cf2ca1)
 
 ## Installing JOSM
 
@@ -45,23 +45,23 @@ If you want JOSM to use more memory and you're using [Linux](http://wiki.openstr
 
 Once JOSM is up and running it looks like this. Go find the **Preferences** dialog, you'll need it for the next couple of steps. You can access it from under the light switch icon.
 
-![josm-preferences]({{site.baseurl}}/images/josm-preferences.png)
+![image](https://github.com/mapbox/mapping/assets/78322165/81d6a7d6-63d7-4dde-9adc-aadad506cc92)
 
 **4. Enable expert mode**
 
 Open the **Preferences** dialog and enable **Expert mode**.
 
-![check-expert-mode]({{site.baseurl}}/images/check-expert-mode.png)
+![image](https://github.com/mapbox/mapping/assets/78322165/56bb3a4a-b02b-4b66-9bbc-b40c65ee76b6)
 
 **5. Add user and password**
 
 Now it's time to connect to OpenStreetMap. Add the user name and password of the account you created on OpenStreetMap to JOSM.
 
-![set-osm-username-and-password]({{site.baseurl}}/images/set-osm-username-and-password.png)
+![image](https://github.com/mapbox/mapping/assets/78322165/3edc92d0-88a9-456d-b16a-601cad6d1565)
 
 Now you should be able to retrieve data from OpenStreetMap by clicking on the button with the green down arrow in the top left:
 
-![download-data]({{site.baseurl}}/images/download-data.gif)
+[![image](https://github.com/mapbox/mapping/assets/78322165/8e52f306-28b4-4bcf-9d57-aeddce4a45ea)](blob:https://mapbox.atlassian.net/f0858adc-b711-461f-beb9-2d3c5ec22900#media-blob-url=true&id=a37b3321-ffa6-46b0-8c20-bdbe9e8f6a22&collection=contentId-265749135&contextId=265749135&mimeType=image%2Fgif&name=Peek%201.gif&size=784084&width=684&height=479&alt=)
 
 **6. Enable Remote Control**
 

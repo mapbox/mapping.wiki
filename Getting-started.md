@@ -61,23 +61,23 @@ Now it's time to connect to OpenStreetMap. Add the user name and password of the
 
 Now you should be able to retrieve data from OpenStreetMap by clicking on the button with the green down arrow in the top left:
 
-[![image](https://github.com/mapbox/mapping/assets/78322165/8e52f306-28b4-4bcf-9d57-aeddce4a45ea)](blob:https://mapbox.atlassian.net/f0858adc-b711-461f-beb9-2d3c5ec22900#media-blob-url=true&id=a37b3321-ffa6-46b0-8c20-bdbe9e8f6a22&collection=contentId-265749135&contextId=265749135&mimeType=image%2Fgif&name=Peek%201.gif&size=784084&width=684&height=479&alt=)
+![f0858adc-b711-461f-beb9-2d3c5ec22900](https://github.com/mapbox/mapping/assets/78322165/bff6394f-5bb3-46b8-b7fb-e5be461a103d)
 
 **6. Enable Remote Control**
 
 Remote control allows you to launch JOSM directly from the map on OpenStreetMap.org. To enable Remote Control, check this box in the settings:
 
-![enable-remote-control]({{site.baseurl}}/images/enable-remote-control.png)
+![image](https://github.com/mapbox/mapping/assets/78322165/651a66f2-5774-40c3-842d-a63227765d7c)
 
 Also check the **Download objects to a new layer** option. Now you should be able to retrieve data directly starting on OpenStreetMap.org like this:
 
-![retrieve-data]({{site.baseurl}}/images/retrieve-data.gif)
+![484b8491-55a1-4064-82cd-7c7ed286dadf](https://github.com/mapbox/mapping/assets/78322165/286ee2ba-f894-46d0-9afe-8b856e164a4a)
 
 **7. Increasing the allocated memory for JOSM**
 
 By default JOSM is allocated with 247-1024 MB of memory depending on the operating system. When JOSM reaches its maximum handling limit it pops up an error highlighting `JOSM is out of memory`
 
-![increasing memory]({{site.baseurl}}/images/increasing-memory.png)
+![image](https://github.com/mapbox/mapping/assets/78322165/419085d4-590e-42d1-b5ba-3093136be92d)
 
 To get rid of this error increase the default allocated memory for JOSM by following [these steps](https://gist.github.com/jothirnadh/00352fff58ce2628cc4f#supply-parameters). If you are not sure of fixing this, do contact someone from the data team.
 

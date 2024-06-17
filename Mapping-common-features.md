@@ -108,7 +108,7 @@ To create a simple intersection between two roads, just make sure to connect the
 
 A tunnel carries the `tunnel=yes` and a `layer=` tag that is one lower than the `layer=` tag of the feature it intersects with (default `layer` value is 0). The road is *not* connected with the other feature. Split ways where the tunnel starts
 
-![show how to map a tunnel](https://s3.amazonaws.com/f.cl.ly/items/0e3S3F3j1N000w1R1d2x/tunnel.gif)
+![cd739ecd-8dd1-48cd-baf7-9cb9d5a2fbbc](https://github.com/mapbox/mapping/assets/78322165/02a68e50-12f4-4bfd-a4b9-75eb51666111)
 
 A building passage is a special type of tunnel that passes through a building. To map a building passage, connect the road where it intersects with the building outline with nodes, then tag the portion of the road that intersects with the building with `tunnel=building_passage`.
 

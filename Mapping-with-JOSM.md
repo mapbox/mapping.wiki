@@ -22,7 +22,7 @@ Click the "Draw nodes" button to enter the data creation mode. Subsequent clicks
 
 Click the "Select" button to select existing nodes or ways. To move nodes or ways click on them, hold the mouse button pressed and drag them. Then release the mouse button where you'd like to drop them.
 
-![](https://s3.amazonaws.com/f.cl.ly/items/2r3h0m1E262s3j3M191q/edit.gif)
+![26c7b0d1-5973-4e13-bb65-bca0a53138bd](https://github.com/mapbox/mapping/assets/78322165/b59b6b56-d49c-43e9-a32a-3c47d8c1b344)
 
 To delete data, use the `del` key of your keyboard or on a mac, use `fn+delete`.
 

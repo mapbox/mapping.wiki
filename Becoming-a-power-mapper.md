@@ -14,7 +14,7 @@ The easiest way to [fix common mapping issues]({{site.baseurl}}/becoming-a-power
 * A *Validation errors* layer will be added to your *Layers* to highlight features with errors.
 * The *Validation Results* panel will display all the detected errors.  Select any of the detected errors to fix. You can right click an entry and zoom to the location if needed.
 
-![using validator]({{site.baseurl}}/images/validator_using.gif)
+![32916b6b-764c-4893-8ec7-52e2a1fc484e](https://github.com/mapbox/mapping/assets/78322165/11bab33e-b3c2-48bf-a320-3c8be2847636)
 
 The **Validation Results** have several buttons activated to navigate and fix errors:
 * **Select** – Select the objects of the selected error.
@@ -27,7 +27,7 @@ The **Validation Results** have several buttons activated to navigate and fix er
 
 By default the validator checks against a wide range of [data issues](https://josm.openstreetmap.de/wiki/Help/Preferences/Validator), many of which may not be important or may contain false positives. You can customize the settings from *Preferences > Data Validator*
 
-![validator settings]({{site.baseurl}}/images/validator_settings.gif)
+![e5305f8c-3843-425f-9601-5ad422a5b215](https://github.com/mapbox/mapping/assets/78322165/0cd9cff8-0ec5-4f83-af8a-358c80affbb9)
 
 
 For more details check the [OSM Wiki](http://wiki.openstreetmap.org/wiki/JOSM/Validator) and the [LearnOSM Guide](http://learnosm.org/en/coordination/review/#data-validation)
@@ -201,14 +201,14 @@ Load any of your preferred layers in JOSM.
 Save the JOSM session file clicking, **File > Session > Save session as ...**
 Select any layers you want loaded when you start a new JOSM session.
 
-![josm_session_save2]({{site.baseurl}}/images/saving-a-josm-session.gif)
+![05a32bc1-3d98-4d3d-9306-8376122cfcfa](https://github.com/mapbox/mapping/assets/78322165/13d07fe4-3800-44d0-a3d8-8a6450d45d1f)
 
 ## Loading a JOSM session
 
 To load a previously saved JOSM session, click **File > Session > Load session**.
 Select the `.jos` you saved.
 
-![josm_session_load2]({{site.baseurl}}/images/loading-a-josm-session.gif)
+![e287b813-7004-4f41-807c-4523c1afcf4c](https://github.com/mapbox/mapping/assets/78322165/6385232e-461c-48de-8ae7-2b3e7c2572e5)
 
 NOTE: Do not save any OSM data within your `.jos` file.  Always load new data to avoid data conflicts. 
 
@@ -355,11 +355,8 @@ Identifying common mistakes made by mappers for road network and knowing how to 
 
 ### Non-Highway errors
 
-|**Overlapping buildings**|[![screen shot 2015-11-24 at 5 50 20 pm](https://cloud.githubusercontent.com/assets/6770741/11366588/222087f6-92d4-11e5-8a45-2189e3b2e961.png)](https://cloud.githubusercontent.com/assets/6770741/11366588/222087f6-92d4-11e5-8a45-2189e3b2e961.png) Buildings which are overlapping, should be separated | Run Validator and separate manually, use 'Q' to orthogonalise it| Check OSM wiki on [building](http://wiki.openstreetmap.org/wiki/Buildings) for more information.|
-|**Split bridge at exact location**|[![image](https://cloud.githubusercontent.com/assets/1152236/7830938/6a645932-046f-11e5-8f6b-560054ac584c.png)](https://cloud.githubusercontent.com/assets/1152236/7830938/6a645932-046f-11e5-8f6b-560054ac584c.png) Should split bridge exactly to match imagery| Switch between Bing/Mapbox to clear confusion| OSM wiki on [bridge](http://wiki.openstreetmap.org/wiki/Key:bridge)|
-|**Crossing waterways/highways**|[![crossingwater](https://cloud.githubusercontent.com/assets/6770741/11389332/779fd81c-9365-11e5-9467-7cdd96b3a2a3.gif)](https://cloud.githubusercontent.com/assets/6770741/11389332/779fd81c-9365-11e5-9467-7cdd96b3a2a3.gif)| Run `shift+v` to get all crossing waterways and highways| Add `layer=1` to bridges to solve the issue|[bridge](http://wiki.openstreetmap.org/wiki/Key:bridge)|
-|**Missing highway names**|[![missingnames](https://cloud.githubusercontent.com/assets/6770741/11389598/44b162d8-9368-11e5-8b53-7228fd992ebc.gif)](https://cloud.githubusercontent.com/assets/6770741/11389598/44b162d8-9368-11e5-8b53-7228fd992ebc.gif) The names of highways should be added using recent TIGER (Only for USA) data| Steps to add predefined [imagery sources](https://josm.openstreetmap.de/wiki/Help/Preferences/Imagery) in JOSM | OSM wiki on [TIGER](http://wiki.openstreetmap.org/wiki/TIGER)| 
-|**Abbreviated road names**|[![abbreviated](https://cloud.githubusercontent.com/assets/6770741/11389977/8352e5a4-936b-11e5-9b0c-c3b01e9e7857.gif)](https://cloud.githubusercontent.com/assets/6770741/11389977/8352e5a4-936b-11e5-9b0c-c3b01e9e7857.gif)| Do not abbreviate street names, write full name| E.g: Boulevard as Blvd, Street as St, Court as Ct, Drive as Dr etc|
+![image](https://github.com/mapbox/mapping/assets/78322165/c2ea48ed-67b1-4bc0-9359-b6362c201f3c)
+![image](https://github.com/mapbox/mapping/assets/78322165/2fb5bc77-1ead-4c48-a4d1-4f1efad26067)
 
 ---
 title: Useful Overpass queries

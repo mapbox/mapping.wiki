@@ -1343,7 +1343,6 @@ In the real world, there are dual-carriageway which becomes a bi-directional hig
 
 The merging of dual to bi-directional highway shouldn't make a sharp angle too close to junction - keep  a distance of 10-20 meters from the intersection. This type of modeling keeps the balance between cartography and navigation approach to mapping. (_Based on the [discussion in the US-Talk mailing list](https://lists.openstreetmap.org/pipermail/talk-us/2013-October/011899.html)_)
 
-<!---
 ### Intersection between dual-carriageways and bi-directional highways
 
 Here are several examples of highways changing from dual-carriageway to bi-directional highway. Best practice is to form a  **`#`** in the middle of the junction then merge the dual-carriageway afterwards.
@@ -1366,8 +1365,7 @@ title: Modeling Circular Junctions
 
 A **roundabout** is a type of circular junction where multiple roads meet and vehicles are directed around an island at the center of the junction in a one-way traffic flow.
 
-![](../../images/intersection-modeling/roundabouts/roundabout_notviken.jpg)
-<sup>Aerial view of [Notviken in Luleå](https://sv.wikipedia.org/wiki/Notviken). Wikipedia</sup>
+![image](https://github.com/mapbox/mapping/assets/78322165/8c4616db-4ea6-4c72-b13d-4f5c60aed123)
 
 > 💡 Studies by the Federal Highway Administration have found that roundabouts can increase traffic capacity by 30 to 50 percent compared to traditional intersections.
 
@@ -1379,15 +1377,11 @@ A **roundabout** is a type of circular junction where multiple roads meet and ve
 
 **Mini-roundabouts**, are smaller than typical roundabouts, have a _right of way_ and a _[traversable](https://wiki.openstreetmap.org/wiki/Traversable)_ center island. The center island can be a painted circle or a low dome but **must be fully traversable** by vehicles. They are also often replaced by stop signs at four-way intersections to slow traffic speeds and reduce accidents in residential neighborhoods that are not designed to accommodate larger vehicles. Vehicles are required to treat the center island as if it were a solid island and drive around it.
 
-![Mini-roundabout](../../images/intersection-modeling/roundabouts/roundabout_mini_roundabout.jpg)
-
-<sup>_by [Eamon Curry](https://www.flickr.com/photos/eamoncurry/) - <https://flic.kr/p/fpUthJ>_</sup>
+![image](https://github.com/mapbox/mapping/assets/78322165/615ac81c-587a-4a8d-bdce-f72e00c936fe)
 
 Mini-roundabouts are sometimes grouped in pairs (a double mini-roundabout) or in "chains", simplifying navigation or otherwise awkward junctions.
 
-![Mini-roundabout chain](../../images/intersection-modeling/roundabouts/roundabout_mini_roundabout_chain.jpg)
-
-<sup>_**Double mini-roundabout, Lammy, Omagh**_</sup>
+![image](https://github.com/mapbox/mapping/assets/78322165/711b2f1b-1815-4d12-9e4e-aab1496305ba)
 
 <sup>_Pictured along Brookmount Road. It is intersected by Tamlaght Road. © Copyright [Kenneth Allen](http://www.geograph.ie/profile/2282) and licensed for [reuse](http://www.geograph.ie/reuse.php?id=3062935) under [Creative Commons Licence](http://creativecommons.org/licenses/by-sa/2.0/)._</sup>
 
@@ -1395,21 +1389,13 @@ Mini-roundabouts are sometimes grouped in pairs (a double mini-roundabout) or in
 
 **How to map a mini-roundabout**
 
-[![][72941a36]][72941a36]
-
-<sup>_Mini-roundabout in OSM_</sup>
-
-  [72941a36]: ../../images/intersection-modeling/roundabouts/roundabout_mapping_mini_roundabout.png "how to map a mini-roundabout"
+![image](https://github.com/mapbox/mapping/assets/78322165/b9a38ac7-9101-40cd-b01c-ada30563dbc1)
 
 Select the intersection node and add  **[highway][1108080d]**=**[mini_roundabout][11be223c]** tag. The default direction of a mini-roundabout is counterclockwise 🔄. Please specify the **[direction](https://wiki.openstreetmap.org/wiki/Key:direction)**=**\*** only if the flow of the traffic is in clockwise 🔁 direction.
 
 As the wiki suggests, we mark mini-roundabouts at the place of the traversable center point. In the case of roundabouts with a traffic island in the center, if there is a _roundabout_ sign, tag it with **junction**=**roundabout** and **traffic_calming**=**island** tags on the node of the intersection, otherwise put only **traffic_calming**=**island** tag.
 
-![][7c512a18]
-
-<sup>_Small roundabout with traffic island by **[Elaine Nelson](https://www.flickr.com/photos/epersonae/)** - <https://flic.kr/p/8n4kXv>_</sup>
-
-  [7c512a18]: ../../images/intersection-modeling/roundabouts/roundabout_small.jpg "small roundabout"
+![image](https://github.com/mapbox/mapping/assets/78322165/dc15ddcd-6db5-4d71-9ccb-efec6606183b)
 
 Mini-roundabouts are always have to be represented by a **node**. Alternatively, one can draw the roundabout as a circular line in the direction of traffic flow and tag it with  **highway=residential\|unclassified**, **oneway**=**yes** and **junction**=**roundabout** tags.
 
@@ -1434,11 +1420,7 @@ See examples of mini-roundabouts in the [OpenStreetMap Wiki](https://wiki.openst
 
 A [roundabout](https://en.wikipedia.org/wiki/Roundabout) is a generally circular road [junction](https://wiki.openstreetmap.org/wiki/Junctions) where the traffic inside circle has right of way. These are tagged with **[junction][f14df547]**=**[roundabout](https://wiki.openstreetmap.org/wiki/Tag:junction%3Droundabout)** tag. This tag is only used for road intersections where traffic in the roundabout has right of way in the absence of a traffic signal.
 
-[![roundabout][108eb915]][108eb915]
-<sup>_Take a look at the [wireframe view][c134f465] of this roundabout_</sup>
-
-  [108eb915]: ../../images/intersection-modeling/roundabouts/roundabout.png "roundabout"
-  [c134f465]: ../../images/intersection-modeling/roundabouts/roundabout_wireframe.png "wireframe view"
+![image](https://github.com/mapbox/mapping/assets/78322165/6a94014c-1281-4398-b8b7-457209b3afc6)
 
 **<a id="how-to-map-roundabout"></a>How to map a roundabout**
 
@@ -1450,26 +1432,17 @@ Connect all the highways which meets the roundabout based on traffic flows. If a
 
 Don’t use the same node as entrance to and exit from a roundabout. Each road has to be connected with the roundabout in a separate node.
 
-| ✅ **Recommended**  | ❌ **Not recommended** |
-|---|---|
-| [![][9ed94cdc]][9ed94cdc] | [![][5bfbde68]][5bfbde68] |
-
-  [5bfbde68]: ../../images/intersection-modeling/roundabouts/roundabout_exits_incorrect.png
-  [9ed94cdc]: ../../images/intersection-modeling/roundabouts/roundabout_exits_correct.png
+![6c220270-9bfa-4015-a104-95a6a56ad60e](https://github.com/mapbox/mapping/assets/78322165/e7fb9504-4f4d-4831-8eb6-1b4a5b6724cc)
 
 When two roads share the same exit/entrance node connect them before the roundabout and not at the roundabout.
 
-[![][8c17feb2]][8c17feb2]
-
-  [8c17feb2]: ../../images/intersection-modeling/roundabouts/roundabout_pinch_ways.png
+![image](https://github.com/mapbox/mapping/assets/78322165/1bab50da-a6ce-4ef6-8e08-3483dfd8edb2)
 
 **Roundabout shapes**
 
 Roundabouts are not necessarily circular in shape: there are roundabouts that are oval-shaped or D-shaped (with a straight segment – often created on a square whose one side is along an avenue).
 
-[![][c4d4f134]][c4d4f134]
-
-  [c4d4f134]: ../../images/intersection-modeling/roundabouts/roundabout_o_shape.png "O-shaped roundabout"
+![image](https://github.com/mapbox/mapping/assets/78322165/55be98f8-c1c6-4128-997d-7098d2d058c9)
 
 See examples of roundabouts in the [OpenStreetMap Wiki](https://wiki.openstreetmap.org/wiki/Tag:junction%3Droundabout#Roundabouts).
 
@@ -1477,9 +1450,7 @@ See examples of roundabouts in the [OpenStreetMap Wiki](https://wiki.openstreetm
 
 A **traffic circle** is a type of intersection that directs both turning and through traffic onto a [one-way circular roadway](https://www.openstreetmap.org/user/daniel-j-h/diary/40101). Contrary to a roundabout, where entering traffic always yields to traffic already in the circle and merges in directly, the entrances to traffic circles are three-way intersections often controlled either by stop signs or traffic signals, but not in all cases.
 
-![][bceeea1b]
-
-  [bceeea1b]: ../../images/intersection-modeling/roundabouts/roundabout_traffic_circle.png "Traffic circle"
+![image](https://github.com/mapbox/mapping/assets/78322165/27b593ec-6e6b-4e41-b108-75b0b678b22e)
 
 The size of circular junctions can vary from small to very large with several lanes. However, generally **<u> the circular junction should not contain a road network within itself</u>**. This means circular ring roads around a city are not circular junctions. To designate a circular junction use **[junction][f14df547]**=**[circular][d11d94d4]** tag.
 
@@ -1491,10 +1462,7 @@ To add a circular junction, use the same approach as you would for [drawing a ro
 
 If a traffic circle or roundabout is bisected by further roads that use different parts of the circle, you may split the closed line into segments with similar tagging and add each segment to its respective route relation.
 
-[![][8d6d5862]][8d6d5862]
-<sup>_The Place Charles de Gaulle is the meeting point of twelve straight avenues, creating a large road junction in Paris, France._</sup>
-
-  [8d6d5862]: ../../images/intersection-modeling/roundabouts/roundabout_traffic_circle_paris.png "Place Charles de Gaulle."
+![image](https://github.com/mapbox/mapping/assets/78322165/842400ff-2339-4c88-ada5-eecf63a41c13)
 
 ## Junctions that are not roundabouts
 
@@ -1502,52 +1470,30 @@ If a traffic circle or roundabout is bisected by further roads that use differen
 
 In spite of their name, [Hamburger roundabouts](https://wiki.openstreetmap.org/wiki/Hamburger_roundabout), also known as [throughabout or cut-through](http://en.wikipedia.org/wiki/Roundabout#Hamburger_roundabout), are not roundabouts. In this situation the tag **[junction][f14df547]**=**[roundabout](https://wiki.openstreetmap.org/wiki/Tag:junction%3Droundabout)** has to be avoided..
 
-|[![][2ff2d8eb]][2ff2d8eb]|[![][b421c5e4]][b421c5e4]|
-|---|---|
-|<sup>_A throughabout divided by double carriageway_</sup>|<sup>_A throughabout divided by bi-directional way_</sup>|
-
-  [2ff2d8eb]: ../../images/intersection-modeling/roundabouts/roundabout_throughabout_kyiv.png
-  [b421c5e4]: ../../images/intersection-modeling/roundabouts/roundabout_throughabout.png
+![5aba6fcf-3eb8-46c6-9f36-7a229bffe0ba](https://github.com/mapbox/mapping/assets/78322165/8330f9be-337f-4f2b-9e8a-9e4fbba939f3)
 
 ### Turning circle
 
 A Turning circle is a circular feature with a traversable center point, which allows vehicles to turn around – **[highway][1108080d]**=**[turning_circle][496a5a09]**
 
-[![][86003e49]][86003e49]
-
-  [86003e49]: ../../images/intersection-modeling/roundabouts/roundabout_turning_circle.png
+![image](https://github.com/mapbox/mapping/assets/78322165/80504ea1-e1dc-432d-b186-4199e5d32017)
 
 ### Turning loop
 
 A turning loop is similar to a turning circle but with a non-traversable center point.
 
-![](../../images/intersection-modeling/roundabouts/roundabout_turning_loop.jpg)
-
-<sup>_Turning loop by [Tony Webster](https://www.flickr.com/photos/diversey/), <https://flic.kr/p/4aZCFB>_</sup>
+![image](https://github.com/mapbox/mapping/assets/78322165/f0bc0c81-3a63-4118-a143-4a775d8fbb7a)
 
 The tag **[highway][1108080d]**=**[turning_loop][e1236adf]** is used for a node to indicate a widened area of a highway with a non-traversable island for turning around. These loops are often circular and located at the end of a road.
 
-|[![][aaf28646]][aaf28646]|[![][41dbfb48]][41dbfb48]|
-|---|---|
-|<sup>_node with **highway**=**turning_loop** tag_</sup>|<sup>_circular way with **highway**=**residential**_</sup>|
-
-  [41dbfb48]: ../../images/intersection-modeling/roundabouts/roundabout_turning_loop_circle.png
-  [aaf28646]: ../../images/intersection-modeling/roundabouts/roundabout_turning_loop_node.png
+![image](https://github.com/mapbox/mapping/assets/78322165/be9d7af4-549f-49db-9d44-27951b43700f)
 
 ### "Magic" roundabouts or ring junctions
 
 "Magic roundabouts" direct traffic in both directions around the central island. In order to connect the inner and outer ring with the adjacent roads, small roundabouts or mini-roundabouts are used. Drivers on mini-roundabouts have the right of way, unlike those who are on the inner or outer ring of the magic roundabout. Each nodal element of such a structure, represented by a roundabout, can be considered as an independent intersection that is connected to the rest of the intersections (roundabouts) via link roads.
 
-|[![][834623ed]][834623ed]|[![][bbc5e25f]][bbc5e25f]|
-|---|---|
-|<sup>_The [Swindon Magic Roundabout](https://en.wikipedia.org/wiki/Magic&#95;Roundabout&#95;&#40;Swindon&#41;)_</sup>|<sup>_The **Greenstead roundabout** in [Colchester, Essex](https://en.wikipedia.org/wiki/Colchester)._</sup>|
-
-[![][8c1b9238]][8c1b9238]
-<sup>_[Denham Roundabout](https://en.wikipedia.org/wiki/Denham_Roundabout)_</sup>
-
-  [834623ed]: ../../images/intersection-modeling/roundabouts/roundabout_magic_swindon.png
-  [bbc5e25f]: ../../images/intersection-modeling/roundabouts/roundabout_magic__colchester.png
-  [8c1b9238]: ../../images/intersection-modeling/roundabouts/roundabout_magic_swindon_denham.png
+![image](https://github.com/mapbox/mapping/assets/78322165/43498251-73d7-4bb6-890d-d5ad94416ec1)
+![image](https://github.com/mapbox/mapping/assets/78322165/5e479e7f-dce5-4f9d-bd6f-5c44da5ef77b)
 
 ## See also
 
@@ -1566,10 +1512,7 @@ The tag **[highway][1108080d]**=**[turning_loop][e1236adf]** is used for a node 
 ---
 title: Remodeling Dual-carriageways
 ---
-
-![]({{site.baseurl}}/images/dual-carriageway/1200px-German_Autobahn_1936_1939.jpg)
-
-_A German dual carriageway in the 1930s ([Wikipedia](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/German_Autobahn_1936_1939.jpg/1200px-German_Autobahn_1936_1939.jpg))_
+![image](https://github.com/mapbox/mapping/assets/78322165/b7cdd50d-6439-4f75-8da5-fc325c844ee5)
 
 > A divided highway (also separated highway) is any highway where traffic flows are physically separated by a barrier (example : grass, concrete, steel), which prevents movements between said flows.
 >
@@ -1588,10 +1531,7 @@ Our basic rule of thumb are:
 
 Satellite imagery is the common reference to identify the physical barriers present between highways. There are two types of separators identifiable in satellite imagery.
 
-| Barrier type      | Satellite view                                               | Streetlevel view                                               |
-| ----------------- | ------------------------------------------------------------ | -------------------------------------------------------------- |
-| **Concrete pavement** - Is a reservation area which separates the traffic between two carriageways. These separators can be paved or are commonly used to place traffic sign boards or for decorative purposes like trees. | ![]({{site.baseurl}}/images/dual-carriageway/satellite1.png) | ![]({{site.baseurl}}/images/dual-carriageway/streetlevel2.png) |
-| **Cement blocks** - Is a modular concrete or plastic blocks employed to separate between two carriageways.| ![]({{site.baseurl}}/images/dual-carriageway/satellite3.png) | ![]({{site.baseurl}}/images/dual-carriageway/streetlevel1.png) |
+![image](https://github.com/mapbox/mapping/assets/78322165/393d4f89-0600-43e3-96f2-d6cecdaebe0f)
 
 This guide distills best practices in identifying these road separators and improving road network in OpenStreetMap by re-mapping bi-directional highways to dual-carriageways under various scenarios of existing data.
 
@@ -1601,14 +1541,7 @@ This guide distills best practices in identifying these road separators and impr
 
 ### General approach
 
-<!-- https://www.openstreetmap.org/#map=18/37.955426/-121.281075 -->
-
-| Before                    | After                     |
-| ------------------------- | ------------------------- |
-| [![][4ae13b0b]][4ae13b0b] | [![][082fb704]][082fb704] |
-
-[4ae13b0b]: {{site.baseurl}}/images/dual-carriageway/add-a-way-before.png "Click to enlarge"
-[082fb704]: {{site.baseurl}}/images/dual-carriageway/add-a-way-after.png "Click to enlarge"
+![image](https://github.com/mapbox/mapping/assets/78322165/9294a16c-cf18-4b77-acac-1de6c92c5f08)
 
 In the above example, physical barrier is present at East Weber Avenue from North Stanislaus to Aurora Street. This highway section should be modelled as dual-carriageway. As the highway don't have any special tags like turn lanes or turn restriction, re-mapping to a dual-carriageway is straightforward. There are two different ways to remap a bi-directional highway to a dual carriageway.
 
@@ -1620,8 +1553,6 @@ In the above example, physical barrier is present at East Weber Avenue from Nort
 4.  Copy the tags from the original highway to the newly created way.
 5.  Add **`oneway=yes`** for both ways (mandatory).
 6.  Make sure all the highways issues associated with remodelled road are fixed like - alignment based on Satellite imagery, crossing, overlapping or unconnected highways.
-
-![]({{site.baseurl}}/images/dual-carriageway/simple-add-a-way.gif)
 
 **Option 2**
 
@@ -1636,61 +1567,60 @@ In the above example, physical barrier is present at East Weber Avenue from Nort
 7.  Add **oneway=yes** to both ways.
 8.  Reverse (<kbd>R</kbd>) way direction of the copied way.
 
-![]({{site.baseurl}}/images/dual-carriageway/parallel-a-way.gif)
-
 ### When turn lanes are present
 
-<!-- https://www.openstreetmap.org/#map=20/37.83716908954435/-122.30457356404747 -->
-
-| Before                    | After                     |
-| ------------------------- | ------------------------- |
-| [![][a907d766]][a907d766] | [![][55088a6b]][55088a6b] |
-
-[a907d766]: {{site.baseurl}}/images/dual-carriageway/turnlanes-before.png "Click to enlarge"
-[55088a6b]: {{site.baseurl}}/images/dual-carriageway/turnlanes-after.png "Click to enlarge"
+![image](https://github.com/mapbox/mapping/assets/78322165/8c291bf1-6bbb-4379-9a10-d99fe2d8ae25)
 
 Powell street was mapped as a bi-directional road. Turn lanes were added later on as `turn:lanes:forward` and `turn:lanes:backward`. When re-mapping as dual-carriageway, we will change the `turn:lanes:forward` and `turn:lanes:backward` to `turn:lanes`. To visualize and edit turn lanes, we will use the [Lanes and road attributes](https://josm.openstreetmap.de/wiki/Styles) map style and the [Turnlanes tagging](https://github.com/JOSM/turnlanes-tagging) plugin in JOSM. Check our guide on how to [activate the style and plugin]({{site.baseurl}}/mapping-for-navigation/adding-turn-lanes/#pre-requirements-for-mapping-a-turn-lane-in-josm) in JOSM.
 
 <!-- Should we add instructions for activating paint style and plugin? -->
 
 1.  Change the bi-directional highway to a dual-carriageway using the **Make parallel copies of ways**
-    (<kbd>Shift</kbd>+<kbd>P</kbd>). ![]({{site.baseurl}}/images/dual-carriageway/turnlanes-make-dual.gif)
-2.  Remove `turn:lanes:\**` added before. ![]({{site.baseurl}}/images/dual-carriageway/turnlanes-delete-tags.gif)
+    (<kbd>Shift</kbd>+<kbd>P</kbd>). 
+![92eadb49-1446-40b7-b9b0-5f9ed77d9787](https://github.com/mapbox/mapping/assets/78322165/b6924d0f-4934-4f57-81fb-572c13f0bb15)
+2.  Remove `turn:lanes:\**` added before. 
+![c52873f0-e461-4c49-bee4-a30a2667ec24](https://github.com/mapbox/mapping/assets/78322165/c394b14f-a5d7-4cfa-b759-c7547abf020b)
 3.  Add the `oneway=yes` tag. Reverse (<kbd>R</kbd>) the way direction to follow the traffic flow.
-    ![]({{site.baseurl}}/images/dual-carriageway/turnlanes-oneway.gif)
+![fd81cf64-3f9f-4631-b973-5e08fff280e6](https://github.com/mapbox/mapping/assets/78322165/0e9970e6-f14f-4760-9070-8f13418a1a73)
 4.  Select the highway that needs turn lanes update. In this example, we will add `turn:lanes=left||**`.
-    ![]({{site.baseurl}}/images/dual-carriageway/turnlanes-leftpipepipe.png)
+![38b6d6aa-ac97-47e8-83c4-ea8db8c78d11](https://github.com/mapbox/mapping/assets/78322165/0c86d02c-8eb2-457e-9a0e-7e5b7db2a692)
 5.  In the menu, click **Data** > **Turn lanes tagging - editor** (<kbd>Cmd</kbd>+<kbd>T</kbd>) to activate the
-    **Turn lanes editor** dialog. ![]({{site.baseurl}}/images/dual-carriageway/turnlanes-editor.gif)
+    **Turn lanes editor** dialog. 
+![92538592-774b-49c5-8b49-0c9bba3efb8e](https://github.com/mapbox/mapping/assets/78322165/5e3a6165-49a4-4922-ad9a-16208f6dc96d)
 6.  Use **Turn lanes editor** dialog to specify _Number of lanes_ and `turn:lanes` directions. Use the satellite imagery
-    for the reference. ![]({{site.baseurl}}/images/dual-carriageway/turnlanes-addturnlanes.gif)
+    for the reference. 
+![857242f6-9574-440a-be8a-2bf2bcf095ad](https://github.com/mapbox/mapping/assets/78322165/32b74d6a-6b99-4a5b-ad4d-4632d36cc75d)
 7.  Add the turn-lanes for all the other highways.
 
 ### When turn restrictions are present
 
-<!-- https://www.openstreetmap.org/edit?editor=remote#map=18/26.06462/-80.25637 -->
-
-| Before                    | After                     |
-| ------------------------- | ------------------------- |
-| [![][f132e206]][f132e206] | [![][07d20292]][07d20292] |
-
-[f132e206]: {{site.baseurl}}/images/dual-carriageway/tr-before.png "Click to enlarge"
-[07d20292]: {{site.baseurl}}/images/dual-carriageway/tr-after.png "Click to enlarge"
+![b6b1cdc3-d569-4aeb-b27b-eb1908ad17c0](https://github.com/mapbox/mapping/assets/78322165/a16a9e54-b9a1-4f19-a007-d78a2cbf1e07)
 
 Taking a U-turn along Griffin Road is illegal. Griffin Road was mapped as bi-directional road with a `no_u_turn` restriction relation. After re-mapping as dual-carriageway, we need to make sure that the relation have the correct members and roles.
 
-1.  Create the dual-carriageway by using the **Make parallel copies of ways** (<kbd>Shift</kbd>+<kbd>P</kbd>). Make sure all relevant tags are copied to the other way (i.e. **oneway=yes**). ![]({{site.baseurl}}/images/dual-carriageway/tr-make-dual.gif)
+1.  Create the dual-carriageway by using the **Make parallel copies of ways** (<kbd>Shift</kbd>+<kbd>P</kbd>). Make sure all relevant tags are copied to the other way (i.e. **oneway=yes**). 
+![94020f63-029a-48f3-af5b-94f06dc035be](https://github.com/mapbox/mapping/assets/78322165/82d044f7-18c9-4ff6-8450-9151578a42dd)
 2.  Verify the turn-restrictions from street-level photos (i.e. [Mapillary plugin](https://blog.mapillary.com/update/2015/06/25/josm-mapillary.html)
-    or OpenStreetCam plugin) in JOSM. ![]({{site.baseurl}}/images/dual-carriageway/tr-mapillary.gif)
+    or OpenStreetCam plugin) in JOSM. 
+![4a558d6d-2e17-4bdb-b8c8-648f64009ec1](https://github.com/mapbox/mapping/assets/78322165/4a407fdd-fa66-4a49-a63e-80c24ddd305d)
 3.  Edit the members of the turn-restriction relation. In this case, we make the recently created
     `highway=tertiary` as the new **`via`** and the `highway=primary` highway going east as the new **`to`** member.
 4.  Select the relation in the list. In the **Relations** dialog, click the **Call relation editor for selected relation**
-    to open the **Relation editor**. ![]({{site.baseurl}}/images/dual-carriageway/tr-rel-editor.gif)
+    to open the **Relation editor**. 
+![d8788d89-48d9-4f4e-9553-ad818eb6faac](https://github.com/mapbox/mapping/assets/78322165/44905ce6-8d46-4628-a103-8e22b7c070a3)
 5.  Delete the existing **`to`** and **`via`** members by selecting them in the **Members**. Click the
-    **Remove the currently selected members from this relation** (<kbd>⌥</kbd>+<kbd>⌦</kbd>) to delete. ![]({{site.baseurl}}/images/dual-carriageway/tr-rel-delete-members.gif)
+    **Remove the currently selected members from this relation** (<kbd>⌥</kbd>+<kbd>⌦</kbd>) to delete.
+ 
+![f987b39d-f458-4a30-a992-f14c93faa2cf](https://github.com/mapbox/mapping/assets/78322165/1a185739-c531-454c-8634-87c9bf6323c9)
+
 6.  Add the new members by selecting in the main map view to show in **Selection**.
-    Click **Add all object selected ...** to include them in the relation. ![]({{site.baseurl}}/images/dual-carriageway/tr-rel-add-members.gif)
-7.  In the **Members** dialog, add the roles. Once completed, click **OK**. ![]({{site.baseurl}}/images/dual-carriageway/tr-rel-add-roles.gif)
+    Click **Add all object selected ...** to include them in the relation.
+ 
+![e8cf6083-7e88-48e1-b285-5a08d87dbd0a](https://github.com/mapbox/mapping/assets/78322165/3fb812d9-e8ae-4ccd-8936-1505921d804c)
+
+7.  In the **Members** dialog, add the roles. Once completed, click **OK**. 
+
+![1ef4fa24-5b8c-41de-84d6-5d77af226969](https://github.com/mapbox/mapping/assets/78322165/4bbe1229-c6e0-487c-a3d4-b74f7d5da5a2)
 
 ### When route relations are present
 
@@ -1702,26 +1632,21 @@ Before re-mapping any highway as dual-carriageway, check the tags and relations 
 
 - Select the highway segment which needs remodeling as dual-carriageway and check the tags/relations highway contains.
 
-![]({{site.baseurl}}/images/dual-carriageway/tags-relations.png)
-<br>*Highway with a route relation*
+![423d3da6-fb4c-45c8-b91d-9b3d9d4828d4](https://github.com/mapbox/mapping/assets/78322165/0df6ab18-5043-4937-89ed-497392e502ef)
 
 - If the selected highway contains route/bus relations, download all the members of the relation.
   - **Right Click** on the relation.
   - Select **Download Members** from the options to download all the members which are part of selected relation.
-![]({{site.baseurl}}/images/dual-carriageway/rel-download-members.png)
+![image](https://github.com/mapbox/mapping/assets/78322165/aa678908-6343-4129-a35f-3b2dc595a8d0)
 
 - Once all the members of relation are downloaded, extend the downloaded area around the intersections where re-mapping is required.
-![]({{site.baseurl}}/images/dual-carriageway/remapping-section.png)
+![image](https://github.com/mapbox/mapping/assets/78322165/2bc5afea-fed9-43d1-b6e8-911cfc0a575e)
 
 #### Re-mapping to dual-carriageway
 
 - Change the bi-directional highway to a dual-carriageway using the **Make parallel copies of ways** (<kbd>Shift</kbd>+<kbd>P</kbd>).
 
-<!-- https://www.openstreetmap.org/#map=19/36.11413/-115.06414 -->
-
-| Before                                                            | After                                                            |
-| ----------------------------------------------------------------- | ---------------------------------------------------------------- |
-| ![]({{site.baseurl}}/images/dual-carriageway/rel-dual-before.png) | ![]({{site.baseurl}}/images/dual-carriageway/rel-dual-after.png) |
+![8bfbb523-21b9-4a26-bcd9-e4e99bf3b02a](https://github.com/mapbox/mapping/assets/78322165/e55bd4fe-e785-48b7-a7c6-28a105d4b0b7)
 
 #### Fixing members of route relation after re-mapping
 
@@ -1732,32 +1657,34 @@ The re-mapping added new segments which should be part of the existing relation.
 - Select the relation and inspect the start/end and the missing members in the middle.
   - **Right Click** on the highway segment with relation and select **Select Relation** from the options. This will select the relation and will be able to visualize the missing members in the relation which are breaking the continuity.
 
-![]({{site.baseurl}}/images/dual-carriageway/rel-select-relation.png)
+![image](https://github.com/mapbox/mapping/assets/78322165/7d6ee237-3cc5-4144-9458-9737e371c653)
 
 - Zoom out in the map view of Data Layer to see the selected relation.
 - The highlighted pink segments are all the members which are part of the relation and all the segments in the middle are missing members of the relation.
 
-![]({{site.baseurl}}/images/dual-carriageway/rel-missing-members.png)
+![12edf265-1e5f-4af6-9e40-4c3b4d605b56](https://github.com/mapbox/mapping/assets/78322165/ca129787-cecc-4ac1-9e87-389ab17a1cf8)
 
 **JOSM setup to fix relation**
 
 - After identifying the missing members in the relation, download the area around the around the missing members to help in better relation fixing.
 - Download [Relation Toolbox](https://wiki.openstreetmap.org/wiki/JOSM/Plugins/Relation_Toolbox) plugin which helps in interfacing with relation members.
 
-![]({{site.baseurl}}/images/dual-carriageway/relation-toolbox.png)
+![image](https://github.com/mapbox/mapping/assets/78322165/20f1b775-08dd-43e0-b3ea-3b950271fb78)
 
 **Add members to relation**
 
 - In case of multiple relation, keep note of the relation `ref` and `name` to make sure members are added to right relation.
 - Adding members
   - Select relation in Relation Toolbox to which new members to be added.
-    ![]({{site.baseurl}}/images/dual-carriageway/rel-toolbox1.gif)
+![65fa3b7b-010a-4d5d-bfe8-b57b0b0731a5](https://github.com/mapbox/mapping/assets/78322165/125c18f3-9e85-4bf0-8aec-e4c22bb9383a)
   - Select the above identified missing highway segments **one at a time** and click ➕ to add it into selected relation. Yellow halo around the highway indicated it to be part of select relation.
-    ![]({{site.baseurl}}/images/dual-carriageway/rel-toolbox2.gif)
+
+![92b7d977-c9de-4623-b48b-e19d1eef16dc](https://github.com/mapbox/mapping/assets/78322165/bf09d446-1435-42b2-90ef-42237769bd66)
   - Follow the above step until you all the missing segments identified.
 - After adding all missing members, select the relation and check if the there any any missing pieces.
 - Completely connected relation.
-  ![]({{site.baseurl}}/images/dual-carriageway/complete-relation.png)
+
+![4b574c5c-63c3-40ab-986d-5addfb50ed96](https://github.com/mapbox/mapping/assets/78322165/1a02b0d9-4a23-4084-b7e8-61a566be32d0)
 - If there are more than one relation, make sure to follow the above steps by downloading each relation members and adding members to the right relation.
 
 <!-- Need to add how to add member roles steps. Looking for example. -->
@@ -1770,8 +1697,7 @@ Crossroads found in areas that is not a intersection serves as a channel to take
 
 **Common type of crossroad**
 
-|**With/without lane indications** - This type of crossroads are not connected to any other highway but acts as turning channel for drivers to make U-Turn. | ![]({{site.baseurl}}/images/dual-carriageway/cross-road1.png) ![]({{site.baseurl}}/images/dual-carriageway/cross-road2.png)|
-**With/without directional lane bays** - This type of crossroads are often connected to service roads and have traffic island to separate the similar traffic flow from opposite direction. | ![]({{site.baseurl}}/images/dual-carriageway/cross-road-3.png) |
+![185c1760-2bb5-439b-901d-b63b336e4e1a](https://github.com/mapbox/mapping/assets/78322165/e43f3728-0541-475b-8a1b-206e099e9e05)
 
 #### Mapping crossroads with/without lane indications
 
@@ -1780,11 +1706,7 @@ Crossroads found in areas that is not a intersection serves as a channel to take
 
   **Example** - If main highway is `highway=secondary`, the crossroad should be tagged with `highway=secondary_link`.
 
-<!-- https://www.openstreetmap.org/#map=19/36.07452/-115.04567 -->
-
-| Before                                                               | After                                                               |
-| -------------------------------------------------------------------- | ------------------------------------------------------------------- |
-| ![]({{site.baseurl}}/images/dual-carriageway/cross-road1-before.png) | ![]({{site.baseurl}}/images/dual-carriageway/cross-road1-after.png) |
+![image](https://github.com/mapbox/mapping/assets/78322165/5e56bb37-6578-4997-8d7b-6ddf32f3aae7)
 
 #### Mapping crossroads with directional lane bays
 
@@ -1794,11 +1716,7 @@ Crossroads found in areas that is not a intersection serves as a channel to take
 
   **Example** - If main highway is `highway=secondary`, the crossroad should be tagged with `highway=secondary_link`.
 
-<!-- https://www.openstreetmap.org/#map=19/36.14601/-115.24267 -->
-
-| Before                                                               | After                                                               |
-| -------------------------------------------------------------------- | ------------------------------------------------------------------- |
-| ![]({{site.baseurl}}/images/dual-carriageway/cross-road2-before.png) | ![]({{site.baseurl}}/images/dual-carriageway/cross-road2-after.png) |
+![1929b463-9cc8-41fc-9b40-17f04cd54764](https://github.com/mapbox/mapping/assets/78322165/1a67c398-5897-4e10-a1c9-bb77099ed0d5)
 
 ## See also
 

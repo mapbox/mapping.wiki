@@ -400,7 +400,7 @@ When navigating a street network, it is important to know which maneuver you are
 
 Example, the routing improvement when a missing Not Left Turn restriction (left), is added to the map (right):
 
-![Impact of mapped turn restriction on routing experience.]({{site.baseurl}}/images/explicit-turn-restrictions/turn_restriction_example.png)
+![image](https://github.com/mapbox/mapping/assets/78322165/66c84fda-e747-414a-8af4-bb070ec04bed)
 
 ## Common turn restrictions found in the US
 
@@ -410,14 +410,8 @@ Contrary to the name, turn restrictions are not limited to turns you are not all
 
 In the US you will largely find prohibitory turn restriction signage and sometimes mandatory signs. Most often you will see one of these six signs:
 
-| Sign | Meaning |
-|---|---|
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/no-right.png) | No right turn |
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/no-left-turn.png) | No left turn |
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/no-straight-on.png) | No straight on |
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/no-turns.png) | No turns |
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/no-u-turn.png) | No U turn |
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/no-U-nor-left.png) | No U turn nor left turn |
+![image](https://github.com/mapbox/mapping/assets/78322165/45217a80-22b4-4e71-ac70-4f3d8ff0eb3d)
+![image](https://github.com/mapbox/mapping/assets/78322165/764df1fc-541e-4e54-9968-0aca863f7aea)
 
 In this guide we’ll focus on how to map the six most common US turn restrictions described above, then move into the mapping of conditional turn restrictions and a couple less non-standard turn restrictions you may see.
 
@@ -435,11 +429,7 @@ A turn restriction is a type of relation which should have a minimum of three me
 
 For a turn restriction such as No Left Turn and No Right Turn the via member is typically a `node`. For No U Turn the via member can be both `way` and `node`.
 
----- | ----
-<images width="300" alt="image" src="{{site.baseurl}}/images/explicit-turn-restrictions/no-left-members.png"> | <images width="300" alt="image" height="345" src="{{site.baseurl}}/images/explicit-turn-restrictions/no-right-turn-members.png">
-Members of No Left Turn Relation | Members of No Right Turn Relation
-<images width="350" alt="image" src="{{site.baseurl}}/images/explicit-turn-restrictions/no-u-way-members.png"> | <images width="350" height="400" alt="image" src="{{site.baseurl}}/images/explicit-turn-restrictions/no-u-node-members.png">
-Members of No U Turn (via way) Relation | Members of No U Turn (via node) Relation
+![image](https://github.com/mapbox/mapping/assets/78322165/2b10a88c-1a90-4325-a44d-71ffa9620dc8)
 
 Once you have identified the location of an un-mapped turn restriction you are ready to create a turn restriction relation.
 
@@ -447,9 +437,7 @@ Once you have identified the location of an un-mapped turn restriction you are r
 
 #### No Left Turn / No Right Turn
 
-![No Left Turn]({{site.baseurl}}/images/explicit-turn-restrictions/no-left-turn.png) 
-
-![No Right Turn]({{site.baseurl}}/images/explicit-turn-restrictions/no-right.png)
+![image](https://github.com/mapbox/mapping/assets/78322165/18502345-d99b-42d3-b850-9791d71af99f)
 
 *Note: Follow the same instructions listed below for both right and left turn restrictions, Make sure to match the direction of the mapping to the direction of the signage.*
 
@@ -458,187 +446,172 @@ Once you have identified the location of an un-mapped turn restriction you are r
     -   If a oneway exists which prohibits travel down the road in the way the turn restriction sign prohibits, mapping turn restriction is **not necessary**.
 2.  Select the **`via`** node in the map view panel to activate the **Turn Restrictions editor** on the side bar.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/Left-2.gif)
+    ![60351475-5eed-4d7e-8380-28012625fc32](https://github.com/mapbox/mapping/assets/78322165/8e487f83-d155-4366-84bb-3dbf62889c27)
 
 3.  Select the **`from`** way in the **Turn Restrictions editor**.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/Left-3.gif)
+   ![b27901e3-abe5-44dc-b167-fdb61469bab5](https://github.com/mapbox/mapping/assets/78322165/653ecb8f-40fa-43e3-8cc9-00e6259fbfdd)
 
 4.  Select the arrow pointing left for the road where the restriction exists.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/Left-4.gif)
+   ![275fa43b-c397-4f27-85c3-777656c11741](https://github.com/mapbox/mapping/assets/78322165/56518093-d8cc-4c6e-8b14-9551f4b60356)
 
 5.  Check that your relation has been added by scrolling down to **All relations** and clicking on  **`No Left Turn`**. There should be three members.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/Left-5.gif)
+    ![9b083892-6c86-40af-b662-0d159a83b4e6](https://github.com/mapbox/mapping/assets/78322165/7afe252e-3768-4e41-a1c1-c035224a6687)
 
 6.  If all looks good click **Save** to upload your turn restriction relation.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/SAVE.png)
+   ![image](https://github.com/mapbox/mapping/assets/78322165/53f13a1e-2e59-4e06-82b3-8ee6c33154b4)
 
-    *Note: do not close your iD tab until the data has been fully uploaded to OSM. Wait until the "Uploading changes to OpenStreetMap..." window disappears.*
+Note: do not close your iD tab until the data has been fully uploaded to OSM. Wait until the "Uploading changes to OpenStreetMap..." window disappears.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/upload-changes.png)
+   ![image](https://github.com/mapbox/mapping/assets/78322165/4ab6772a-1380-48d5-89bb-477cf23d56f6)
 
 #### No Straight On
 
-![]({{site.baseurl}}/images/explicit-turn-restrictions/no-straight-on.png)
+![image](https://github.com/mapbox/mapping/assets/78322165/616ac738-6cfc-4289-b277-32e3ead2930e)
 
 1. Check the **`to`** way to ensure that it is not a oneway.
     -   If a oneway exists which prohibits travel down the road in the way the turn restriction sign prohibits, mapping turn restriction is **not necessary**.
 2.  Select the **`via`** node in the map view panel to activate the **Turn Restrictions editor** on the side bar.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/No-straight-on-1.gif)
+    ![d68c18c0-c81f-4d74-bfc9-2e4efd03ce34](https://github.com/mapbox/mapping/assets/78322165/f74993fe-f6b2-4f25-94db-f845a478a655)
 
 3.  Select the **`from`** way in the **Turn Restrictions editor**.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/No-straight-on-2.gif)
-
 4.  Select the straight on arrow.
-
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/StraightOn-3.gif)
 
 5.  Check that your relation has been added by scrolling down to **All relations**, clicking on **`No Straight On`** and inspecting the relation members.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/StraightOn-4.gif)
-
 6.  If all looks good click **Save** to upload your turn restriction relation.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/SAVE.png)
+   ![image](https://github.com/mapbox/mapping/assets/78322165/fabde905-b513-4362-872a-18b59bab1f06)
 
-    *Note: do not close your iD tab until the data has been fully uploaded to OSM. Wait until the "Uploading changes to OpenStreetMap..." window disappears.*
+Note: do not close your iD tab until the data has been fully uploaded to OSM. Wait until the "Uploading changes to OpenStreetMap..." window disappears.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/upload-changes.png)
-
+   ![image](https://github.com/mapbox/mapping/assets/78322165/48ac5c04-344d-4029-a9e9-be13da521a1e)
 #### No Turns / Only Straight On
 
-![]({{site.baseurl}}/images/explicit-turn-restrictions/no-turns.png)
+![image](https://github.com/mapbox/mapping/assets/78322165/17f98957-e17d-477f-a30a-07afbfb27dbb)
 
 
-1. **No Turns** means **Only Straight On** restriction.
-2. Check the **`to`** way to ensure that it is not a oneway.
+ **No Turns** means **Only Straight On** restriction.
+1. Check the **`to`** way to ensure that it is not a oneway.
     -   If a oneway exists which prohibits travel down the road in the way the turn restriction sign prohibits, mapping turn restriction is **not necessary**.
-3.  Select the **`via`** node in the map view panel to activate the Turn Restrictions editor on the side bar.
+2.  Select the **`via`** node in the map view panel to activate the Turn Restrictions editor on the side bar.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/Only-straight-on-1.gif)
+    ![d6e32c48-bb71-4f9f-a9da-57db5dd68383](https://github.com/mapbox/mapping/assets/78322165/58c35039-c57f-4a40-8c9b-bd8effebf2b5)
 
-4.  Select the from way in the **Turn Restrictions** editor.
+3.  Select the from way in the **Turn Restrictions** editor.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/Only-straight-on-2.gif)
+4.  Select the straight on arrow.
 
-5.  Select the straight on arrow.
+5.  Select the straight on arrow again to change `no_straight_on` to `only_straight_on` relation. 
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/Only-straight-on-3.gif)
+   ![d11e8945-f15e-467f-ac23-abc38ca7670d](https://github.com/mapbox/mapping/assets/78322165/e3ed13c3-36a5-4e45-b654-ce34d9e92a08)
 
-6.  Select the straight on arrow again to change `no_straight_on` to `only_straight_on` relation. 
+6.  Check that your relation has been added by scrolling down to **All relations**, clicking on `Only Straight On` and inspecting the relation members.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/StraightOnOnly-4.gif)
+    ![01f462b3-0708-4f61-990c-f49fffd1bb02](https://github.com/mapbox/mapping/assets/78322165/afb03bba-9e64-4d1c-83d1-b3086645aa64)
 
-7.  Check that your relation has been added by scrolling down to **All relations**, clicking on `Only Straight On` and inspecting the relation members.
+7.  If all looks good click **Save** to upload your turn restriction relation.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/StraightOnOnly-5.gif)
+   ![image](https://github.com/mapbox/mapping/assets/78322165/8e7774f3-67a8-4461-974e-05798968297b)
 
-8.  If all looks good click **Save** to upload your turn restriction relation.
+Note: do not close your iD tab until the data has been fully uploaded to OpenStreetMap. Wait until the "Uploading changes to OpenStreetMap..." window disappears.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/SAVE.png)
-
-    *Note: do not close your iD tab until the data has been fully uploaded to OpenStreetMap. Wait until the "Uploading changes to OpenStreetMap..." window disappears.*
-
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/upload-changes.png)
+   ![image](https://github.com/mapbox/mapping/assets/78322165/00e3b9d1-f74d-46c2-b7a0-0ca6ac3887c4)
 
 
 #### No U Turn
 
----- | ----
-![Classic No U Turn signage]({{site.baseurl}}/images/explicit-turn-restrictions/no-u-turn.png)  ![Alternate No U Turn signage]({{site.baseurl}}/images/explicit-turn-restrictions/Alt-No-U-Turn.png)  ![Alternate No U Turn signage]({{site.baseurl}}/images/explicit-turn-restrictions/alt-u-turn-2.png) | ![new u turn]({{site.baseurl}}/images/explicit-turn-restrictions/no-u-turn-left.png)
+![image](https://github.com/mapbox/mapping/assets/78322165/05c35ca0-507a-439a-b0a6-0aa35b7e9b2f)
 
 Inspect the existing road geometry, if it is a [dual carriageway](https://en.wikipedia.org/wiki/Bidirectional_traffic), Follow below steps to add `no_u_turn` restriction where **`via`** will be **`way`**.
 
 1.  Select the node which connects the **`to`** way and **`via`** way to activate **Turn Restrictions editor** on the side bar.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/UTurn-1.gif)
+   ![bc9c7e07-b484-431d-8100-6ef49640d5f4](https://github.com/mapbox/mapping/assets/78322165/fa9b6518-c3d1-4cfe-bd59-2cb6e730e1aa)
 
-2.  Select the **`from`** way in the **Turn Restrictions editor**.
-
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/UTurn-2.gif)
+2.  Select the **`from`** way in the **Turn Restrictions editor**.   
 
 3.  Select the **`to`** way in the **Turn Restrictions editor**.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/UTurn-3.gif)
+    ![35e56926-7e57-4218-9920-ccaa6e6ad720](https://github.com/mapbox/mapping/assets/78322165/e06acab4-24c2-45af-bf94-bb1a34bb7b89)
 
 4.  Check that your relation has been added by selecting the **`from`** way, scrolling down to **All relations**, and clicking on `No U Turn`.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/UTurn-4.gif)
+    ![4b102ffe-ec9f-490b-a59c-1c2bb3eb6c1b](https://github.com/mapbox/mapping/assets/78322165/4d8b4d28-ded6-4d6a-b77d-86dc7ce743ae)
 
 5.  If all looks good click **Save** to upload your turn restriction relation.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/SAVE.png)
+    ![image](https://github.com/mapbox/mapping/assets/78322165/b1fa8d72-ece1-400b-9ed1-253611649fae)
 
-    *Note: do not close your iD tab until the data has been fully uploaded to OSM. Wait until the "Uploading changes to OpenStreetMap..." window disappears.*
+Note: do not close your iD tab until the data has been fully uploaded to OSM. Wait until the "Uploading changes to OpenStreetMap..." window disappears.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/upload-changes.png)
+![image](https://github.com/mapbox/mapping/assets/78322165/f1734402-ffc5-4a77-ad89-a3a3e468d512)
 
 Inspect the existing road geometry, if it is a [bidirectional way](https://en.wikipedia.org/wiki/Dual_carriageway), Follow below steps to add `no_u_turn` restriction where **`via`** will be a **node**.
 
 1.  Select the node which connects the **`to`** way and **`via`** way to activate Turn Restrictions editor on the side bar.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/viaNode-uTurn1.gif)
+    ![fb89e8ee-68a7-4f22-be24-c550108c2fb6](https://github.com/mapbox/mapping/assets/78322165/b722c35c-6d46-445d-8aed-620ce62ae412)
 
 2.  Select the from way in the **Turn Restrictions editor**.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/viaNode-uTurn2.gif)
+    ![9f01815c-a2ff-4a8d-b36d-67b42403367f](https://github.com/mapbox/mapping/assets/78322165/58d58e20-2625-466d-9e33-0126ecd12db9)
 
 3.  Click the u-turn icon at the junction to apply the restriction.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/viaNode-uTurn3.gif)
+    ![a64a0b15-847c-450c-97b2-d27b8c426f42](https://github.com/mapbox/mapping/assets/78322165/150d309f-d688-4fed-8d8b-77d4cb39089a)
 
 4.  Check that your relation has been added by selecting the from way, scrolling down to **All relations**, and clicking on `No U Turn`.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/viaNode-uTurn4.gif)
+    ![4fd31ad9-cc7e-4f41-a746-bf0c084df09a](https://github.com/mapbox/mapping/assets/78322165/cd3bff2d-5a8b-41a9-931c-a8feeab3fd1e)
 
 5.  If all looks good click **Save** to upload your turn restriction relation.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/SAVE.png)
+    ![image](https://github.com/mapbox/mapping/assets/78322165/b45653f0-57d0-4eb6-b73f-16b080025e37)
 
-    *Note: do not close your iD tab until the data has been fully uploaded to OSM. Wait until the "Uploading changes to OpenStreetMap..." window disappears.*
+Note: do not close your iD tab until the data has been fully uploaded to OSM. Wait until the "Uploading changes to OpenStreetMap..." window disappears.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/upload-changes.png)
+   ![image](https://github.com/mapbox/mapping/assets/78322165/d4a0fd2a-2226-425b-a4fb-5f5bb15c0597)
 
 #### No U Turn nor Left Turn
 
-![No U Turn nor Left Turn]({{site.baseurl}}/images/explicit-turn-restrictions/no-U-nor-left.png)
+![image](https://github.com/mapbox/mapping/assets/78322165/bc12d443-e5ae-438c-abe9-f784fd563fbf)
 
 When you encounter multiple turn restrictions contained within a single sign, it should be mapped as two separate restriction relations. In the case of No U Turn nor Left Turn, first create a no U Turn Relation, then create a No Left Turn relation.
 
 1. Check the **`to`** way to ensure that it is not a oneway.
     -   If a oneway exists which prohibits travel down the road in the way the turn restriction sign prohibits, mapping turn restriction is **not necessary**.
     - Only add No U Turn restriction.
-1.  Select the node which connects the **`to`** way and **`via`** way to activate the Turn Restrictions editor on the side bar.
+2.  Select the node which connects the **`to`** way and **`via`** way to activate the Turn Restrictions editor on the side bar.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/UTurn-1.gif)
+   ![18e6c822-9f60-45d1-91f3-f344ca209bb4](https://github.com/mapbox/mapping/assets/78322165/8c737bb9-1845-493b-b92f-b40b6a422055)
 
-2.  Select the **`from`** way in the **Turn Restrictions** editor.
+3.  Select the **`from`** way in the **Turn Restrictions** editor.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/UTurn-2.gif)
+    ![f48135b2-3af3-422c-bbc3-5945b31cd16a](https://github.com/mapbox/mapping/assets/78322165/3dbad421-8857-497b-a074-f54e0ecd738f)
 
-3.  Select the **`to`** way in the **Turn Restrictions** editor.
+4.  Select the **`to`** way in the **Turn Restrictions** editor.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/UTurn-3.gif)
+    ![6efdfa7b-81f7-4b48-91c3-96d1fe26fa27](https://github.com/mapbox/mapping/assets/78322165/ef283a73-91dd-4fff-a89e-82893c80b83c)
 
-4.  Click on the left arrow of the U turn relation.
+5.  Click on the left arrow of the U turn relation.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/UTurn_and_left.gif)
+    ![a7a0a58f-50e6-4c9e-a8d6-c8224b52b792](https://github.com/mapbox/mapping/assets/78322165/8aae899c-9496-46e0-9ce5-4dfaae83b525)
 
-5.  Check that your relations have been added by selecting the from way, scrolling down to **All relations**, and clicking on `No Left Turn` and `No U Turn`.
+6.  Check that your relations have been added by selecting the from way, scrolling down to **All relations**, and clicking on `No Left Turn` and `No U Turn`.
 
-6.  If all looks good click **Save** to upload your turn restriction relations.
+7.  If all looks good click **Save** to upload your turn restriction relations.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/SAVE.png)
+    ![image](https://github.com/mapbox/mapping/assets/78322165/8614e6c2-0a76-4ea1-aba1-ab23aa92e9b6)
 
-    *Note: do not close your iD tab until the data has been fully uploaded to OSM. Wait until the "Uploading changes to OpenStreetMap..." window disappears.*
+Note: do not close your iD tab until the data has been fully uploaded to OSM. Wait until the "Uploading changes to OpenStreetMap..." window disappears.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/upload-changes.png)
-
+   ![image](https://github.com/mapbox/mapping/assets/78322165/1e400f4f-1c2d-4eb2-bfdc-e2b7674d3df4)
 
 ### Conditional turn restrictions
 
@@ -695,18 +668,9 @@ The basic syntax of a day/time conditional turn restriction is as follows:
 
 `restriction:conditional=<regular restriction type> @ (<day(s)-day(s)> <time-time>,<time-time>; <exceptional days>,<>exceptional days>)`
 
-| Sign<br />*(Source: Mapillary)* | Sign Type | Turn restriction type | Tag |
-|------|---|----|---|
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/no-Left-time.png) | No Left Turn | 7AM-9AM<br />3:30PM-5:30PM | `restriction:conditional=no_left_turn @ (Mo-Su 07:00-09:00,15:30-17:30)` |
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/no-right-nightly.png) | No Right Turn | 11 PM-6 AM<br />Nightly | `restriction:conditional=no_right_turn @ (Mo-Su 23:00-06:00)` |
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/no-left-double.png) | No Left Turn | Monday-Friday<br />7AM-9AM,<br />2PM-4PM<br />Sunday 5AM-5PM | `restriction:conditional=no_left_turn @ (Mo-Fr 07:00-09:00,14:00-16:00; Su 05:00-17:00`) |
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/no-left-school-days.png) | No Left Turn | School days - Monday-Friday <br /> <br /> Wednesday - 7:30AM-8:15AM, 12:05PM-12:30PM and <br /> <br /> Monday,Tuesday, Thursday,Friday - 2:15PM-3PM | `restriction:conditional=no_left_turn @ (Mo-Tu 14:15-15:00; Th-Fr 14:15-15:00; We 07:30-08:15,12:05-12:50)` |
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/no-right-nightly.png) | No Right Turn | 11PM-6AM<br />Nightly | `restriction:conditional=no_right_turn @ (Mo-Su 23:00-06:00)` |
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/no-left-u-SH-edgecase.png) | No Left Turn and No U Turn (August to June is school academic year - school days are off) | Monday-Friday<br />7:30AM-9:30AM,<br />1:30PM-3:30PM | `restriction:conditional=no_u_turn @ (Mo-Fr 07:30-09:30,13:30-15:30; SH off)` and `restriction:conditional=no_left_turn @ (Mo-Fr 07:30-09:30,13:30-15:30; SH off)` |
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/no-left-s-s-ph.png) | No Left Turn | Saturday, Sunday & (Public) Holidays | `restriction:conditional=no_left_turn @ (Sa-Su; PH)` |
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/no-U-school.png) | No U Turn | 7AM-8:30AM,<br />2:30PM-3:30PM<br />on School days | `restriction:conditional=no_u_turn @ (Mo-Fr 07:00-08:30,14:30-15:30; SH off)` |
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/no-left-day-exception.png) | No Left Turn | 7AM-6PM<br />except Sunday and Public Holiday | `restriction:conditional=no_left_turn @ (Mo-Sa 07:00-18:00; PH off)` |
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/no-right-sa-su-ph.png) | No Right Turn | 7AM-9AM<br />except Sunday, Saturday and Holidays | `restriction:conditional=no_right_turn @ (Mo-Fr 07:00-09:00; PH off)` |
+![c279bcda-b907-4ec9-aa0c-5c8ead0e844c](https://github.com/mapbox/mapping/assets/78322165/7346b591-d7d3-4d3b-be34-8a087e6c813e)
+
+![cdbdbc9e-f75e-4300-992a-07507156e6e9](https://github.com/mapbox/mapping/assets/78322165/66d16614-6d6d-499d-8d59-f9dcd7a489bc)
 
 #### Vehicle Type Conditions
 
@@ -724,47 +688,31 @@ Vehicle types allowed under `except` tag are
 
 1. Select the added relation
     
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/select-TR.gif)
+   ![d9fbc0d0-12e2-4a26-92a5-9e6579a04171](https://github.com/mapbox/mapping/assets/78322165/cb1b9805-4a0a-42ef-bda2-00366667921a)
 
 2. Click on ➕ to add the `except` tags listed in the sign.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/add-except-tag.png)
+    ![f665362c-6b79-414c-a5e0-b75c3548305f](https://github.com/mapbox/mapping/assets/78322165/7c3867dd-bfcc-42ea-a8c4-6197140a2324)
 
 3. Add the vehicle type as exception per shown in the sign. Use `;` to separate multiple vehicle types.
 _Note : `bus`, `metro` vehicle types are classified as `psv`._
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/except-tag-mapping.gif)
+   ![ed8b3541-f676-4acf-b1d8-b34048a43f54](https://github.com/mapbox/mapping/assets/78322165/53ea82eb-742d-4191-94ff-ec41d5fb84cc)
 
 
-| Sign<br />(Source: Mapillary) | Turn Restriction Type | Condition | Tag |
-|---|---|---|---|
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/no-right-school-buses.png) | No Right Turn | 6-9 AM,<br />4-7 PM<br />except School Buses | `restriction:conditional=no_right_turn @ (Mo-Su 06:00-09:00,16:00-19:00)`<br />`except=school_bus` |
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/no-left-commercial.png) | No Left Turn | except Commercial Vehicles | `restriction:conditional=no_left_turn`<br />`except=commercial_vehicle` |
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/no-right-school-buses.png) | No Right Turn | 6-9 AM, 4-7 PM<br />except School Buses | `restriction:conditional = no_right_turn @ (Mo-Su 06:00-09:00,16:00-17:00)`<br />`except=school_bus` |
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/no-left-commercial.png) | No Left Turn | except Commercial Vehicles | `restriction:conditional=no_left_turn`<br />`except=commercial_vehicle` |
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/exceptbusandtaxi.png) | No Left Turn | except buses and taxis | `restriction=no_left_turn`<br />`except=bus;taxi`
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/exceptmultiple.png) | No Left Turn | except buses, taxis, bicycles and commercial vehicles | `restriction=no_left_turn`<br />`except=bus;bicycle;taxi;commercial_vehicle` |
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/exceptmuni.png) | No Left Turn | except MUNI | `restriction=no_left_turn`<br />`except=psv` |
+![51ae43ad-47ac-43bf-87b4-5e00ab1261ad](https://github.com/mapbox/mapping/assets/78322165/e3afb22b-c418-4049-a95e-a537ea9edfd0)
 
 #### Traffic Signal conditions
 
 In the US there are many situations where a right turn is generally permitted except for when the traffic signal is red. We do not map these turn restrictions.
 
-| Sign<br />(Source: Mapillary) | Turn Restriction Type | Condition | Tag |
-|---|---|---|---|
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/right-on-red.png) | No Right Turn | On Red | DO NOT MAP |
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/right-on-red-alt.png) | No Right Turn | On Red | DO NOT MAP |
+![image](https://github.com/mapbox/mapping/assets/78322165/590ff821-df37-421d-bdac-50cf8b1a7d58)
 
 #### Vehicle Weight/Height Conditions
 
 Weight and height conditions are used to restrict the access of large vehicles, notably trucks from certain roads. The vehicle weight and height will be limited by specifying the number in units which the country follows. This guide more focused on car based restriction. Do not map turn restrictions which limits for height or weight of any vehicle type.
 
-| Sign<br />(Source: Mapillary) | Turn Restriction Type | Condition | Tag |
-|---|---|---|---|
-|  ![]({{site.baseurl}}/images/explicit-turn-restrictions/over-3-4.png) | No U Turn | Over 3/4 Ton | DO NOT MAP |
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/no-right-vehicles.png) | No Right Turn | For vehicles over 40 feet | DO NOT MAP |
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/no-right-truck.png) | No Right Turn | For vehicles over 12,000 lbs | DO NOT MAP |
-
+![77298fe6-ca6c-4951-bd0d-97153ecd5bb5](https://github.com/mapbox/mapping/assets/78322165/8cc8830b-d801-4e70-acd0-15bf851803a2)
 
 ### Look out for
 
@@ -774,7 +722,7 @@ Redundant turn restriction can exist in two ways -
 
 **Restriction to oneway street**
 
-![]({{site.baseurl}}/images/explicit-turn-restrictions/no-right-oneway.png){:width="100"}
+![image](https://github.com/mapbox/mapping/assets/78322165/6b24378e-b036-47d3-985f-6926999f9fa0)
 
 There are some situation where both restriction and oneway are signed together. In such situation, if **`to`** way is a `oneway` then there is no need to add turn restriction.
 
@@ -792,49 +740,34 @@ _Note : Always map what is signed at the intersection and do not imply turn rest
 #### Lane-specific restrictions
 
 
-| Sign<br />(Source: Mapillary) | Turn Restriction Type | Condition | Tag |
-|---|---|---|---|
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/lanes-turn.png) | No U Turn | Right lane | DO NOT MAP |
+![image](https://github.com/mapbox/mapping/assets/78322165/c24346eb-6ce6-4c62-ad00-112107f3908d)
 
 
 #### Gate Conditions
 
 
-| Sign<br />(Source: Mapillary) | Turn Restriction Type | Condition | Tag |
-|---|---|---|---|
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/gate-cond.png) | No Right Turn | When gate is closed. | DO NOT MAP |
+![image](https://github.com/mapbox/mapping/assets/78322165/1fcd3f81-bb9d-4142-a378-f8bb6a250942)
 
 
 #### Specified to way
 
 
-| Sign<br />(Source: Mapillary) | Turn Restriction Type | Condition | Tag |
-|---|---|---|---|
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/to-way.png) | No Right Turn | to Virgil Avenue | `restriction=no_left_turn`<br />Virgil Avenue is mapped as the `to` way |
+![image](https://github.com/mapbox/mapping/assets/78322165/7cd82d40-994f-4a6a-bb3a-c409367041a7)
 
 
 #### Temporary Turn Restrictions
 
 
-| Sign<br />(Source: Mapillary) | Turn Restriction Type | Condition | Tag |
-|---|---|---|---|
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/temp-1.png) | No Left Turn | temporary | DO NOT MAP |
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/temp-2.png) | No Right Turn | temporary | DO NOT MAP |
-
+![image](https://github.com/mapbox/mapping/assets/78322165/57c310bb-a0e6-44e5-99b7-8b1591b268de)
 
 #### Restriction-ahead Warnings
 
 
-| Sign<br />(Source: Mapillary) | Turn Restriction Type | Condition | Tag |
-|---|---|---|---|
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/ahead-1.png) | No Left Turn | ahead | DO NOT MAP |
+![image](https://github.com/mapbox/mapping/assets/78322165/ec2c616b-b13f-429a-8882-1b6023dd4b4a)
 
 #### Event-Specific Turn Restrictions
 
-| Sign<br />(Source: Mapillary) | Turn Restriction Type | Condition | Tag |
-|---|---|---|---|
-| ![]({{site.baseurl}}/images/explicit-turn-restrictions/event.png) | No Left Turn | After Ball Park Events<br />Except Taxis | DO NOT MAP |
-
+![image](https://github.com/mapbox/mapping/assets/78322165/b5b9c1aa-0937-4ac9-af5c-35b715de0d39)
 
 #### Removing an explicit turn restriction in the iD editor
 
@@ -842,27 +775,27 @@ Occasionally you'll find an incorrect turn restriction relation. To remove an in
 
 1.  Click on the relation node to open the **Turn Restrictions editor** in the sidebar.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/removal-1.gif)
+    ![0aad637e-6911-4265-b0bc-7768b59d6d11](https://github.com/mapbox/mapping/assets/78322165/b07bfe14-83c2-425c-9749-85397ab0b85b)
 
 2.  Click on the relation  you want to delete in the **All Relation** list.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/removal-2.gif)
+   ![9cbd625d-b59c-44d6-ac90-918a67856d40](https://github.com/mapbox/mapping/assets/78322165/cd29df74-6590-4c33-8982-ccdc7bbffa56)
 
 3.  Delete each member of the relation.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/removal-3.gif)
+    ![fe473824-233b-472c-bdad-8c96e50dd3c7](https://github.com/mapbox/mapping/assets/78322165/c10f892c-f03d-4e5f-9bd6-1fa8e186af78)
 
 4.  Click on the relation node in the map view and inspect the **Turn Restrictions editor** to ensure that the relation has been fully removed.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/removal-4.gif)
+   ![4876a94d-1625-4ede-8365-daca8b51b688](https://github.com/mapbox/mapping/assets/78322165/f473c9fa-ae0c-4124-860a-ab0d6b4ca53d)
 
 5.  If all looks good, click **Save** to upload your changes.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/SAVE.png)
+    ![image](https://github.com/mapbox/mapping/assets/78322165/f753920e-dca8-4b8f-9414-f0096bed87b6)
 
-    *Note: do not close your iD tab until the data has been fully uploaded to OSM. Wait until the "Uploading changes to OpenStreetMap..." window disappears.*
+Note: do not close your iD tab until the data has been fully uploaded to OSM. Wait until the "Uploading changes to OpenStreetMap..." window disappears.
 
-    ![]({{site.baseurl}}/images/explicit-turn-restrictions/upload-changes.png)
+   ![image](https://github.com/mapbox/mapping/assets/78322165/444f3902-2f9c-4665-8428-f203cc23fc36)
 
 ---
 title: Adding exit and destination signs
@@ -877,9 +810,6 @@ Exit numbers and destinations are used as a part of guidance in routing engine. 
 ## What are exit numbers?
 
 An exit number is a unique alpha-numeric identity assigned to a road junction, usually an exit from where a freeway starts. It is usually marked on the same sign as the destinations of the exit, as well as a sign in the [gore](https://en.wikipedia.org/wiki/Gore_(road)). OpenStreetMap based guidance systems such as OSRM can use exit numbers as a way to guide drivers to take the right exit during navigation.
-
-![image](https://d2mxuefqeaa7sj.cloudfront.net/s_9E15E3C9473E7DCE0777B5A1E9261280CC984DAB5FF2C792D39F0C17D7C1920E_1499941784379_I-4_east_exits_111A-B.jpg)
-
 
 ### Different tags for mapping exit numbers:
 
@@ -1284,18 +1214,17 @@ Implicit turn restrictions are turn restrictions that are _implied_ by local law
 
 Where highway exit ramps join a road implicit turn restrictions are often need. Often a highway _off-ramp_ enters a road from one direction, and an _on-ramp_ branches off in the opposite direction at the same spot or very close by. In these situations, it is sometimes logically possible in the road network to navigate from an off-ramp directly onto an opposing on ramp:
 
-![]({{site.baseurl}}/images/implicit-trs/image3.png)
+![image](https://github.com/mapbox/mapping/assets/78322165/a9ec0ba6-9df8-4e1b-9b39-1659d687aff1)
 
 A similar situation can occur at the node where slip roads from a dual carriageway intersect a single carriageway:
 
-![]({{site.baseurl}}/images/implicit-trs/image2.png)
+![image](https://github.com/mapbox/mapping/assets/78322165/58740c2f-54c5-4f34-9beb-c81b7203c5f9)
 
 In these situations a turn-restriction is needed to prevent us from routing from one ramp or slip-road directly onto the other. This maneuver is almost never legal or safe.
 
 Here's another example, where the highway off-ramp and the on-ramp meet the road from the same direction. 
 
-
-![]({{site.baseurl}}/images/implicit-trs/image14.png)
+![image](https://github.com/mapbox/mapping/assets/78322165/0ba11a21-ad93-4408-999a-77c197685ddf)
 
 ### Sharp turns against the grain of a slip road
 
@@ -1307,9 +1236,9 @@ The second restriction is _from_ the _main_ road _to_ the _slip_ road to prevent
 
 These are a little tricky, make sure you understand both restrictions in the diagrams below. 
 
-![]({{site.baseurl}}/images/implicit-trs/image6.png)
+![image](https://github.com/mapbox/mapping/assets/78322165/854bb940-1f38-4924-a5d6-de39bbedc8a5)
 
-![]({{site.baseurl}}/images/implicit-trs/image7.png)
+![image](https://github.com/mapbox/mapping/assets/78322165/9987c8d6-8525-4242-ba3d-b4ff6ce29dc8)
 
 ### Single/dual carriageway transitions
 
@@ -1319,13 +1248,13 @@ In general, U-turns are allowed on dual carriageways. However, things get a litt
 
 Sometimes a dual carriageway transitions to a single carriageway because without a real intersection -- the road is simply narrowing. In these cases a routing engine will interpret the node as an intersection and allow U-turns. We need to override that behavior by mapping a no-u-turn restriction at the intersection.
 
-![]({{site.baseurl}}/images/implicit-trs/image15.png)
+![image](https://github.com/mapbox/mapping/assets/78322165/0674327c-aaa1-4895-97b3-fc1e8bb2f003)
 
 #### Transitions at an intersection
 
 In contrast, where a dual carriageway becomes a single carriageway at an intersection with other roads, it is treated just like any other dual carriageway intersection. In these cases, no implicit turn restriction is needed.
 
-![]({{site.baseurl}}/images/implicit-trs/image5.png)
+![image](https://github.com/mapbox/mapping/assets/78322165/a6938b1c-63dd-4c00-94bd-36ccb320813e)
 
 #### "Sausage Roads"
 
@@ -1333,11 +1262,9 @@ Sometimes, dual carriageway intersections is modeled like "sausage links", meani
 
 We should remodel these as proper dual-carriageway intersections. 
 
-*Before remodeling*
-![]({{site.baseurl}}/images/implicit-trs/image11.png)
+![image](https://github.com/mapbox/mapping/assets/78322165/9cdb6273-c540-40fa-84fd-d64a58000a94)
 
-*After remodeling*
-![]({{site.baseurl}}/images/implicit-trs/image12.png)
+![image](https://github.com/mapbox/mapping/assets/78322165/e3928ad8-ec1e-4418-a767-b960b19ded54)
 
 Once the road has been remodeled, apply turn restrictions for highway ramps and slip roads as normal.
 
@@ -1345,7 +1272,7 @@ Once the road has been remodeled, apply turn restrictions for highway ramps and 
 
 Where multiple dual carriageways, ramps, slip roads, and/or single carriageways join, the complex network of crossing ways can create unpredictable routes. For example, "micro-loops" can enable unintended U-turn options:
 
-![]({{site.baseurl}}/images/implicit-trs/image8.png)
+![image](https://github.com/mapbox/mapping/assets/78322165/ee189378-521f-4456-8b46-2bc328ccbe8e)
 
 When working with an intersection like this, keep a close eye on all possible maneuvers at each node, and see if each should be permitted or restricted. Test your work in the routing engine to make sure it behaves as you expect, and don't hesitate to ask for a second set of eyes.
 
@@ -1353,13 +1280,11 @@ When working with an intersection like this, keep a close eye on all possible ma
 
 Mapping implicit turn restrictions is the same as adding a regular turn-restriction with one addition: we add an extra `implicit=yes` tag to implicit turn restrictions to differentiate them from explicitly signed restrictions.
 
-![]({{site.baseurl}}/images/implicit-trs/image13.png)
+![image](https://github.com/mapbox/mapping/assets/78322165/4e3b92f5-798d-4185-9351-d809e5aa04f0)
 
 Just as for regular turn restrictions, there are situations where implicit turn restrictions can be added as either `no` or `only` restrictions. In these circumstances, feel to free to use whichever approach you find most clear.
 
-|Option 1 | Option 2|
-|--- | --- |
-| ![]({{site.baseurl}}/images/implicit-trs/image10.png) Add a `no_u_turn` via the node between `from` and `to`  ramps| ![]({{site.baseurl}}/images/implicit-trs/image9.png)  Add `only_straight_on` via the node.|
+![image](https://github.com/mapbox/mapping/assets/78322165/f49276b9-939b-47ea-9af8-b939c1f2c3ea)
 
 ---
 title: Intersection Modeling
@@ -1378,98 +1303,39 @@ Over the history of OpenStreetMap, mappers have used different approaches to mod
 
 A bi-directional highway allows traffic flow in both directions without any physical separation. All the ways passing through the intersection should intersect at a common point to form a junction.
 
-| ✅ **Recommended**  | ❌ **Not recommended** |
-|---|---|
-| [![][efa2ef0b]][efa2ef0b] | [![][ba05460f]][ba05460f] |
-
-  [efa2ef0b]: ../../images/intersection-modeling/simple_intersection.png "Simple intersection (fullsize view)"
-  [ba05460f]: ../../images/intersection-modeling/simple_intersection_error.png "Not recommended drawing of the simple intersection (fullsize view)"
+![647b69e7-df1d-4c8f-a2e7-4683add94e5b](https://github.com/mapbox/mapping/assets/78322165/13cedd1a-96e3-4e1b-b997-dce04b0ba752)
 
 ### Bi-directional intersection with traffic island
 
 Bi-directional highway intersection with small traffic island do not require separation in the road geometry. Instead, add the [`traffic_calming=island`](https://wiki.openstreetmap.org/wiki/Tag:traffic_calming%3Disland) tag on the node where the divider begins.
 
-| ✅ **Recommended**  | ❌ **Not recommended** |
-|---|---|
-| [![][76c562c6]][76c562c6] | [![][787f1fd3]][787f1fd3] |
-
-  [76c562c6]: ../../images/intersection-modeling/simple_intersection_with_the_safety_islands.png "Simple intersection with the traffic islands (fullsize view)"
-  [787f1fd3]: ../../images/intersection-modeling/simple_intersection_with_the_safety_islands_error.png "Not recommended drawing of the simple intersection with the traffic islands (fullsize view)"
+![2bef62e9-251e-4c44-a2bc-885f63f722be](https://github.com/mapbox/mapping/assets/78322165/623bec64-729f-47d7-9f7c-7e654a82482a)
 
 ### Intersection between a bi-directional highway and dual-carriageway
 
 A dual-carriageway is a physically divided highway where the traffic flows in opposite directions. When a dual-carriageway and a bi-directional highway
 intersect at a junction, they should be modeled to follow the traffic flow rule by intersecting in parallel and perpendicular to each other. Merging the highway nodes (in a sausage shape) in the middle of the junction leads to confusing turn announcement and route line.
 
-| ✅ **Recommended**  | ❌ **Not recommended** |
-|---|---|
-| [![][ac1e486c]][ac1e486c] | [![][14300d5a]][14300d5a] |
-
-  [ac1e486c]: ../../images/intersection-modeling/bi-dir_dual_carriageway_intersection.png "Intersection of a bi-directional and dual carriageway roads (fullsize view)"
-  [14300d5a]: ../../images/intersection-modeling/bi-dir_dual_carriageway_intersection_error.png "Not recommended drawing of the intersection of a bi-directional and dual carriageway roads (fullsize view)"
+![369edbb9-e444-468d-9aec-0e327c2ce62a](https://github.com/mapbox/mapping/assets/78322165/e20e6141-e269-4c81-adcc-ea88e1f734f3)
 
 ### Intersection between dual-carriageways
 
 An intersection where two dual-carriageways intersect should be perpendicular to each other (in the form of **`#`**). Avoid merging the two ways in the middle of the junction.
 
-| ✅ **Recommended**  | ❌ **Not recommended** |
-|---|---|
-| [![][7b8dcb18]][7b8dcb18] | [![][0c2aea64]][0c2aea64] [![][07cf7615]][07cf7615] |
-
-  [7b8dcb18]: ../../images/intersection-modeling/2x_dual_carriageway_intersection.png "Intersection of dual carriageway roads (fullsize view)"
-  [0c2aea64]: ../../images/intersection-modeling/2x_dual_carriageway_intersection_error.png "1st case of not recommended drawing of the intersection of dual carriageway roads (fullsize view)"
-  [07cf7615]: ../../images/intersection-modeling/2x_dual_carriageway_intersection_error_1.png "2nd case of not recommended drawing of the intersection of dual carriageway roads (fullsize view)"
-
+![770400a9-3a26-4051-af97-2deb552386ff](https://github.com/mapbox/mapping/assets/78322165/dbf495a8-f85a-4f42-8610-d0ccb8fb1657)
 ### Three-way intersection
 
 A three-way intersection has three arms meeting at a single point forming a **T-shape** (perpendicular connection) or **Y-shape** (non-perpendicular connection). It is not necessary that the highways meeting this junction should be perpendicular to each other but they should not be merged in the middle of the junction.
 
 #### Y-shaped intersection
 
-| ✅ **Recommended**  | ❌ **Not recommended** |
-|---|---|
-| [![][59eb0e4e]][59eb0e4e] | [![][a2e66349]][a2e66349] |
+![fe3ffc25-da37-484a-b1b1-5dc4a383a2af](https://github.com/mapbox/mapping/assets/78322165/872d09b1-6db9-4367-81e8-429de94fb3a0)
 
-  [59eb0e4e]: ../../images/intersection-modeling/3way_dual_carriageway_intersection.png "Three way T-shape dual carriageway intersection (fullsize view)"
-  [a2e66349]: ../../images/intersection-modeling/3way_dual_carriageway_intersection_error.png "Not recommended drawing of the three way T-shape dual carriageway intersection (fullsize view)"
-
-| ✅ **Recommended**  | ❌ **Not recommended** |
-|---|---|
-| [![][371b1405]][371b1405] | [![][fd18165a]][fd18165a] |
-
-  [371b1405]: ../../images/intersection-modeling/3way_bidir_and_dual_carriageway_intersection.png "Three way T-shape dual carriageway and bi-directional roads intersection (fullsize view)"
-  [fd18165a]: ../../images/intersection-modeling/3way_bidir_and_dual_carriageway_intersection_error.png "Not recommended drawing of the three way T-shape dual carriageway and bi-directional roads intersection (fullsize view)"
-
-
-| ✅ **Recommended**  | ❌ **Not recommended** |
-|---|---|
-| [![][3178c41e]][3178c41e] | [![][e20d4278]][e20d4278] |
-
-  [3178c41e]: ../../images/intersection-modeling/3way_bidir_and_dual_carriageway_intersection_single_point.png "Three way T-shape dual carriageway and bi-directional roads single point intersection (fullsize view)"
-  [e20d4278]: ../../images/intersection-modeling/3way_bidir_and_dual_carriageway_intersection_single_point_err.png "Not recommended drawing of the three way T-shape dual carriageway and bi-directional roads single point intersection (fullsize view)"
-
-| ✅ **Recommended**  | ❌ **Not recommended** |
-|---|---|
-| [![][56845a9e]][56845a9e] | [![][b739d579]][b739d579] |
-
-  [56845a9e]: ../../images/intersection-modeling/3way_bidir_and_dual_carriageway_intersection_double_point.png "Three way T-shape dual carriageway and bi-directional roads double point intersection (fullsize view)"
-  [b739d579]: ../../images/intersection-modeling/3way_bidir_and_dual_carriageway_intersection_double_point_err.png "Not recommended drawing of the three way T-shape dual carriageway and bi-directional roads double point intersection (fullsize view)"
+![4bfd7091-4b52-46f6-9bb9-e3f207a54926](https://github.com/mapbox/mapping/assets/78322165/f4f54853-313e-43f8-9b16-07cbc8fc028d)
 
 #### T-shaped intersection
 
-| ✅ **Recommended**  | ❌ **Not recommended** |
-|---|---|
-| [![][509c01d0]][509c01d0] | [![][51fbf7c8]][51fbf7c8] |
-
-  [509c01d0]: ../../images/intersection-modeling/3way_dual_carriageway_intersection_1.png "Three way T-shape dual carriageway intersection (fullsize view)"
-  [51fbf7c8]: ../../images/intersection-modeling/3way_dual_carriageway_intersection_error_1.png "Not recommended drawing of the three way T-shape dual carriageway intersection (fullsize view)"
-
-| ✅ **Recommended**  | ❌ **Not recommended** |
-|---|---|
-| [![][fae561f7]][fae561f7] | [![][902f4aee]][902f4aee] |
-
-  [fae561f7]: ../../images/intersection-modeling/3way_bidir_and_dual_carriageway_intersection_double_point_1.png "Three way T-shape dual carriageway and bi-directional roads intersection (fullsize view)"
-  [902f4aee]: ../../images/intersection-modeling/3way_bidir_and_dual_carriageway_intersection_double_point_err_1.png "Not recommended drawing of the three way T-shape dual carriageway and bi-directional roads intersection (fullsize view)"
+![0bc57f7e-1407-43f7-b5d5-5eef516d92a1](https://github.com/mapbox/mapping/assets/78322165/74f89326-82ee-4fdb-8a0a-9c347674069c)
 
 ## Merging after intersection
 
@@ -1478,44 +1344,21 @@ In the real world, there are dual-carriageway which becomes a bi-directional hig
 The merging of dual to bi-directional highway shouldn't make a sharp angle too close to junction - keep  a distance of 10-20 meters from the intersection. This type of modeling keeps the balance between cartography and navigation approach to mapping. (_Based on the [discussion in the US-Talk mailing list](https://lists.openstreetmap.org/pipermail/talk-us/2013-October/011899.html)_)
 
 <!---
-### Intersection between multiple dual-carriageways and multiple bi-directional highways
-
-Intersection where multiple carriageways with different traffic flow meets gets complicated to decide on when and how to merge them after the junction. Best way to model these intersections is by keeping the **`#`** shaped junction in the middle of the intersection and based on the incoming carriageway types we need to decide on which roads need merging after crossing the junction.
-
-Commenting for now, the examples below should be enough or until we provide good screenshot for more complex merging.
--->
-
 ### Intersection between dual-carriageways and bi-directional highways
 
 Here are several examples of highways changing from dual-carriageway to bi-directional highway. Best practice is to form a  **`#`** in the middle of the junction then merge the dual-carriageway afterwards.
 
-| ✅ **Recommended**  | ❌ **Not recommended** |
-|---|---|
-| [![][eb9d8681]][eb9d8681] | [![][3a4e88da]][3a4e88da] |
-
-  [eb9d8681]: ../../images/intersection-modeling/3way_bidir_and_dual_carriageway_intersection_squared.png "Three way T-shape dual carriageway and bi-directional roads double point intersection (fullsize view)"
-  [3a4e88da]: ../../images/intersection-modeling/3way_bidir_and_dual_carriageway_intersection_double_point_err_2.png "Not recommended drawing of the three way T-shape dual carriageway and bi-directional roads double point intersection (fullsize view)"
+![4d12d492-c719-42b3-a434-30b098e12399](https://github.com/mapbox/mapping/assets/78322165/610934fa-f0a5-499a-9b6a-04094387fc8d)
 
 ### Intersection between three dual-carriageways and one bi-directional road
 
-
-| ✅ **Recommended**  | ❌ **Not recommended** |
-|---|---|
-| [![][dcb8bcea]][dcb8bcea] | [![][e5c6b7e5]][e5c6b7e5] |
-
-  [dcb8bcea]: ../../images/intersection-modeling/4way_3dual_carriageways_and_bidir_square.png "Intersection of 3 dual carriageways and 1 bi-drectional road (fullsize view)"
-  [e5c6b7e5]: ../../images/intersection-modeling/4way_3dual_carriageways_and_bidir_err.png "Not recommended drawing of the intersection of 3 dual carriageways and 1 bi-drectional road (fullsize view)"
+![0d193a5b-ac3e-4e14-a521-6630711af25b](https://github.com/mapbox/mapping/assets/78322165/56630d56-c43d-4211-a54c-eadff66959b4)
 
 ### Intersection between two dual-carriageways and two bi-directional roads
 
 On a four-way intersection where there are two dual-carriageways changing to a bi-directional highway, form a  **`#`** at the intersection then merge both the dual-carriageways after the crossing.
 
-| ✅ **Recommended**  | ❌ **Not recommended** |
-|---|---|
-| [![][9099d2d8]][9099d2d8] | [ ![][057cf80b]][057cf80b] |
-
-  [9099d2d8]: ../../images/intersection-modeling/4way_2dual_carriageways_and_2bidir.png "Intersection between two dual carriageways and two bidirectional road (fullsize view)"
-  [057cf80b]: ../../images/intersection-modeling/4way_2dual_carriageways_and_2bidir_bowtie.png "1"
+![cfcc5218-6f91-4584-99f2-305d58b5f01e](https://github.com/mapbox/mapping/assets/78322165/5cbd0854-7b38-4368-ad44-fb80f9b5b0d6)
 
 ---
 title: Modeling Circular Junctions

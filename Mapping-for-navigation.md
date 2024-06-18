@@ -391,8 +391,6 @@ Information for [lanes](http://wiki.openstreetmap.org/wiki/Key:lanes), [highway 
 
 ---
 title: Explicit Turn Restrictions
-permalink: /adding-turn-restrictions/
-layout: post
 ---
 
 ## Turn restrictions

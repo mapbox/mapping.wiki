@@ -1,4 +1,5 @@
 - [Home](https://github.com/mapbox/mapping/wiki)
+- [OSM Team Members](https://github.com/mapbox/mapping/wiki/OSM-Data-Team-Members)
 - [Guides Mapping](https://github.com/mapbox/mapping/wiki/Labs)
 - [Project issues](https://github.com/mapbox/mapping/issues)
 - [Wiki Mapbox](https://wiki.openstreetmap.org/wiki/Mapbox)

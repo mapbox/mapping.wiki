@@ -18,7 +18,6 @@
 | OSM Username | **Role** | 
 |------------------|----------|
 |[Shaforenko_Anastasiya](https://www.openstreetmap.org/user/Shaforenko_Anastasiya)| Editor |
-|[Sparrow93](https://www.openstreetmap.org/user/Sparrow93) | Editor | 
 |[Nastassia90](https://www.openstreetmap.org/user/Nastassia90)| Editor |
 |[aliaksandr555612](https://www.openstreetmap.org/user/aliaksandr555612)| Editor|
 |[AliakseiVaranovich](https://www.openstreetmap.org/user/AliakseiVaranovich)| Editor|
@@ -280,7 +279,8 @@
 |[Mamchyts](https://www.openstreetmap.org/user/Mamchyts "osm:user/Mamchyts")|
 |[Romanovich Dzmitry](https://www.openstreetmap.org/user/Romanovich_Dzmitry "osm:user/Romanovich Dzmitry")|
 |[mikachova](https://www.openstreetmap.org/user/mikachova "osm:user/mikachova")|
-|[ihar_zhukavets](https://www.openstreetmap.org/user/ihar_zhukavets)|Editor|
+|[ihar_zhukavets](https://www.openstreetmap.org/user/ihar_zhukavets)|
+|[Sparrow93](https://www.openstreetmap.org/user/Sparrow93) |
 
 
 

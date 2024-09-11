@@ -180,6 +180,7 @@
 |[Helena Polazava](https://www.openstreetmap.org/user/Helena%20Polazava)|Editor|
 |[Andrzej Dzetchyk](https://www.openstreetmap.org/user/Andrzey12)|Editor|
 |[Alesia Ozerava](https://www.openstreetmap.org/user/AlesiaOzerova)|Editor|
+|[Alena Karpenka](https://www.openstreetmap.org/user/alena%20karpenka)|Editor|
 
 ## Previous Team Members
 

@@ -181,6 +181,8 @@
 |[Andrzej Dzetchyk](https://www.openstreetmap.org/user/Andrzey12)|Editor|
 |[Alesia Ozerava](https://www.openstreetmap.org/user/AlesiaOzerova)|Editor|
 |[Alena Karpenka](https://www.openstreetmap.org/user/alena%20karpenka)|Editor|
+|[Iryna Staradub](https://www.openstreetmap.org/user/IrynaStaradub)|Editor|
+|[Maksim Melnikau](https://www.openstreetmap.org/user/Maksim%20Melnikau)|Editor|
 
 ## Previous Team Members
 

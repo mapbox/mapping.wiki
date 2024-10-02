@@ -157,7 +157,6 @@
 |[Gleb Shkurko](https://www.openstreetmap.org/user/Gleb%20Shkurko)|Editor|
 |[Ilya Millerr](https://www.openstreetmap.org/user/Ilya%20Millerr)|Editor|
 |[InnaSumskaya](https://www.openstreetmap.org/user/InnaSumskaya)|Editor|
-|[Salimtina](https://www.openstreetmap.org/user/Salimtina)|Editor|
 |[Kseniya_Nekrasava](https://www.openstreetmap.org/user/Kseniya_Nekrasava)|Editor|
 |[Marildv](https://www.openstreetmap.org/user/Marildv)|Editor|
 |[Misha Boiarkin](https://www.openstreetmap.org/user/Misha%20Boiarkin)|Editor|
@@ -183,6 +182,8 @@
 |[Alena Karpenka](https://www.openstreetmap.org/user/alena%20karpenka)|Editor|
 |[Iryna Staradub](https://www.openstreetmap.org/user/IrynaStaradub)|Editor|
 |[Maksim Melnikau](https://www.openstreetmap.org/user/Maksim%20Melnikau)|Editor|
+|[DaryaTsemruk](https://www.openstreetmap.org/user/DaryaTsemruk)|Editor|
+|[Katsiaryna Shyndzikava](https://www.openstreetmap.org/user/Katsiaryna%20Shyndzikava)|Editor|
 
 ## Previous Team Members
 

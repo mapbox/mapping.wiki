@@ -187,6 +187,8 @@
 |[RamanYukhnevich](https://www.openstreetmap.org/user/RamanYukhnevich)|Editor|
 |[Roman Vasiukevich](https://www.openstreetmap.org/user/Roman%20Vasiukevich)|Editor|
 |[Palina Markina](https://www.openstreetmap.org/user/Palina%20Markina)|Editor|
+|[Vlad1mir](https://www.openstreetmap.org/user/Vlad1mir)|Editor|
+|[Iaaneed](https://www.openstreetmap.org/user/Iaaneed)|Editor|
 
 ## Previous Team Members
 

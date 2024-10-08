@@ -184,7 +184,7 @@
 |[DaryaTsemruk](https://www.openstreetmap.org/user/DaryaTsemruk)|Editor|
 |[Katsiaryna Shyndzikava](https://www.openstreetmap.org/user/Katsiaryna%20Shyndzikava)|Editor|
 |[Yuliya Surta](https://www.openstreetmap.org/user/YuliyaSurta)|Editor|
-|[Roman Yukhnevich](https://www.openstreetmap.org/user/Roman%20Yukhnevich)|Editor|
+|[RamanYukhnevich](https://www.openstreetmap.org/user/RamanYukhnevich)|Editor|
 |[Roman Vasiukevich](https://www.openstreetmap.org/user/Roman%20Vasiukevich)|Editor|
 |[Palina Markina](https://www.openstreetmap.org/user/Palina%20Markina)|Editor|
 

@@ -20,7 +20,6 @@
 |[Shaforenko_Anastasiya](https://www.openstreetmap.org/user/Shaforenko_Anastasiya)| Editor |
 |[Nastassia90](https://www.openstreetmap.org/user/Nastassia90)| Editor |
 |[aliaksandr555612](https://www.openstreetmap.org/user/aliaksandr555612)| Editor|
-|[AliakseiVaranovich](https://www.openstreetmap.org/user/AliakseiVaranovich)| Editor|
 |[NastyaSheremet](https://www.openstreetmap.org/user/NastyaSheremet)|Editor|
 |[Anastasiya_Vakulich](https://www.openstreetmap.org/user/Anastasiya_Vakulich)|Editor|
 |[Drewarner](https://www.openstreetmap.org/user/Drewarner)|Editor|
@@ -189,6 +188,7 @@
 |[Palina Markina](https://www.openstreetmap.org/user/Palina%20Markina)|Editor|
 |[Vlad1mir](https://www.openstreetmap.org/user/Vlad1mir)|Editor|
 |[Iaaneed](https://www.openstreetmap.org/user/Iaaneed)|Editor|
+|[Vitalina Hryharkevich](https://www.openstreetmap.org/user/Vitalina%20Hryharkevich)| Editor|
 
 ## Previous Team Members
 
@@ -292,6 +292,7 @@
 |[ihar_zhukavets](https://www.openstreetmap.org/user/ihar_zhukavets)|
 |[Sparrow93](https://www.openstreetmap.org/user/Sparrow93) |
 |[Ekaterina Butskevich](https://www.openstreetmap.org/user/Ekaterina%20Butskevich)|Editor|
+|[AliakseiVaranovich](https://www.openstreetmap.org/user/AliakseiVaranovich)| Editor|
 
 
 

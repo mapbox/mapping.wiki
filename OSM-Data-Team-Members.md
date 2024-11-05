@@ -189,7 +189,7 @@
 |[Iaaneed](https://www.openstreetmap.org/user/Iaaneed)|Editor|
 |[Vitalina Hryharkevich](https://www.openstreetmap.org/user/Vitalina%20Hryharkevich)| Editor|
 |[Catherine Kachan](https://www.openstreetmap.org/user/Catherine%20Kachan)| Editor|
-
+|[Maryna Patsevich](https://www.openstreetmap.org/user/marinapatsevich)|Editor|
 ## Previous Team Members
 
 | OSM user |

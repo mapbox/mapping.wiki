@@ -191,6 +191,8 @@
 |[Catherine Kachan](https://www.openstreetmap.org/user/Catherine%20Kachan)| Editor|
 |[Maryna Patsevich](https://www.openstreetmap.org/user/marinapatsevich)|Editor|
 |[Gleb Artyomenko](https://www.openstreetmap.org/user/Gleb_Artyomenko)|Editor|
+|[Siarhei Salauyou](https://www.openstreetmap.org/user/Siarhei%20Salauyou)|Editor|
+|[Viktoriia Frolova](https://www.openstreetmap.org/user/viktoriia_frolova)|Editor|
 
 ## Previous Team Members
 

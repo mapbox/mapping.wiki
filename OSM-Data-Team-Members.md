@@ -187,7 +187,7 @@
 |[Vitalina Hryharkevich](https://www.openstreetmap.org/user/Vitalina%20Hryharkevich)| Editor|
 |[Catherine Kachan](https://www.openstreetmap.org/user/Catherine%20Kachan)| Editor|
 |[marinapatsevich](https://www.openstreetmap.org/user/marinapatsevich)|Editor|
-|[Gleb Artyomenko](https://www.openstreetmap.org/user/Gleb_Artyomenko)|Editor|
+|[Gleb_Artyomenko](https://www.openstreetmap.org/user/Gleb_Artyomenko)|Editor|
 |[Siarhei Salauyou](https://www.openstreetmap.org/user/Siarhei%20Salauyou)|Editor|
 |[viktoriia_frolova](https://www.openstreetmap.org/user/viktoriia_frolova)|Editor|
 |[AliaksandrSvirydau](https://www.openstreetmap.org/user/AliaksandrSvirydau)|Editor|

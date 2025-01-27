@@ -104,13 +104,11 @@
 |[Yuliya_Pashkouskaya](https://www.openstreetmap.org/user/Yuliya_Pashkouskaya)|Editor|
 |[EugeneBurak](https://www.openstreetmap.org/user/EugeneBurak)|Editor|
 |[Ivan Shunto](https://www.openstreetmap.org/user/Ivan%20Shunto)|Editor|
-|[Uladzimir Safonau](https://www.openstreetmap.org/user/Uladzimir%20Safonau)|Editor|
 |[aliaksandra_sauko](https://www.openstreetmap.org/user/aliaksandra_sauko)|Editor|
 |[Okatsuro](https://www.openstreetmap.org/user/Okatsuro)|Editor|
 |[Vlad07Martinovich](https://www.openstreetmap.org/user/Vlad07Martinovich)|Editor|
 |[yuliya_plyhauka](https://www.openstreetmap.org/user/yuliya_plyhauka)|Editor|
 |[Wlasovvladimir1385](https://www.openstreetmap.org/user/Wlasovvladimir1385)|Editor|
-|[Maria Dzialendzik](https://www.openstreetmap.org/user/Maria%20Dzialendzik)|Editor|
 |[LBond93](https://www.openstreetmap.org/user/LBond93)|Editor|
 |[AskingAndrea](https://www.openstreetmap.org/user/AskingAndrea)|Editor|
 |[Anton Valodzin](https://www.openstreetmap.org/user/Anton%20Valodzin)|Editor|
@@ -179,8 +177,6 @@
 |[AliaksandrSvirydau](https://www.openstreetmap.org/user/AliaksandrSvirydau)|Editor|
 |[Artur Mazan](https://www.openstreetmap.org/user/Artur%20Mazan)|Editor|
 |[Viachaslau Vasilyeu](https://www.openstreetmap.org/user/Viachaslau%20Vasilyeu)|Editor|
-|[anastasiyatsetsiannikava](https://www.openstreetmap.org/user/anastasiyatsetsiannikava)|Editor|
-|[viktorstorozhenko](https://www.openstreetmap.org/user/viktorstorozhenko)|Editor|
 |[Maryia Shyshkavets](https://www.openstreetmap.org/user/Maryia%20Shyshkavets)|Editor|
 |[Artur Laryonau](https://www.openstreetmap.org/user/Artur%20Laryonau)|Editor|
 |[Krystsina Sidorchyk](https://www.openstreetmap.org/user/Krystsina%20Sidorchyk)|Editor|
@@ -311,10 +307,10 @@
 |[Vladislav_Shelemekh](https://www.openstreetmap.org/user/Vladislav_Shelemekh)|Editor|
 |[Vady_Dubovets](https://www.openstreetmap.org/user/Vady_Dubovets)|Editor|
 |[Vera_D](https://www.openstreetmap.org/user/Vera_D)|Editor|
-
-
-
-
+|[Uladzimir Safonau](https://www.openstreetmap.org/user/Uladzimir%20Safonau)|Editor|
+|[Maria Dzialendzik](https://www.openstreetmap.org/user/Maria%20Dzialendzik)|Editor|
+|[anastasiyatsetsiannikava](https://www.openstreetmap.org/user/anastasiyatsetsiannikava)|Editor|
+|[viktorstorozhenko](https://www.openstreetmap.org/user/viktorstorozhenko)|Editor|
 
 
 

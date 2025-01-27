@@ -188,7 +188,7 @@
 |[Maksim Hr](https://www.openstreetmap.org/user/Maksim%20Hr)|Editor|
 |[Alena Taran](https://www.openstreetmap.org/user/Alena%20Taran)|Editor|
 |[Yuliya Petrash](https://www.openstreetmap.org/user/Yuliya%20Petrash)|Editor|
-
+|[Tatsiana Ivanova](https://www.openstreetmap.org/user/Tatsiana%20Ivanova)|Editor|
 
 
 ## Previous Team Members

@@ -166,7 +166,6 @@
 |[squeaker_andrus](https://www.openstreetmap.org/user/squeaker_andrus)|Editor|
 |[LarysaBiah](https://www.openstreetmap.org/user/LarysaBiah)|Editor|
 |[Christina Karchynskaya](https://www.openstreetmap.org/user/Christina%20Karchynskaya)|Editor|
-|[panchmik](https://www.openstreetmap.org/user/panchmik)|Editor|
 |[Katsiaryna_bus](https://www.openstreetmap.org/user/Katsiaryna_bus)|Editor|
 |[Helena Polazava](https://www.openstreetmap.org/user/Helena%20Polazava)|Editor|
 |[Andrzey12](https://www.openstreetmap.org/user/Andrzey12)|Editor|
@@ -311,7 +310,7 @@
 |[aliaksandr555612](https://www.openstreetmap.org/user/aliaksandr555612)| Editor|
 |[Roman Vasiukevich](https://www.openstreetmap.org/user/Roman%20Vasiukevich)|Editor|
 |[MaqIMap](https://www.openstreetmap.org/user/MaqIMap)|Editor|
-
+|[panchmik](https://www.openstreetmap.org/user/panchmik)|Editor|
 
 
 

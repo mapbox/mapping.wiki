@@ -187,6 +187,9 @@
 |[Yury Yalenski](https://www.openstreetmap.org/user/Yury%20Yalenski)|Editor|
 |[Maksim Hr](https://www.openstreetmap.org/user/Maksim%20Hr)|Editor|
 |[Alena Taran](https://www.openstreetmap.org/user/Alena%20Taran)|Editor|
+|[Yuliya Petrash](https://www.openstreetmap.org/user/Yuliya%20Petrash)|Editor|
+
+
 
 ## Previous Team Members
 

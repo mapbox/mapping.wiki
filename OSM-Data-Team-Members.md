@@ -43,7 +43,6 @@
 |[uladzislau_yakuta](https://www.openstreetmap.org/user/uladzislau_yakuta)|Editor|
 |[Valeria Yukovich](https://www.openstreetmap.org/user/Valeria%20Yukovich)|Editor|
 |[Vadzim Rahouski](https://www.openstreetmap.org/user/Vadzim%20Rahouski)|Editor|
-|[MaqIMap](https://www.openstreetmap.org/user/MaqIMap)|Editor|
 |[volha_kryvanos](https://www.openstreetmap.org/user/volha_kryvanos)|Editor|
 |[Yana Lauryk](https://www.openstreetmap.org/user/Yana%20Lauryk)|Editor|
 |[jmty8](https://www.openstreetmap.org/user/jmty8)|Editor|
@@ -311,7 +310,7 @@
 |[Nadia Bunevich](https://www.openstreetmap.org/user/Nadia%20Bunevich)|Editor|
 |[aliaksandr555612](https://www.openstreetmap.org/user/aliaksandr555612)| Editor|
 |[Roman Vasiukevich](https://www.openstreetmap.org/user/Roman%20Vasiukevich)|Editor|
-
+|[MaqIMap](https://www.openstreetmap.org/user/MaqIMap)|Editor|
 
 
 

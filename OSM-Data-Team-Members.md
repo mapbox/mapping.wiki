@@ -121,11 +121,8 @@
 |[LBond93](https://www.openstreetmap.org/user/LBond93)|Editor|
 |[AskingAndrea](https://www.openstreetmap.org/user/AskingAndrea)|Editor|
 |[Anton Valodzin](https://www.openstreetmap.org/user/Anton%20Valodzin)|Editor|
-|[pzzvz](https://www.openstreetmap.org/user/pzzvz)|Editor|
 |[Catherine Sarokina](https://www.openstreetmap.org/user/Catherine%20Sarokina)|Editor|
 |[Hutouski](https://www.openstreetmap.org/user/Hutouski)|Editor|
-|[Dzmitry K](https://www.openstreetmap.org/user/Dzmitry%20K)|Editor|
-|[annakulikowa](https://www.openstreetmap.org/user/annakulikowa)|Editor|
 |[Boogaloo Gee](https://www.openstreetmap.org/user/Boogaloo%20Gee)|Editor|
 |[IlyaZaprudski](https://www.openstreetmap.org/user/IlyaZaprudski)|Editor|
 |[KostyaZAyAc](https://www.openstreetmap.org/user/KostyaZAyAc)|Editor|
@@ -311,9 +308,9 @@
 |[Roman Vasiukevich](https://www.openstreetmap.org/user/Roman%20Vasiukevich)|Editor|
 |[MaqIMap](https://www.openstreetmap.org/user/MaqIMap)|Editor|
 |[panchmik](https://www.openstreetmap.org/user/panchmik)|Editor|
-
-
-
+|[pzzvz](https://www.openstreetmap.org/user/pzzvz)|Editor|
+|[Dzmitry K](https://www.openstreetmap.org/user/Dzmitry%20K)|Editor|
+|[annakulikowa](https://www.openstreetmap.org/user/annakulikowa)|Editor|
 
 
 

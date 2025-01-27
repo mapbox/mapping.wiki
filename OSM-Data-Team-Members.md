@@ -80,10 +80,8 @@
 |[andrei_ptk](https://www.openstreetmap.org/user/andrei_ptk)|Editor|
 |[AndreiTalpinski](https://www.openstreetmap.org/user/AndreiTalpinski)|Editor|
 |[Arscen](https://www.openstreetmap.org/user/Arscen)|Editor|
-|[Artsiom29](https://www.openstreetmap.org/user/Artsiom29)|Editor|
 |[NDI96](https://www.openstreetmap.org/user/NDI96)|Editor|
 |[Dzianis_Dzemidovich](https://www.openstreetmap.org/user/Dzianis_Dzemidovich)|Editor|
-|[DianaDemchuk](https://www.openstreetmap.org/user/DianaDemchuk)|Editor|
 |[dzmitry_kozel](https://www.openstreetmap.org/user/dzmitry_kozel)|Editor|
 |[Dzmitry Melnik](https://www.openstreetmap.org/user/Dzmitry%20Melnik)|Editor|
 |[Dzmitry Mikhasko](https://www.openstreetmap.org/user/Dzmitry%20Mikhasko)|Editor|
@@ -93,17 +91,12 @@
 |[Cape8](https://www.openstreetmap.org/user/Cape8)|Editor|
 |[M1zy](https://www.openstreetmap.org/user/M1zy)|Editor|
 |[kirsing](https://www.openstreetmap.org/user/kirsing)|Editor|
-|[kolasau](https://www.openstreetmap.org/user/kolasau)|Editor|
 |[Mary Lukhverchyk](https://www.openstreetmap.org/user/Mary%20Lukhverchyk)|Editor|
-|[Nikita Aldokhin](https://www.openstreetmap.org/user/Nikita%20Aldokhin)|Editor|
 |[SergeyM52](https://www.openstreetmap.org/user/SergeyM52)|Editor|
 |[Siarhei Vidzibor](https://www.openstreetmap.org/user/Siarhei%20Vidzibor)|Editor|
 |[Sonya_Trakala](https://www.openstreetmap.org/user/Sonya_Trakala)|Editor|
 |[Tessabrs](https://www.openstreetmap.org/user/Tessabrs)|Editor|
 |[VLaaDzislau](https://www.openstreetmap.org/user/VLaaDzislau)|Editor|
-|[Vladislav_Shelemekh](https://www.openstreetmap.org/user/Vladislav_Shelemekh)|Editor|
-|[Vady_Dubovets](https://www.openstreetmap.org/user/Vady_Dubovets)|Editor|
-|[Vera_D](https://www.openstreetmap.org/user/Vera_D)|Editor|
 |[Victoria Timofeeva](https://www.openstreetmap.org/user/Victoria%20Timofeeva)|Editor|
 |[Victoria Tarankova](https://www.openstreetmap.org/user/Victoria%20Tarankova)|Editor|
 |[Yaraslau Yatskouski](https://www.openstreetmap.org/user/Yaraslau%20Yatskouski)|Editor|
@@ -311,13 +304,13 @@
 |[pzzvz](https://www.openstreetmap.org/user/pzzvz)|Editor|
 |[Dzmitry K](https://www.openstreetmap.org/user/Dzmitry%20K)|Editor|
 |[annakulikowa](https://www.openstreetmap.org/user/annakulikowa)|Editor|
-
-
-
-
-
-
-
+|[Artsiom29](https://www.openstreetmap.org/user/Artsiom29)|Editor|
+|[DianaDemchuk](https://www.openstreetmap.org/user/DianaDemchuk)|Editor|
+|[kolasau](https://www.openstreetmap.org/user/kolasau)|Editor|
+|[Nikita Aldokhin](https://www.openstreetmap.org/user/Nikita%20Aldokhin)|Editor|
+|[Vladislav_Shelemekh](https://www.openstreetmap.org/user/Vladislav_Shelemekh)|Editor|
+|[Vady_Dubovets](https://www.openstreetmap.org/user/Vady_Dubovets)|Editor|
+|[Vera_D](https://www.openstreetmap.org/user/Vera_D)|Editor|
 
 
 

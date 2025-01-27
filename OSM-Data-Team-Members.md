@@ -310,7 +310,7 @@
 |[Ekaterina Butskevich](https://www.openstreetmap.org/user/Ekaterina%20Butskevich)|Editor|
 |[AliakseiVaranovich](https://www.openstreetmap.org/user/AliakseiVaranovich)| Editor|
 |[Pavel Aliakseyenka](https://www.openstreetmap.org/user/Pavel%20Aliakseyenka)|Editor|
-
+|[Nadia Bunevich](https://www.openstreetmap.org/user/Nadia%20Bunevich)|Editor|
 
 
 

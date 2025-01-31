@@ -178,7 +178,6 @@
 |[Artur Mazan](https://www.openstreetmap.org/user/Artur%20Mazan)|Editor|
 |[Viachaslau Vasilyeu](https://www.openstreetmap.org/user/Viachaslau%20Vasilyeu)|Editor|
 |[Maryia Shyshkavets](https://www.openstreetmap.org/user/Maryia%20Shyshkavets)|Editor|
-|[Artur Laryonau](https://www.openstreetmap.org/user/Artur%20Laryonau)|Editor|
 |[Krystsina Sidorchyk](https://www.openstreetmap.org/user/Krystsina%20Sidorchyk)|Editor|
 |[aliaksandrl](https://www.openstreetmap.org/user/aliaksandrl)|Editor|
 |[AnyaNiko](https://www.openstreetmap.org/user/AnyaNiko)|Editor|

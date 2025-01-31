@@ -185,8 +185,6 @@
 |[Nadzeya9](https://www.openstreetmap.org/user/Nadzeya9)|Editor|
 |[MaksimDanilau](https://www.openstreetmap.org/user/MaksimDanilau)|Editor|
 |[Yury Yalenski](https://www.openstreetmap.org/user/Yury%20Yalenski)|Editor|
-|[Maksim Hr](https://www.openstreetmap.org/user/Maksim%20Hr)|Editor|
-|[Alena Taran](https://www.openstreetmap.org/user/Alena%20Taran)|Editor|
 |[Yuliya Petrash](https://www.openstreetmap.org/user/Yuliya%20Petrash)|Editor|
 |[Tatsiana Ivanova](https://www.openstreetmap.org/user/Tatsiana%20Ivanova)|Editor|
 

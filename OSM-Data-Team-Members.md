@@ -187,6 +187,8 @@
 |[Yuliya Petrash](https://www.openstreetmap.org/user/Yuliya%20Petrash)|Editor|
 |[Tatsiana Ivanova](https://www.openstreetmap.org/user/Tatsiana%20Ivanova)|Editor|
 |[Yauheni Petushkevich](https://www.openstreetmap.org/user/yauheni_petushkevich)|Editor|
+|[Alena Pataenka](https://www.openstreetmap.org/user/HelenPataneika)|Editor|
+|[Dzmitry Lebedzev](https://www.openstreetmap.org/user/DimaLebedev)|Editor|
 
 
 ## Previous Team Members

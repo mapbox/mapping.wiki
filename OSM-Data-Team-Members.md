@@ -189,6 +189,8 @@
 |[Yauheni Petushkevich](https://www.openstreetmap.org/user/yauheni_petushkevich)|Editor|
 |[Alena Pataenka](https://www.openstreetmap.org/user/HelenPataneika)|Editor|
 |[Dzmitry Lebedzev](https://www.openstreetmap.org/user/DimaLebedev)|Editor|
+|[Stsiapan Mikhnouski](https://www.openstreetmap.org/user/StsiapanMikhnouski)|Editor|
+|[Veranika Rynkevich](https://www.openstreetmap.org/user/Veranika%20Rynkevich)|Editor|
 
 
 ## Previous Team Members

@@ -190,6 +190,7 @@
 |[Dzmitry Lebedzev](https://www.openstreetmap.org/user/DimaLebedev)|Editor|
 |[Stsiapan Mikhnouski](https://www.openstreetmap.org/user/StsiapanMikhnouski)|Editor|
 |[Veranika Rynkevich](https://www.openstreetmap.org/user/Veranika%20Rynkevich)|Editor|
+|[mikita_paloika](https://www.openstreetmap.org/user/mikita_paloika)|Editor|
 
 
 ## Previous Team Members

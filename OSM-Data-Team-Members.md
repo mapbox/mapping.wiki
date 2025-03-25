@@ -144,7 +144,6 @@
 |[Наташа Гончарик](https://www.openstreetmap.org/user/%D0%9D%D0%B0%D1%82%D0%B0%D1%88%D0%B0%20%D0%93%D0%BE%D0%BD%D1%87%D0%B0%D1%80%D0%B8%D0%BA)|Editor|
 |[tatsiana-krauchanka](https://www.openstreetmap.org/user/tatsiana-krauchanka)|Editor|
 |[Vladislav Konoplev](https://www.openstreetmap.org/user/Vladislav%20Konoplev)|Editor|
-|[Viktoriaglu998](https://www.openstreetmap.org/user/Viktoriaglu998)|Editor|
 |[vikakohnyuk](https://www.openstreetmap.org/user/vikakohnyuk)|Editor|
 |[Viktoryia11](https://www.openstreetmap.org/user/Viktoryia11)|Editor|
 |[zelenol](https://www.openstreetmap.org/user/zelenol)|Editor|
@@ -294,28 +293,29 @@
 |[mikachova](https://www.openstreetmap.org/user/mikachova "osm:user/mikachova")|
 |[ihar_zhukavets](https://www.openstreetmap.org/user/ihar_zhukavets)|
 |[Sparrow93](https://www.openstreetmap.org/user/Sparrow93) |
-|[Ekaterina Butskevich](https://www.openstreetmap.org/user/Ekaterina%20Butskevich)|Editor|
-|[AliakseiVaranovich](https://www.openstreetmap.org/user/AliakseiVaranovich)| Editor|
-|[Pavel Aliakseyenka](https://www.openstreetmap.org/user/Pavel%20Aliakseyenka)|Editor|
-|[Nadia Bunevich](https://www.openstreetmap.org/user/Nadia%20Bunevich)|Editor|
-|[aliaksandr555612](https://www.openstreetmap.org/user/aliaksandr555612)| Editor|
-|[Roman Vasiukevich](https://www.openstreetmap.org/user/Roman%20Vasiukevich)|Editor|
-|[MaqIMap](https://www.openstreetmap.org/user/MaqIMap)|Editor|
-|[panchmik](https://www.openstreetmap.org/user/panchmik)|Editor|
-|[pzzvz](https://www.openstreetmap.org/user/pzzvz)|Editor|
-|[Dzmitry K](https://www.openstreetmap.org/user/Dzmitry%20K)|Editor|
-|[annakulikowa](https://www.openstreetmap.org/user/annakulikowa)|Editor|
-|[Artsiom29](https://www.openstreetmap.org/user/Artsiom29)|Editor|
-|[DianaDemchuk](https://www.openstreetmap.org/user/DianaDemchuk)|Editor|
-|[kolasau](https://www.openstreetmap.org/user/kolasau)|Editor|
-|[Nikita Aldokhin](https://www.openstreetmap.org/user/Nikita%20Aldokhin)|Editor|
-|[Vladislav_Shelemekh](https://www.openstreetmap.org/user/Vladislav_Shelemekh)|Editor|
-|[Vady_Dubovets](https://www.openstreetmap.org/user/Vady_Dubovets)|Editor|
-|[Vera_D](https://www.openstreetmap.org/user/Vera_D)|Editor|
-|[Uladzimir Safonau](https://www.openstreetmap.org/user/Uladzimir%20Safonau)|Editor|
-|[Maria Dzialendzik](https://www.openstreetmap.org/user/Maria%20Dzialendzik)|Editor|
-|[anastasiyatsetsiannikava](https://www.openstreetmap.org/user/anastasiyatsetsiannikava)|Editor|
-|[viktorstorozhenko](https://www.openstreetmap.org/user/viktorstorozhenko)|Editor|
+|[Ekaterina Butskevich](https://www.openstreetmap.org/user/Ekaterina%20Butskevich)|
+|[AliakseiVaranovich](https://www.openstreetmap.org/user/AliakseiVaranovich)|
+|[Pavel Aliakseyenka](https://www.openstreetmap.org/user/Pavel%20Aliakseyenka)|
+|[Nadia Bunevich](https://www.openstreetmap.org/user/Nadia%20Bunevich)|
+|[aliaksandr555612](https://www.openstreetmap.org/user/aliaksandr555612)|
+|[Roman Vasiukevich](https://www.openstreetmap.org/user/Roman%20Vasiukevich)|
+|[MaqIMap](https://www.openstreetmap.org/user/MaqIMap)|
+|[panchmik](https://www.openstreetmap.org/user/panchmik)|
+|[pzzvz](https://www.openstreetmap.org/user/pzzvz)|
+|[Dzmitry K](https://www.openstreetmap.org/user/Dzmitry%20K)|
+|[annakulikowa](https://www.openstreetmap.org/user/annakulikowa)|
+|[Artsiom29](https://www.openstreetmap.org/user/Artsiom29)|
+|[DianaDemchuk](https://www.openstreetmap.org/user/DianaDemchuk)|
+|[kolasau](https://www.openstreetmap.org/user/kolasau)|
+|[Nikita Aldokhin](https://www.openstreetmap.org/user/Nikita%20Aldokhin)|
+|[Vladislav_Shelemekh](https://www.openstreetmap.org/user/Vladislav_Shelemekh)|
+|[Vady_Dubovets](https://www.openstreetmap.org/user/Vady_Dubovets)|
+|[Vera_D](https://www.openstreetmap.org/user/Vera_D)|
+|[Uladzimir Safonau](https://www.openstreetmap.org/user/Uladzimir%20Safonau)|
+|[Maria Dzialendzik](https://www.openstreetmap.org/user/Maria%20Dzialendzik)|
+|[anastasiyatsetsiannikava](https://www.openstreetmap.org/user/anastasiyatsetsiannikava)|
+|[viktorstorozhenko](https://www.openstreetmap.org/user/viktorstorozhenko)|
+|[Viktoriaglu998](https://www.openstreetmap.org/user/Viktoriaglu998)|
 
 
 

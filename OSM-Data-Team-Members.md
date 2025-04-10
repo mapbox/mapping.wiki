@@ -192,6 +192,7 @@
 |[Veranika Rynkevich](https://www.openstreetmap.org/user/Veranika%20Rynkevich)|Editor|
 |[mikita_paloika](https://www.openstreetmap.org/user/mikita_paloika)|Editor|
 |[pavelito](https://www.openstreetmap.org/user/pavelito)|Editor|
+|[Iryna Sankevich](https://www.openstreetmap.org/user/Iryna%20Sankevich)|Editor|
 
 
 ## Previous Team Members

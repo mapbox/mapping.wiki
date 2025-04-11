@@ -32,7 +32,6 @@
 |[KarinaLis](https://www.openstreetmap.org/user/KarinaLis)|Editor|
 |[EkaterinaStepurko](https://www.openstreetmap.org/user/EkaterinaStepurko)|Editor|
 |[Kiryl Bochan](https://www.openstreetmap.org/user/Kiryl%20Bochan)|Editor|
-|[Ksushas](https://www.openstreetmap.org/user/Ksushas)|Editor|
 |[KVI0n](https://www.openstreetmap.org/user/KVI0n)|Editor|
 |[Maksim Hradaboyeu](https://www.openstreetmap.org/user/Maksim%20Hradaboyeu)|Editor|
 |[Maksim Sazanovich](https://www.openstreetmap.org/user/Maksim%20Sazanovich)|Editor|
@@ -319,7 +318,7 @@
 |[viktorstorozhenko](https://www.openstreetmap.org/user/viktorstorozhenko)|
 |[Viktoriaglu998](https://www.openstreetmap.org/user/Viktoriaglu998)|
 |[volha_kryvanos](https://www.openstreetmap.org/user/volha_kryvanos)|Editor|
-
+|[Ksushas](https://www.openstreetmap.org/user/Ksushas)|Editor|
 
 
 

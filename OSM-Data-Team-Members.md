@@ -191,6 +191,8 @@
 |[mikita_paloika](https://www.openstreetmap.org/user/mikita_paloika)|Editor|
 |[pavelito](https://www.openstreetmap.org/user/pavelito)|Editor|
 |[Iryna Sankevich](https://www.openstreetmap.org/user/Iryna%20Sankevich)|Editor|
+|[Hanna Volkava](https://www.openstreetmap.org/user/Hanna%20Volkava)|Editor|
+|[Hnidko2](https://www.openstreetmap.org/user/Hnidko2)|Editor|
 
 
 ## Previous Team Members

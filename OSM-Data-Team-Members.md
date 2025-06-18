@@ -184,10 +184,7 @@
 |[Yuliya Petrash](https://www.openstreetmap.org/user/Yuliya%20Petrash)|Editor|
 |[Tatsiana Ivanova](https://www.openstreetmap.org/user/Tatsiana%20Ivanova)|Editor|
 |[Yauheni Petushkevich](https://www.openstreetmap.org/user/yauheni_petushkevich)|Editor|
-|[Alena Pataenka](https://www.openstreetmap.org/user/HelenPataneika)|Editor|
 |[Dzmitry Lebedzev](https://www.openstreetmap.org/user/DimaLebedev)|Editor|
-|[Stsiapan Mikhnouski](https://www.openstreetmap.org/user/StsiapanMikhnouski)|Editor|
-|[Veranika Rynkevich](https://www.openstreetmap.org/user/Veranika%20Rynkevich)|Editor|
 |[mikita_paloika](https://www.openstreetmap.org/user/mikita_paloika)|Editor|
 |[pavelito](https://www.openstreetmap.org/user/pavelito)|Editor|
 |[Iryna Sankevich](https://www.openstreetmap.org/user/Iryna%20Sankevich)|Editor|
@@ -321,10 +318,9 @@
 |[Viktoriaglu998](https://www.openstreetmap.org/user/Viktoriaglu998)|
 |[volha_kryvanos](https://www.openstreetmap.org/user/volha_kryvanos)|Editor|
 |[Ksushas](https://www.openstreetmap.org/user/Ksushas)|Editor|
-
-
-
-
+|[Alena Pataenka](https://www.openstreetmap.org/user/HelenPataneika)|Editor|
+|[Stsiapan Mikhnouski](https://www.openstreetmap.org/user/StsiapanMikhnouski)|Editor|
+|[Veranika Rynkevich](https://www.openstreetmap.org/user/Veranika%20Rynkevich)|Editor|
 
 
 

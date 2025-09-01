@@ -191,6 +191,7 @@
 |[Hanna Volkava](https://www.openstreetmap.org/user/Hanna%20Volkava)|Editor|
 |[Hnidko2](https://www.openstreetmap.org/user/Hnidko2)|Editor|
 |[AndreiFurs](https://www.openstreetmap.org/user/AndreiFurs)|Editor|
+|[Yuliya Bokhan](https://www.openstreetmap.org/user/Yuliya%20Bokhan)|Editor|
 
 ## Previous Team Members
 

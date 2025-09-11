@@ -192,6 +192,7 @@
 |[Hnidko2](https://www.openstreetmap.org/user/Hnidko2)|Editor|
 |[AndreiFurs](https://www.openstreetmap.org/user/AndreiFurs)|Editor|
 |[Yuliya Bokhan](https://www.openstreetmap.org/user/Yuliya%20Bokhan)|Editor|
+|[Viktoryia Bystrytskaya](https://www.openstreetmap.org/user/Viktoryia%20Bystrytskaya)|Editor|
 
 ## Previous Team Members
 

@@ -157,7 +157,6 @@
 |[AlesiaOzerova](https://www.openstreetmap.org/user/AlesiaOzerova)|Editor|
 |[alena karpenka](https://www.openstreetmap.org/user/alena%20karpenka)|Editor|
 |[IrynaStaradub](https://www.openstreetmap.org/user/IrynaStaradub)|Editor|
-|[Maksim Melnikau](https://www.openstreetmap.org/user/Maksim%20Melnikau)|Editor|
 |[DaryaTsemruk](https://www.openstreetmap.org/user/DaryaTsemruk)|Editor|
 |[Katsiaryna Shyndzikava](https://www.openstreetmap.org/user/Katsiaryna%20Shyndzikava)|Editor|
 |[YuliyaSurta](https://www.openstreetmap.org/user/YuliyaSurta)|Editor|
@@ -166,7 +165,6 @@
 |[Vlad1mir](https://www.openstreetmap.org/user/Vlad1mir)|Editor|
 |[Iaaneed](https://www.openstreetmap.org/user/Iaaneed)|Editor|
 |[Vitalina Hryharkevich](https://www.openstreetmap.org/user/Vitalina%20Hryharkevich)| Editor|
-|[Catherine Kachan](https://www.openstreetmap.org/user/Catherine%20Kachan)| Editor|
 |[marinapatsevich](https://www.openstreetmap.org/user/marinapatsevich)|Editor|
 |[Gleb_Artyomenko](https://www.openstreetmap.org/user/Gleb_Artyomenko)|Editor|
 |[Siarhei Salauyou](https://www.openstreetmap.org/user/Siarhei%20Salauyou)|Editor|
@@ -194,6 +192,7 @@
 |[Yuliya Bokhan](https://www.openstreetmap.org/user/Yuliya%20Bokhan)|Editor|
 |[Viktoryia Bystrytskaya](https://www.openstreetmap.org/user/Viktoryia%20Bystrytskaya)|Editor|
 |[Anna Smolyakova](https://www.openstreetmap.org/user/Anna%20Smolyakova)|Editor|
+|[Liudmila Bareika](https://www.openstreetmap.org/user/liudmila_bareika)|Editor|
 
 ## Previous Team Members
 
@@ -324,10 +323,8 @@
 |[Alena Pataenka](https://www.openstreetmap.org/user/HelenPataneika)|Editor|
 |[Stsiapan Mikhnouski](https://www.openstreetmap.org/user/StsiapanMikhnouski)|Editor|
 |[Veranika Rynkevich](https://www.openstreetmap.org/user/Veranika%20Rynkevich)|Editor|
-
-
-
-
+|[Catherine Kachan](https://www.openstreetmap.org/user/Catherine%20Kachan)| Editor|
+|[Maksim Melnikau](https://www.openstreetmap.org/user/Maksim%20Melnikau)|Editor|
 
 
 

@@ -193,6 +193,7 @@
 |[Viktoryia Bystrytskaya](https://www.openstreetmap.org/user/Viktoryia%20Bystrytskaya)|Editor|
 |[Anna Smolyakova](https://www.openstreetmap.org/user/Anna%20Smolyakova)|Editor|
 |[Liudmila Bareika](https://www.openstreetmap.org/user/liudmila_bareika)|Editor|
+|[Maya Avadzinskaya](https://www.openstreetmap.org/user/Maya%20Avadzinskaya)|Editor|
 
 ## Previous Team Members
 

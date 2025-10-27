@@ -196,6 +196,7 @@
 |[Maya Avadzinskaya](https://www.openstreetmap.org/user/Maya%20Avadzinskaya)|Editor|
 |[Sinevich Ilya](https://www.openstreetmap.org/user/Sinevich%20Ilya)|Editor|
 |[Kanstantsin Bykauskikh](https://www.openstreetmap.org/user/Kanstantsin%20Bykauskikh)|Editor|
+|[Lubisav_Vuyich](https://www.openstreetmap.org/user/Lubisav_Vuyich)|Editor|
 
 ## Previous Team Members
 

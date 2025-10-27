@@ -198,6 +198,7 @@
 |[Kanstantsin Bykauskikh](https://www.openstreetmap.org/user/Kanstantsin%20Bykauskikh)|Editor|
 |[Lubisav_Vuyich](https://www.openstreetmap.org/user/Lubisav_Vuyich)|Editor|
 |[Anya_Ver](https://www.openstreetmap.org/user/Anya_Ver)|Editor|
+|[YanaGrishanovitch](https://www.openstreetmap.org/user/YanaGrishanovitch)|Editor|
 
 ## Previous Team Members
 

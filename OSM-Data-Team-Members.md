@@ -167,7 +167,6 @@
 |[Siarhei Salauyou](https://www.openstreetmap.org/user/Siarhei%20Salauyou)|Editor|
 |[viktoriia_frolova](https://www.openstreetmap.org/user/viktoriia_frolova)|Editor|
 |[AliaksandrSvirydau](https://www.openstreetmap.org/user/AliaksandrSvirydau)|Editor|
-|[Artur Mazan](https://www.openstreetmap.org/user/Artur%20Mazan)|Editor|
 |[Viachaslau Vasilyeu](https://www.openstreetmap.org/user/Viachaslau%20Vasilyeu)|Editor|
 |[Maryia Shyshkavets](https://www.openstreetmap.org/user/Maryia%20Shyshkavets)|Editor|
 |[Krystsina Sidorchyk](https://www.openstreetmap.org/user/Krystsina%20Sidorchyk)|Editor|
@@ -334,6 +333,7 @@
 |[Katsiaryna_bus](https://www.openstreetmap.org/user/Katsiaryna_bus)|Editor|
 |[Iveta_vas](https://www.openstreetmap.org/user/Iveta_vas)|Editor|
 |[RamanKazadoi](https://www.openstreetmap.org/user/RamanKazadoi)|Editor|
+|[Artur Mazan](https://www.openstreetmap.org/user/Artur%20Mazan)|Editor|
 
 
 

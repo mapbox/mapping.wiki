@@ -199,6 +199,8 @@
 |[Lubisav_Vuyich](https://www.openstreetmap.org/user/Lubisav_Vuyich)|Editor|
 |[Anya_Ver](https://www.openstreetmap.org/user/Anya_Ver)|Editor|
 |[YanaGrishanovitch](https://www.openstreetmap.org/user/YanaGrishanovitch)|Editor|
+|[ArtsN](https://www.openstreetmap.org/user/ArtsN)|Editor|
+|[Timur Gamidov](https://www.openstreetmap.org/user/Timur%20Gamidov)|Editor|
 
 ## Previous Team Members
 

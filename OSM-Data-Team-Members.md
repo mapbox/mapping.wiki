@@ -49,7 +49,6 @@
 |[ArtеmSurovitsky](https://www.openstreetmap.org/user/Art%D0%B5mSurovitsky)|Editor|
 |[dz_shpironak](https://www.openstreetmap.org/user/dz_shpironak)|Editor|
 |[di5order](https://www.openstreetmap.org/user/di5order)|Editor|
-|[Iveta_vas](https://www.openstreetmap.org/user/Iveta_vas)|Editor|
 |[Katsiaryna Bazhankova](https://www.openstreetmap.org/user/Katsiaryna%20Bazhankova)|Editor|
 |[aliaksei_boldyrau](https://www.openstreetmap.org/user/aliaksei_boldyrau)|Editor|
 |[rittoch](https://www.openstreetmap.org/user/rittoch)|Editor|
@@ -60,7 +59,6 @@
 |[NastassiaKalesnikava](https://www.openstreetmap.org/user/NastassiaKalesnikava)|Editor|
 |[Nikita Kundelev](https://www.openstreetmap.org/user/Nikita%20Kundelev)|Editor|
 |[Aleh Aliakseyenka](http://www.openstreetmap.org/user/Aleh%20Aliakseyenka)|Editor|
-|[RamanKazadoi](https://www.openstreetmap.org/user/RamanKazadoi)|Editor|
 |[siarhei_savianok](https://www.openstreetmap.org/user/siarhei_savianok)|Editor|
 |[_dsm](https://www.openstreetmap.org/user/_dsm)|Editor|
 |[Valeryia_Yak](https://www.openstreetmap.org/user/Valeryia_Yak)|Editor|
@@ -151,7 +149,6 @@
 |[squeaker_andrus](https://www.openstreetmap.org/user/squeaker_andrus)|Editor|
 |[LarysaBiah](https://www.openstreetmap.org/user/LarysaBiah)|Editor|
 |[Christina Karchynskaya](https://www.openstreetmap.org/user/Christina%20Karchynskaya)|Editor|
-|[Katsiaryna_bus](https://www.openstreetmap.org/user/Katsiaryna_bus)|Editor|
 |[Helena Polazava](https://www.openstreetmap.org/user/Helena%20Polazava)|Editor|
 |[Andrzey12](https://www.openstreetmap.org/user/Andrzey12)|Editor|
 |[AlesiaOzerova](https://www.openstreetmap.org/user/AlesiaOzerova)|Editor|
@@ -201,6 +198,7 @@
 |[YanaGrishanovitch](https://www.openstreetmap.org/user/YanaGrishanovitch)|Editor|
 |[ArtsN](https://www.openstreetmap.org/user/ArtsN)|Editor|
 |[Timur Gamidov](https://www.openstreetmap.org/user/Timur%20Gamidov)|Editor|
+|[AlenaTaliuk](https://https://www.openstreetmap.org/user/AlenaTaliuk)|Editor|
 
 ## Previous Team Members
 
@@ -333,7 +331,9 @@
 |[Veranika Rynkevich](https://www.openstreetmap.org/user/Veranika%20Rynkevich)|Editor|
 |[Catherine Kachan](https://www.openstreetmap.org/user/Catherine%20Kachan)| Editor|
 |[Maksim Melnikau](https://www.openstreetmap.org/user/Maksim%20Melnikau)|Editor|
-
+|[Katsiaryna_bus](https://www.openstreetmap.org/user/Katsiaryna_bus)|Editor|
+|[Iveta_vas](https://www.openstreetmap.org/user/Iveta_vas)|Editor|
+|[RamanKazadoi](https://www.openstreetmap.org/user/RamanKazadoi)|Editor|
 
 
 

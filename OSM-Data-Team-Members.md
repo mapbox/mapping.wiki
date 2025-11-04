@@ -135,7 +135,6 @@
 |[InnaSumskaya](https://www.openstreetmap.org/user/InnaSumskaya)|Editor|
 |[Kseniya_Nekrasava](https://www.openstreetmap.org/user/Kseniya_Nekrasava)|Editor|
 |[Marildv](https://www.openstreetmap.org/user/Marildv)|Editor|
-|[Misha Boiarkin](https://www.openstreetmap.org/user/Misha%20Boiarkin)|Editor|
 |[Mikitaqz](https://www.openstreetmap.org/user/Mikitaqz)|Editor|
 |[Наташа Гончарик](https://www.openstreetmap.org/user/%D0%9D%D0%B0%D1%82%D0%B0%D1%88%D0%B0%20%D0%93%D0%BE%D0%BD%D1%87%D0%B0%D1%80%D0%B8%D0%BA)|Editor|
 |[tatsiana-krauchanka](https://www.openstreetmap.org/user/tatsiana-krauchanka)|Editor|
@@ -334,6 +333,7 @@
 |[Iveta_vas](https://www.openstreetmap.org/user/Iveta_vas)|Editor|
 |[RamanKazadoi](https://www.openstreetmap.org/user/RamanKazadoi)|Editor|
 |[Artur Mazan](https://www.openstreetmap.org/user/Artur%20Mazan)|Editor|
+|[Misha Boiarkin](https://www.openstreetmap.org/user/Misha%20Boiarkin)|Editor|
 
 
 

@@ -198,6 +198,10 @@
 |[Timur Gamidov](https://www.openstreetmap.org/user/Timur%20Gamidov)|Editor|
 |[AlenaTaliuk](https://https://www.openstreetmap.org/user/AlenaTaliuk)|Editor|
 |[Olga Lomako](https://www.openstreetmap.org/user/Olga%20Lomako)|Editor|
+|[Mikita Davidovich](https://www.openstreetmap.org/user/Mikita%20Davidovich)|Editor|
+|[Vadzim Zhuraulenka](https://www.openstreetmap.org/user/Vadzim%20Zhuraulenka)|Editor|
+|[Uladzimir Yadahalvis](https://www.openstreetmap.org/user/Uladzimir%20Yadahalvis)|Editor|
+|[KirylaSi_MBX](https://www.openstreetmap.org/user/KirylaSi_MBX)|Editor|
 
 ## Previous Team Members
 

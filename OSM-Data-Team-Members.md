@@ -197,6 +197,7 @@
 |[ArtsN](https://www.openstreetmap.org/user/ArtsN)|Editor|
 |[Timur Gamidov](https://www.openstreetmap.org/user/Timur%20Gamidov)|Editor|
 |[AlenaTaliuk](https://https://www.openstreetmap.org/user/AlenaTaliuk)|Editor|
+|[Olga Lomako](https://www.openstreetmap.org/user/Olga%20Lomako)|Editor|
 
 ## Previous Team Members
 

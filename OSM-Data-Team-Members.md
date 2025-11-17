@@ -202,6 +202,8 @@
 |[Vadzim Zhuraulenka](https://www.openstreetmap.org/user/Vadzim%20Zhuraulenka)|Editor|
 |[Uladzimir Yadahalvis](https://www.openstreetmap.org/user/Uladzimir%20Yadahalvis)|Editor|
 |[KirylaSi_MBX](https://www.openstreetmap.org/user/KirylaSi_MBX)|Editor|
+|[TatsianaIvanenko](https://www.openstreetmap.org/user/TatsianaIvanenko)|Editor|
+|[Olga Lomako](https://www.openstreetmap.org/user/Olga%20Lomako)|Editor|
 
 ## Previous Team Members
 

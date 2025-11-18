@@ -204,6 +204,8 @@
 |[KirylaSi_MBX](https://www.openstreetmap.org/user/KirylaSi_MBX)|Editor|
 |[TatsianaIvanenko](https://www.openstreetmap.org/user/TatsianaIvanenko)|Editor|
 |[Olga Lomako](https://www.openstreetmap.org/user/Olga%20Lomako)|Editor|
+|[Yuliya Yafremenka](https://www.openstreetmap.org/user/Julia_DE_mBX)|Editor|
+|[Pasha Tsybulka](https://www.openstreetmap.org/user/Pasha%20Tsybulka)|Editor|
 
 ## Previous Team Members
 

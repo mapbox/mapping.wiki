@@ -208,6 +208,7 @@
 |[Pasha Tsybulka](https://www.openstreetmap.org/user/Pasha%20Tsybulka)|Editor|
 |[Stanislav_Tsybouski](https://www.openstreetmap.org/user/Stanislav_Tsybouski)|Editor|
 |[AnastasiyaVusik](https://www.openstreetmap.org/user/Anastasiya%20Vusik)|Editor|
+|[MikhailSilchonak](https://www.openstreetmap.org/user/MikhailSilchonak)|Editor|
 
 ## Previous Team Members
 

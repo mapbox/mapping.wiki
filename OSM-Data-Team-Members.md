@@ -206,6 +206,8 @@
 |[Olga Lomako](https://www.openstreetmap.org/user/Olga%20Lomako)|Editor|
 |[Yuliya Yafremenka](https://www.openstreetmap.org/user/Julia_DE_mBX)|Editor|
 |[Pasha Tsybulka](https://www.openstreetmap.org/user/Pasha%20Tsybulka)|Editor|
+|[Stanislav_Tsybouski](https://www.openstreetmap.org/user/Stanislav_Tsybouski)|Editor|
+|[AnastasiyaVusik](https://www.openstreetmap.org/user/Anastasiya%20Vusik)|Editor|
 
 ## Previous Team Members
 

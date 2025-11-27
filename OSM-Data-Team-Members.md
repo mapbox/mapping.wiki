@@ -209,6 +209,7 @@
 |[Stanislav_Tsybouski](https://www.openstreetmap.org/user/Stanislav_Tsybouski)|Editor|
 |[AnastasiyaVusik](https://www.openstreetmap.org/user/Anastasiya%20Vusik)|Editor|
 |[MikhailSilchonak](https://www.openstreetmap.org/user/MikhailSilchonak)|Editor|
+|[Maria Maskaeva](https://www.openstreetmap.org/user/MaskaevaMBx)|Editor|
 
 ## Previous Team Members
 

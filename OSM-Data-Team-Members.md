@@ -210,6 +210,8 @@
 |[AnastasiyaVusik](https://www.openstreetmap.org/user/Anastasiya%20Vusik)|Editor|
 |[MikhailSilchonak](https://www.openstreetmap.org/user/MikhailSilchonak)|Editor|
 |[Maria Maskaeva](https://www.openstreetmap.org/user/MaskaevaMBx)|Editor|
+|[Tatsiana Zaprudskaya](https://www.openstreetmap.org/user/Tatsiana%20Zaprudskaya)|Editor|
+|[Pasha Hubin](https://www.openstreetmap.org/user/Pasha%20Hubin)|Editor|
 
 ## Previous Team Members
 

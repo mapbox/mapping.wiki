@@ -214,6 +214,7 @@
 |[Pasha Hubin](https://www.openstreetmap.org/user/Pasha%20Hubin)|Editor|
 |[Uladzimir Tamashevich](https://www.openstreetmap.org/user/Uladzimir%20Tamashevich)|Editor|
 |[Maxim_Lavrovski](https://www.openstreetmap.org/user/Maxim_Lavrovski)|Editor|
+|[KseniyaChykun](https://www.openstreetmap.org/user/KseniyaChykun)|Editor|
 
 ## Previous Team Members
 

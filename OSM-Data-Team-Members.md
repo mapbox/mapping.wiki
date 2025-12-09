@@ -215,6 +215,8 @@
 |[Uladzimir Tamashevich](https://www.openstreetmap.org/user/Uladzimir%20Tamashevich)|Editor|
 |[Maxim_Lavrovski](https://www.openstreetmap.org/user/Maxim_Lavrovski)|Editor|
 |[KseniyaChykun](https://www.openstreetmap.org/user/KseniyaChykun)|Editor|
+|[Nikita Kilioglo](https://www.openstreetmap.org/user/Nikita%20Kilioglo)|Editor|
+|[IlliaChevychelau](https://www.openstreetmap.org/user/IlliaChevychelau)|Editor|
 
 ## Previous Team Members
 

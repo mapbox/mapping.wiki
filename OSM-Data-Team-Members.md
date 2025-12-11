@@ -217,6 +217,7 @@
 |[KseniyaChykun](https://www.openstreetmap.org/user/KseniyaChykun)|Editor|
 |[Nikita Kilioglo](https://www.openstreetmap.org/user/Nikita%20Kilioglo)|Editor|
 |[IlliaChevychelau](https://www.openstreetmap.org/user/IlliaChevychelau)|Editor|
+|[Sergei Amuzinski](https://www.openstreetmap.org/user/Sergei%20Amuzinski)|Editor|
 
 ## Previous Team Members
 

@@ -218,6 +218,8 @@
 |[Nikita Kilioglo](https://www.openstreetmap.org/user/Nikita%20Kilioglo)|Editor|
 |[IlliaChevychelau](https://www.openstreetmap.org/user/IlliaChevychelau)|Editor|
 |[Sergei Amuzinski](https://www.openstreetmap.org/user/Sergei%20Amuzinski)|Editor|
+|[Aliaksei Severyn](https://www.openstreetmap.org/user/Aliaksei%20Severyn)|Editor|
+|[Sam451](https://www.openstreetmap.org/user/Sam451)|Editor|
 
 ## Previous Team Members
 

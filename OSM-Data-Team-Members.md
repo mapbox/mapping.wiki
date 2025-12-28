@@ -138,7 +138,6 @@
 |[Mikitaqz](https://www.openstreetmap.org/user/Mikitaqz)|Editor|
 |[Наташа Гончарик](https://www.openstreetmap.org/user/%D0%9D%D0%B0%D1%82%D0%B0%D1%88%D0%B0%20%D0%93%D0%BE%D0%BD%D1%87%D0%B0%D1%80%D0%B8%D0%BA)|Editor|
 |[tatsiana-krauchanka](https://www.openstreetmap.org/user/tatsiana-krauchanka)|Editor|
-|[Vladislav Konoplev](https://www.openstreetmap.org/user/Vladislav%20Konoplev)|Editor|
 |[vikakohnyuk](https://www.openstreetmap.org/user/vikakohnyuk)|Editor|
 |[Viktoryia11](https://www.openstreetmap.org/user/Viktoryia11)|Editor|
 |[zelenol](https://www.openstreetmap.org/user/zelenol)|Editor|
@@ -357,7 +356,7 @@
 |[RamanKazadoi](https://www.openstreetmap.org/user/RamanKazadoi)|Editor|
 |[Artur Mazan](https://www.openstreetmap.org/user/Artur%20Mazan)|Editor|
 |[Misha Boiarkin](https://www.openstreetmap.org/user/Misha%20Boiarkin)|Editor|
-
+|[Vladislav Konoplev](https://www.openstreetmap.org/user/Vladislav%20Konoplev)|Editor|
 
 
 

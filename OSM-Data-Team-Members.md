@@ -219,6 +219,7 @@
 |[Sergei Amuzinski](https://www.openstreetmap.org/user/Sergei%20Amuzinski)|Editor|
 |[Aliaksei Severyn](https://www.openstreetmap.org/user/Aliaksei%20Severyn)|Editor|
 |[Sam451](https://www.openstreetmap.org/user/Sam451)|Editor|
+|[Ana_map](https://www.openstreetmap.org/user/Ana_map)|Editor|
 
 ## Previous Team Members
 

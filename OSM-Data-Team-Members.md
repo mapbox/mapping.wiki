@@ -220,6 +220,8 @@
 |[Aliaksei Severyn](https://www.openstreetmap.org/user/Aliaksei%20Severyn)|Editor|
 |[Sam451](https://www.openstreetmap.org/user/Sam451)|Editor|
 |[Ana_map](https://www.openstreetmap.org/user/Ana_map)|Editor|
+|[Yana Selivanava](https://www.openstreetmap.org/user/Yana%20Selivanava)|Editor|
+|[KatsiarynaZhuromskaya](https://www.openstreetmap.org/user/KatsiarynaZhuromskaya)|Editor|
 
 ## Previous Team Members
 

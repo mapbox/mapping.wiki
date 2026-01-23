@@ -222,6 +222,7 @@
 |[Ana_map](https://www.openstreetmap.org/user/Ana_map)|Editor|
 |[Yana Selivanava](https://www.openstreetmap.org/user/Yana%20Selivanava)|Editor|
 |[KatsiarynaZhuromskaya](https://www.openstreetmap.org/user/KatsiarynaZhuromskaya)|Editor|
+|[GeorgiSh](https://www.openstreetmap.org/user/GeorgiSh)|Editor|
 
 ## Previous Team Members
 

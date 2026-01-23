@@ -130,7 +130,6 @@
 |[Densher13](https://www.openstreetmap.org/user/Densher13)|Editor|
 |[zkzwk](https://www.openstreetmap.org/user/zkzwk)|Editor|
 |[Diana31](https://www.openstreetmap.org/user/Diana31)|Editor|
-|[Gleb Shkurko](https://www.openstreetmap.org/user/Gleb%20Shkurko)|Editor|
 |[Ilya Millerr](https://www.openstreetmap.org/user/Ilya%20Millerr)|Editor|
 |[InnaSumskaya](https://www.openstreetmap.org/user/InnaSumskaya)|Editor|
 |[Kseniya_Nekrasava](https://www.openstreetmap.org/user/Kseniya_Nekrasava)|Editor|
@@ -223,6 +222,7 @@
 |[Yana Selivanava](https://www.openstreetmap.org/user/Yana%20Selivanava)|Editor|
 |[KatsiarynaZhuromskaya](https://www.openstreetmap.org/user/KatsiarynaZhuromskaya)|Editor|
 |[GeorgiSh](https://www.openstreetmap.org/user/GeorgiSh)|Editor|
+|[AndreiTsimafeyeu](https://www.openstreetmap.org/user/AndreiTsimafeyeu)|Editor|
 
 ## Previous Team Members
 
@@ -361,7 +361,7 @@
 |[Artur Mazan](https://www.openstreetmap.org/user/Artur%20Mazan)|Editor|
 |[Misha Boiarkin](https://www.openstreetmap.org/user/Misha%20Boiarkin)|Editor|
 |[Vladislav Konoplev](https://www.openstreetmap.org/user/Vladislav%20Konoplev)|Editor|
-
+|[Gleb Shkurko](https://www.openstreetmap.org/user/Gleb%20Shkurko)|Editor|
 
 
 

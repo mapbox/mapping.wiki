@@ -21,7 +21,6 @@
 |[NastyaSheremet](https://www.openstreetmap.org/user/NastyaSheremet)|Editor|
 |[Anastasiya_Vakulich](https://www.openstreetmap.org/user/Anastasiya_Vakulich)|Editor|
 |[Drewarner](https://www.openstreetmap.org/user/Drewarner)|Editor|
-|[Anton Kasheuski](https://www.openstreetmap.org/user/Anton%20Kasheuski)|Editor|
 |[Anton_Klebanovich](https://www.openstreetmap.org/user/Anton_Klebanovich)|Editor|
 |[Antony Shein](https://www.openstreetmap.org/user/Antony%20Shein)|Editor|
 |[Dzmitry Malakhau](https://www.openstreetmap.org/user/Dzmitry%20Malakhau)|Editor|
@@ -362,8 +361,7 @@
 |[Vladislav Konoplev](https://www.openstreetmap.org/user/Vladislav%20Konoplev)|Editor|
 |[Gleb Shkurko](https://www.openstreetmap.org/user/Gleb%20Shkurko)|Editor|
 |[ArtsemSiman](https://www.openstreetmap.org/user/ArtsemSiman)|Editor|
-
-
+|[Anton Kasheuski](https://www.openstreetmap.org/user/Anton%20Kasheuski)|Editor|
 
 
 

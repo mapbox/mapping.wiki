@@ -194,7 +194,6 @@
 |[Timur Gamidov](https://www.openstreetmap.org/user/Timur%20Gamidov)|Editor|
 |[AlenaTaliuk](https://https://www.openstreetmap.org/user/AlenaTaliuk)|Editor|
 |[Olga Lomako](https://www.openstreetmap.org/user/Olga%20Lomako)|Editor|
-|[Mikita Davidovich](https://www.openstreetmap.org/user/Mikita%20Davidovich)|Editor|
 |[Vadzim Zhuraulenka](https://www.openstreetmap.org/user/Vadzim%20Zhuraulenka)|Editor|
 |[Uladzimir Yadahalvis](https://www.openstreetmap.org/user/Uladzimir%20Yadahalvis)|Editor|
 |[KirylaSi_MBX](https://www.openstreetmap.org/user/KirylaSi_MBX)|Editor|
@@ -203,7 +202,6 @@
 |[Yuliya Yafremenka](https://www.openstreetmap.org/user/Julia_DE_mBX)|Editor|
 |[Pasha Tsybulka](https://www.openstreetmap.org/user/Pasha%20Tsybulka)|Editor|
 |[Stanislav_Tsybouski](https://www.openstreetmap.org/user/Stanislav_Tsybouski)|Editor|
-|[AnastasiyaVusik](https://www.openstreetmap.org/user/Anastasiya%20Vusik)|Editor|
 |[MikhailSilchonak](https://www.openstreetmap.org/user/MikhailSilchonak)|Editor|
 |[Maria Maskaeva](https://www.openstreetmap.org/user/MaskaevaMBx)|Editor|
 |[Tatsiana Zaprudskaya](https://www.openstreetmap.org/user/Tatsiana%20Zaprudskaya)|Editor|
@@ -215,7 +213,6 @@
 |[IlliaChevychelau](https://www.openstreetmap.org/user/IlliaChevychelau)|Editor|
 |[Sergei Amuzinski](https://www.openstreetmap.org/user/Sergei%20Amuzinski)|Editor|
 |[Aliaksei Severyn](https://www.openstreetmap.org/user/Aliaksei%20Severyn)|Editor|
-|[Sam451](https://www.openstreetmap.org/user/Sam451)|Editor|
 |[Ana_map](https://www.openstreetmap.org/user/Ana_map)|Editor|
 |[Yana Selivanava](https://www.openstreetmap.org/user/Yana%20Selivanava)|Editor|
 |[KatsiarynaZhuromskaya](https://www.openstreetmap.org/user/KatsiarynaZhuromskaya)|Editor|
@@ -364,8 +361,9 @@
 |[Gleb Shkurko](https://www.openstreetmap.org/user/Gleb%20Shkurko)|Editor|
 |[ArtsemSiman](https://www.openstreetmap.org/user/ArtsemSiman)|Editor|
 |[Anton Kasheuski](https://www.openstreetmap.org/user/Anton%20Kasheuski)|Editor|
-
-
+|[Sam451](https://www.openstreetmap.org/user/Sam451)|Editor|
+|[AnastasiyaVusik](https://www.openstreetmap.org/user/Anastasiya%20Vusik)|Editor|
+|[Mikita Davidovich](https://www.openstreetmap.org/user/Mikita%20Davidovich)|Editor|
 
 
 

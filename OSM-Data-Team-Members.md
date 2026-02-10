@@ -220,6 +220,7 @@
 |[AndreiTsimafeyeu](https://www.openstreetmap.org/user/AndreiTsimafeyeu)|Editor|
 |[NastassiaYafimenkava](https://www.openstreetmap.org/user/NastassiaYafimenkava)|Editor|
 |[Katya Shastak](https://www.openstreetmap.org/user/Katya%20Shastak)|Editor|
+|[Mikhail Zhak](https://www.openstreetmap.org/user/Mikhail%20Zhak)|Editor|
 
 ## Previous Team Members
 

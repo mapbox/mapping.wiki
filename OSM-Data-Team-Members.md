@@ -221,6 +221,7 @@
 |[NastassiaYafimenkava](https://www.openstreetmap.org/user/NastassiaYafimenkava)|Editor|
 |[Katya Shastak](https://www.openstreetmap.org/user/Katya%20Shastak)|Editor|
 |[Mikhail Zhak](https://www.openstreetmap.org/user/Mikhail%20Zhak)|Editor|
+|[Yana Krupskaya](https://www.openstreetmap.org/user/Yana%20Krupskaya)|Editor|
 
 ## Previous Team Members
 

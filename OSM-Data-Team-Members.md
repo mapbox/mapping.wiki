@@ -172,8 +172,6 @@
 |[Yury Yalenski](https://www.openstreetmap.org/user/Yury%20Yalenski)|Editor|
 |[Yuliya Petrash](https://www.openstreetmap.org/user/Yuliya%20Petrash)|Editor|
 |[Tatsiana Ivanova](https://www.openstreetmap.org/user/Tatsiana%20Ivanova)|Editor|
-|[Yauheni Petushkevich](https://www.openstreetmap.org/user/yauheni_petushkevich)|Editor|
-|[Dzmitry Lebedzev](https://www.openstreetmap.org/user/DimaLebedev)|Editor|
 |[mikita_paloika](https://www.openstreetmap.org/user/mikita_paloika)|Editor|
 |[pavelito](https://www.openstreetmap.org/user/pavelito)|Editor|
 |[Iryna Sankevich](https://www.openstreetmap.org/user/Iryna%20Sankevich)|Editor|
@@ -366,7 +364,8 @@
 |[Sam451](https://www.openstreetmap.org/user/Sam451)|Editor|
 |[AnastasiyaVusik](https://www.openstreetmap.org/user/Anastasiya%20Vusik)|Editor|
 |[Mikita Davidovich](https://www.openstreetmap.org/user/Mikita%20Davidovich)|Editor|
-
+|[Yauheni Petushkevich](https://www.openstreetmap.org/user/yauheni_petushkevich)|Editor|
+|[Dzmitry Lebedzev](https://www.openstreetmap.org/user/DimaLebedev)|Editor|
 
 
 

@@ -181,7 +181,7 @@
 |[Yuliya Bokhan](https://www.openstreetmap.org/user/Yuliya%20Bokhan)|Editor|
 |[Viktoryia Bystrytskaya](https://www.openstreetmap.org/user/Viktoryia%20Bystrytskaya)|Editor|
 |[Anna Smolyakova](https://www.openstreetmap.org/user/Anna%20Smolyakova)|Editor|
-|[Liudmila Bareika](https://www.openstreetmap.org/user/liudmila_bareika)|Editor|
+|[LiudmilaBareika](https://www.openstreetmap.org/user/LiudmilaBareika)|Editor|
 |[Maya Avadzinskaya](https://www.openstreetmap.org/user/Maya%20Avadzinskaya)|Editor|
 |[Sinevich Ilya](https://www.openstreetmap.org/user/Sinevich%20Ilya)|Editor|
 |[Kanstantsin Bykauskikh](https://www.openstreetmap.org/user/Kanstantsin%20Bykauskikh)|Editor|

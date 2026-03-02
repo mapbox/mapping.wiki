@@ -204,3 +204,8 @@ You can script JOSM to automate certain workflows. For example:
 ## Further reading and questions
 
 For further information, take a look at the [JOSM help](https://josm.openstreetmap.de/wiki/Help).
+
+## Attribution
+This page includes excerpts from the JOSM Wiki (“Introduction to JOSM”), licensed under Creative Commons Attribution-ShareAlike (CC BY-SA).
+Original source: https://josm.openstreetmap.de/wiki/Introduction
+The content has been adapted and partially modified.

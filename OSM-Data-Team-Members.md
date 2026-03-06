@@ -1,13 +1,13 @@
 # **OSM Team Leads**
 | OSM Username | **Role** |
 |--|--|
-| [Takogin](https://www.openstreetmap.org/user/Takogin) | Manager OSM |
-| [mirikaaa](https://www.openstreetmap.org/user/mirikaaa) | OSM assistant |
+| [IreneAlkh](https://www.openstreetmap.org/user/IreneAlkh)  | Manager OSM |
+| [ZhannaB](https://www.openstreetmap.org/user/ZhannaB)| OSM assistant |
 
 **Project Managers**
 | OSM Username | **Role** |
 |--|--|
-|[IreneAlkh](https://www.openstreetmap.org/user/IreneAlkh) | Project Manager |
+|[Valeria Yukovich](https://www.openstreetmap.org/user/Valeria%20Yukovich | Project Manager |
 |[OlegKukharchik](https://www.openstreetmap.org/user/OlegKukharchik) |Project Manager |
 |[YaStratospheric](https://www.openstreetmap.org/user/YaStratospheric)|Project Manager|
 |[Veslava](https://www.openstreetmap.org/user/Veslava)|Project Manager|
@@ -38,7 +38,6 @@
 |[Nikita Vyun](https://www.openstreetmap.org/user/Nikita%20Vyun)|Editor|
 |[vladislav471yakovlev](https://www.openstreetmap.org/user/vladislav471yakovlev)|Editor|
 |[uladzislau_yakuta](https://www.openstreetmap.org/user/uladzislau_yakuta)|Editor|
-|[Valeria Yukovich](https://www.openstreetmap.org/user/Valeria%20Yukovich)|Editor|
 |[Vadzim Rahouski](https://www.openstreetmap.org/user/Vadzim%20Rahouski)|Editor|
 |[Yana Lauryk](https://www.openstreetmap.org/user/Yana%20Lauryk)|Editor|
 |[jmty8](https://www.openstreetmap.org/user/jmty8)|Editor|
@@ -140,7 +139,6 @@
 |[zelenol](https://www.openstreetmap.org/user/zelenol)|Editor|
 |[Edman92](https://www.openstreetmap.org/user/Edman92)|Editor|
 |[Jurygr](https://www.openstreetmap.org/user/Jurygr)|Editor|
-|[ZhannaB](https://www.openstreetmap.org/user/ZhannaB)|Editor|
 |[squeaker_andrus](https://www.openstreetmap.org/user/squeaker_andrus)|Editor|
 |[LarysaBiah](https://www.openstreetmap.org/user/LarysaBiah)|Editor|
 |[Christina Karchynskaya](https://www.openstreetmap.org/user/Christina%20Karchynskaya)|Editor|

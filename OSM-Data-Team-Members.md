@@ -7,7 +7,7 @@
 **Project Managers**
 | OSM Username | **Role** |
 |--|--|
-|[Valeria Yukovich](https://www.openstreetmap.org/user/Valeria%20Yukovich | Project Manager |
+|[Valeria Yukovich](https://www.openstreetmap.org/user/Valeria%20Yukovich) | Project Manager |
 |[OlegKukharchik](https://www.openstreetmap.org/user/OlegKukharchik) |Project Manager |
 |[YaStratospheric](https://www.openstreetmap.org/user/YaStratospheric)|Project Manager|
 |[Veslava](https://www.openstreetmap.org/user/Veslava)|Project Manager|

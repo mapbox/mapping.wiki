@@ -59,13 +59,11 @@
 |[Katsiaryna Bazhankova](https://www.openstreetmap.org/user/Katsiaryna%20Bazhankova)|Editor|
 |[aliaksei_boldyrau](https://www.openstreetmap.org/user/aliaksei_boldyrau)|Editor|
 |[rittoch](https://www.openstreetmap.org/user/rittoch)|Editor|
-|[MaryiaKuklis1111](https://www.openstreetmap.org/user/MaryiaKuklis1111)|Editor|
 |[marialoyko](https://www.openstreetmap.org/user/marialoyko)|Editor|
 |[NikitaSalt](https://www.openstreetmap.org/user/NikitaSalt)|Editor|
 |[Nikita Kundelev](https://www.openstreetmap.org/user/Nikita%20Kundelev)|Editor|
 |[Aleh Aliakseyenka](http://www.openstreetmap.org/user/Aleh%20Aliakseyenka)|Editor|
 |[_dsm](https://www.openstreetmap.org/user/_dsm)|Editor|
-|[Valeryia_Yak](https://www.openstreetmap.org/user/Valeryia_Yak)|Editor|
 |[Vika_Nosovich](https://www.openstreetmap.org/user/Vika_Nosovich)|Editor|
 |[VitKlim](https://www.openstreetmap.org/user/VitKlim)|Editor|
 |[Tar_V](https://www.openstreetmap.org/user/Tar_V)|Editor|
@@ -366,8 +364,8 @@
 |[Mikita Davidovich](https://www.openstreetmap.org/user/Mikita%20Davidovich)|Editor|
 |[Yauheni Petushkevich](https://www.openstreetmap.org/user/yauheni_petushkevich)|Editor|
 |[Dzmitry Lebedzev](https://www.openstreetmap.org/user/DimaLebedev)|Editor|
-
-
+|[MaryiaKuklis1111](https://www.openstreetmap.org/user/MaryiaKuklis1111)|Editor|
+|[Valeryia_Yak](https://www.openstreetmap.org/user/Valeryia_Yak)|Editor|
 
 
 

@@ -364,8 +364,8 @@
 |[Mikita Davidovich](https://www.openstreetmap.org/user/Mikita%20Davidovich)|Editor|
 |[Yauheni Petushkevich](https://www.openstreetmap.org/user/yauheni_petushkevich)|Editor|
 |[Dzmitry Lebedzev](https://www.openstreetmap.org/user/DimaLebedev)|Editor|
-|[MaryiaKuklis1111](https://www.openstreetmap.org/user/MaryiaKuklis1111)|Editor|
-|[Valeryia_Yak](https://www.openstreetmap.org/user/Valeryia_Yak)|Editor|
+|[MaryiaKuklis1111](https://www.openstreetmap.org/user/MaryiaKuklis1111)|
+|[Valeryia_Yak](https://www.openstreetmap.org/user/Valeryia_Yak)|
 
 
 

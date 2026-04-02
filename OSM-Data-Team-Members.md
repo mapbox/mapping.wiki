@@ -219,6 +219,10 @@
 |[Mikhail Zhak](https://www.openstreetmap.org/user/Mikhail%20Zhak)|Editor|
 |[Yana Krupskaya](https://www.openstreetmap.org/user/Yana%20Krupskaya)|Editor|
 |[Aliaksandr_Heraskou](https://www.openstreetmap.org/user/Aliaksandr_Heraskou)|Editor|
+|[DHKul](https://www.openstreetmap.org/user/DHKul)|Editor|
+|[Alex Shenderov](https://www.openstreetmap.org/user/Alex%20Shenderov)|Editor|
+|[StanislavGabets](https://www.openstreetmap.org/user/StanislavGabets)|Editor|
+|[Ihar_Lichko](https://www.openstreetmap.org/user/Ihar_Lichko)|Editor|
 
 ## Previous Team Members
 

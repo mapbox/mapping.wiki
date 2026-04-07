@@ -366,7 +366,7 @@
 |[MaryiaKuklis1111](https://www.openstreetmap.org/user/MaryiaKuklis1111)|
 |[Valeryia_Yak](https://www.openstreetmap.org/user/Valeryia_Yak)|
 
-##Inactive / Removed Contributors
+## Inactive / Removed Contributors
 
 | OSM user |
 |--|

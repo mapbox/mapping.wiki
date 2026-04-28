@@ -223,6 +223,7 @@
 |[Alex Shenderov](https://www.openstreetmap.org/user/Alex%20Shenderov)|Editor|
 |[StanislavGabets](https://www.openstreetmap.org/user/StanislavGabets)|Editor|
 |[Ihar_Lichko](https://www.openstreetmap.org/user/Ihar_Lichko)|Editor|
+|[Katsiaryna Strakovich](https://www.openstreetmap.org/user/Katsiaryna%20Strakovich)|Editor|
 
 ## Previous Team Members
 

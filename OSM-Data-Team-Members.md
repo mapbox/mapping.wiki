@@ -224,6 +224,8 @@
 |[StanislavGabets](https://www.openstreetmap.org/user/StanislavGabets)|Editor|
 |[Ihar_Lichko](https://www.openstreetmap.org/user/Ihar_Lichko)|Editor|
 |[Katsiaryna Strakovich](https://www.openstreetmap.org/user/Katsiaryna%20Strakovich)|Editor|
+|[Nadia Denisenko](https://www.openstreetmap.org/user/Nadia%20Denisenko)|Editor|
+|[pavel bankevich](https://www.openstreetmap.org/user/pavel%20bankevich)|Editor|
 
 ## Previous Team Members
 

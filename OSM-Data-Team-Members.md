@@ -123,7 +123,6 @@
 |[Aliaksei_Astraukh](https://www.openstreetmap.org/user/Aliaksei_Astraukh)|Editor|
 |[Swax000](https://www.openstreetmap.org/user/Swax000)|Editor|
 |[cr24-86](https://www.openstreetmap.org/user/cr24-86)|Editor|
-|[nice2meetu](https://www.openstreetmap.org/user/nice2meetu)|Editor|
 |[Andy_Tol](https://www.openstreetmap.org/user/Andy_Tol)|Editor|
 |[Densher13](https://www.openstreetmap.org/user/Densher13)|Editor|
 |[zkzwk](https://www.openstreetmap.org/user/zkzwk)|Editor|
@@ -368,6 +367,7 @@
 |[Dzmitry Lebedzev](https://www.openstreetmap.org/user/DimaLebedev)|Editor|
 |[MaryiaKuklis1111](https://www.openstreetmap.org/user/MaryiaKuklis1111)|
 |[Valeryia_Yak](https://www.openstreetmap.org/user/Valeryia_Yak)|
+|[nice2meetu](https://www.openstreetmap.org/user/nice2meetu)|Editor|
 
 ## Inactive / Removed Contributors
 

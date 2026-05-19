@@ -106,7 +106,6 @@
 |[tamara_v](https://www.openstreetmap.org/user/tamara_v)|Editor|
 |[dksht](https://openstreetmap.org/user/dksht)|Editor|
 |[Viika](https://www.openstreetmap.org/user/Viika)|Editor|
-|[Veronika_M](https://www.openstreetmap.org/user/Veronika_M)|Editor|
 |[zakharpiashko](https://www.openstreetmap.org/user/zakharpiashko)|Editor|
 |[Aliaksei_Astraukh](https://www.openstreetmap.org/user/Aliaksei_Astraukh)|Editor|
 |[Swax000](https://www.openstreetmap.org/user/Swax000)|Editor|
@@ -395,6 +394,7 @@
 |[Romanovich Dzmitry](https://www.openstreetmap.org/user/Romanovich%20Dzmitry)|
 |[Salimtina](https://www.openstreetmap.org/user/Salimtina)|
 |[someart13](https://www.openstreetmap.org/user/someart13)|
+|[Veronika_M](https://www.openstreetmap.org/user/Veronika_M)|
 
 ## Inactive / Removed Contributors
 
@@ -410,11 +410,9 @@
 |[Siarhei Dzmitryieu](https://www.openstreetmap.org/user/Siarhei%20Dzmitryieu)|
 |[AndreiUrban](https://www.openstreetmap.org/user/AndreiUrban)|
 |[Nikita Ortynskity](https://www.openstreetmap.org/user/Nikita%20Ortynskity)|
-|[vladimir_gnedko](https://www.openstreetmap.org/user/vladimir_gnedko)|
 |[dannykath](https://www.openstreetmap.org/user/dannykath)|
 |[upendrakarukonda](https://www.openstreetmap.org/user/upendrakarukonda)|
 |[nikhilprabhakar](https://www.openstreetmap.org/user/nikhilprabhakar)|
-|[vladimir_gnedko](https://www.openstreetmap.org/user/vladimir_gnedko)|
 |[spyker77](https://www.openstreetmap.org/user/spyker77)|
 |[Roman_Rutkovski](https://www.openstreetmap.org/user/Roman_Rutkovski)|
 |[Romanovich_Dzmitry](https://www.openstreetmap.org/user/Romanovich_Dzmitry)|

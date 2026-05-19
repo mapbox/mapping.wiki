@@ -266,7 +266,6 @@
 |[evgeniyazhitomirskaya](https://www.openstreetmap.org/user/evgeniyazhitomirskaya)|
 |[korolenok](https://www.openstreetmap.org/user/korolenok)|
 |[ennui3000](https://www.openstreetmap.org/user/ennui3000)|
-|[vladimir_gnedko](https://www.openstreetmap.org/user/vladimir_gnedko)|
 |[aburkut](https://www.openstreetmap.org/user/aburkut)|
 |[AlesyaLisa](https://www.openstreetmap.org/user/AlesyaLisa)|
 |[lialia_amber](https://www.openstreetmap.org/user/lialia_amber)|
@@ -352,7 +351,7 @@
 |[Sam451](https://www.openstreetmap.org/user/Sam451)|
 |[AnastasiyaVusik](https://www.openstreetmap.org/user/Anastasiya%20Vusik)|
 |[Mikita Davidovich](https://www.openstreetmap.org/user/Mikita%20Davidovich)|
-|[Yauheni Petushkevich](https://www.openstreetmap.org/user/yauheni_petushkevich)|
+|[yauheni_petushkevich](https://www.openstreetmap.org/user/yauheni_petushkevich)|
 |[Dzmitry Lebedzev](https://www.openstreetmap.org/user/DimaLebedev)|
 |[MaryiaKuklis1111](https://www.openstreetmap.org/user/MaryiaKuklis1111)|
 |[Valeryia_Yak](https://www.openstreetmap.org/user/Valeryia_Yak)|
@@ -368,6 +367,26 @@
 |[aliaksandra_sauko](https://www.openstreetmap.org/user/aliaksandra_sauko)|
 |[dzmitry_kozel](https://www.openstreetmap.org/user/dzmitry_kozel)|
 |[yauheni yanushkevich](https://www.openstreetmap.org/user/yauheni%20yanushkevich)|
+|[VitaMPBX](https://www.openstreetmap.org/user/VitaMPBX)|
+|[Gregorman777](https://www.openstreetmap.org/user/Gregorman777)|
+|[Darya Kot](https://www.openstreetmap.org/user/Darya%20Kot)|
+|[Maksim Hr](https://www.openstreetmap.org/user/Maksim%20Hr)|
+|[Daniil Lukashevic](https://www.openstreetmap.org/user/Daniil%20Lukashevic)|
+|[Ivan Guryanov](https://www.openstreetmap.org/user/Ivan%20Guryanov)|
+|[JohnyPotatos](https://www.openstreetmap.org/user/JohnyPotatos)|
+|[Iryna Novikava](https://www.openstreetmap.org/user/Iryna%20Novikava)|
+|[arsraver](https://www.openstreetmap.org/user/arsraver)|
+|[Igor Severin](https://www.openstreetmap.org/user/Igor%20Severin)|
+|[Pavel_Nogin](https://www.openstreetmap.org/user/Pavel_Nogin)|
+|[ Katsiaryna Alantsyeva](https://www.openstreetmap.org/user/%20Katsiaryna%20Alantsyeva)|
+|[Yana Chyzheuskaya](https://www.openstreetmap.org/user/Yana%20Chyzheuskaya)|
+|[Victoria Cebotari](https://www.openstreetmap.org/user/Victoria%20Cebotari)|
+|[natalliapisarenka](https://www.openstreetmap.org/user/natalliapisarenka)|
+|[MikalaiBortnikk](https://www.openstreetmap.org/user/MikalaiBortnikk)|
+|[Sviatlana Sniatko](https://www.openstreetmap.org/user/Sviatlana%20Sniatko)|
+|[Alesia Savianok](https://www.openstreetmap.org/user/Alesia%20Savianok)|
+|[Anton Naumchyk](https://www.openstreetmap.org/user/Anton%20Naumchyk)|
+|[DimaLebedev](https://www.openstreetmap.org/user/DimaLebedev)|
 
 ## Inactive / Removed Contributors
 
@@ -381,6 +400,18 @@
 |[Roman Rutkovski](https://www.openstreetmap.org/user/Roman_Rutkovski "osm:user/Roman Rutkovski")|
 |[Romanovich Dzmitry](https://www.openstreetmap.org/user/Romanovich_Dzmitry "osm:user/Romanovich Dzmitry")|
 |[Ihar Butsia](https://www.openstreetmap.org/user/Ihar%20Butsia)|
+|[Aksana Tsialiak](https://www.openstreetmap.org/user/Aksana%20Tsialiak)|
+|[Siarhei Dzmitryieu](https://www.openstreetmap.org/user/Siarhei%20Dzmitryieu)|
+|[AndreiUrban](https://www.openstreetmap.org/user/AndreiUrban)|
+|[Nikita Ortynskity](https://www.openstreetmap.org/user/Nikita%20Ortynskity)|
+|[vladimir_gnedko](https://www.openstreetmap.org/user/vladimir_gnedko)|
+|[dannykath](https://www.openstreetmap.org/user/dannykath)|
+|[upendrakarukonda](https://www.openstreetmap.org/user/upendrakarukonda)|
+|[nikhilprabhakar](https://www.openstreetmap.org/user/nikhilprabhakar)|
+|[vladimir_gnedko](https://www.openstreetmap.org/user/vladimir_gnedko)|
+|[spyker77](https://www.openstreetmap.org/user/spyker77)|
+|[Roman_Rutkovski](https://www.openstreetmap.org/user/Roman_Rutkovski)|
+|[Romanovich_Dzmitry](https://www.openstreetmap.org/user/Romanovich_Dzmitry)|
 
 
 

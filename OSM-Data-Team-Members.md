@@ -226,6 +226,7 @@
 |[Nadia Denisenko](https://www.openstreetmap.org/user/Nadia%20Denisenko)|Editor|
 |[pavel bankevich](https://www.openstreetmap.org/user/pavel%20bankevich)|Editor|
 
+
 ## Previous Team Members
 
 | OSM user |

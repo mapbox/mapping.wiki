@@ -403,10 +403,8 @@
 |[dannykath](https://www.openstreetmap.org/user/dannykath)|
 |[upendrakarukonda](https://www.openstreetmap.org/user/upendrakarukonda)|
 |[nikhilprabhakar](https://www.openstreetmap.org/user/nikhilprabhakar)|
-|[vladimir_gnedko](https://www.openstreetmap.org/user/vladimir_gnedko "osm:user/vladimir gnedko")|
-|[spyker77](https://www.openstreetmap.org/user/spyker77 "osm:user/spyker77")|
-|[Roman Rutkovski](https://www.openstreetmap.org/user/Roman_Rutkovski "osm:user/Roman Rutkovski")|
-|[Romanovich Dzmitry](https://www.openstreetmap.org/user/Romanovich_Dzmitry "osm:user/Romanovich Dzmitry")|
+|[vladimir_gnedko](https://www.openstreetmap.org/user/vladimir_gnedko)|
+|[spyker77](https://www.openstreetmap.org/user/spyker77)|
 |[Ihar Butsia](https://www.openstreetmap.org/user/Ihar%20Butsia)|
 |[Aksana Tsialiak](https://www.openstreetmap.org/user/Aksana%20Tsialiak)|
 |[Siarhei Dzmitryieu](https://www.openstreetmap.org/user/Siarhei%20Dzmitryieu)|
@@ -420,6 +418,9 @@
 |[spyker77](https://www.openstreetmap.org/user/spyker77)|
 |[Roman_Rutkovski](https://www.openstreetmap.org/user/Roman_Rutkovski)|
 |[Romanovich_Dzmitry](https://www.openstreetmap.org/user/Romanovich_Dzmitry)|
+|[Aleg_Surta_Mapbox](https://www.openstreetmap.org/user/Aleg_Surta_Mapbox)|
+|[annakulikowa](https://www.openstreetmap.org/user/annakulikowa)|
+|[dzmitry_kozel](https://www.openstreetmap.org/user/dzmitry_kozel)|
 
 
 

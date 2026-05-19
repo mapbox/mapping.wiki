@@ -387,6 +387,14 @@
 |[Alesia Savianok](https://www.openstreetmap.org/user/Alesia%20Savianok)|
 |[Anton Naumchyk](https://www.openstreetmap.org/user/Anton%20Naumchyk)|
 |[DimaLebedev](https://www.openstreetmap.org/user/DimaLebedev)|
+|[Aliaksei Zalatukhin](https://www.openstreetmap.org/user/Aliaksei%20Zalatukhin)|
+|[Artur Laryonau](https://www.openstreetmap.org/user/Artur%20Laryonau)|
+|[Irina Volodko](https://www.openstreetmap.org/user/Irina%20Volodko)|
+|[Ivan Labozhevich](https://www.openstreetmap.org/user/Ivan%20Labozhevich)|
+|[Roman Rutkovski](https://www.openstreetmap.org/user/Roman%20Rutkovski)|
+|[Romanovich Dzmitry](https://www.openstreetmap.org/user/Romanovich%20Dzmitry)|
+|[Salimtina](https://www.openstreetmap.org/user/Salimtina)|
+|[someart13](https://www.openstreetmap.org/user/someart13)|
 
 ## Inactive / Removed Contributors
 

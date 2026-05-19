@@ -71,8 +71,6 @@
 |[egordobatovkin](https://www.openstreetmap.org/user/egordobatovkin)|Editor|
 |[yulia_gorodetskaya](https://www.openstreetmap.org/user/yulia_gorodetskaya)|Editor|
 |[ALRam](https://www.openstreetmap.org/user/ALRam)|Editor|
-|[Aliaksandr Petukhou](https://www.openstreetmap.org/user/Aliaksandr%20Petukhou)|Editor|
-|[AlexandrTolkachov](https://www.openstreetmap.org/user/AlexandrTolkachov)|Editor|
 |[Alina_Grishanovitch](https://www.openstreetmap.org/user/Alina_Grishanovitch)|Editor|
 |[Anastasiya_tsikhanava](https://www.openstreetmap.org/user/Anastasiya_tsikhanava)|Editor|
 |[Arscen](https://www.openstreetmap.org/user/Arscen)|Editor|
@@ -345,30 +343,32 @@
 |[anastasiyatsetsiannikava](https://www.openstreetmap.org/user/anastasiyatsetsiannikava)|
 |[viktorstorozhenko](https://www.openstreetmap.org/user/viktorstorozhenko)|
 |[Viktoriaglu998](https://www.openstreetmap.org/user/Viktoriaglu998)|
-|[volha_kryvanos](https://www.openstreetmap.org/user/volha_kryvanos)|Editor|
-|[Ksushas](https://www.openstreetmap.org/user/Ksushas)|Editor|
-|[Alena Pataenka](https://www.openstreetmap.org/user/HelenPataneika)|Editor|
-|[Stsiapan Mikhnouski](https://www.openstreetmap.org/user/StsiapanMikhnouski)|Editor|
-|[Veranika Rynkevich](https://www.openstreetmap.org/user/Veranika%20Rynkevich)|Editor|
-|[Catherine Kachan](https://www.openstreetmap.org/user/Catherine%20Kachan)| Editor|
-|[Maksim Melnikau](https://www.openstreetmap.org/user/Maksim%20Melnikau)|Editor|
-|[Katsiaryna_bus](https://www.openstreetmap.org/user/Katsiaryna_bus)|Editor|
+|[volha_kryvanos](https://www.openstreetmap.org/user/volha_kryvanos)|
+|[Ksushas](https://www.openstreetmap.org/user/Ksushas)|
+|[Alena Pataenka](https://www.openstreetmap.org/user/HelenPataneika)|
+|[Stsiapan Mikhnouski](https://www.openstreetmap.org/user/StsiapanMikhnouski)|
+|[Veranika Rynkevich](https://www.openstreetmap.org/user/Veranika%20Rynkevich)|
+|[Catherine Kachan](https://www.openstreetmap.org/user/Catherine%20Kachan)|
+|[Maksim Melnikau](https://www.openstreetmap.org/user/Maksim%20Melnikau)|
+|[Katsiaryna_bus](https://www.openstreetmap.org/user/Katsiaryna_bus)|
 |[Iveta_vas](https://www.openstreetmap.org/user/Iveta_vas)|Editor|
-|[RamanKazadoi](https://www.openstreetmap.org/user/RamanKazadoi)|Editor|
-|[Artur Mazan](https://www.openstreetmap.org/user/Artur%20Mazan)|Editor|
-|[Misha Boiarkin](https://www.openstreetmap.org/user/Misha%20Boiarkin)|Editor|
-|[Vladislav Konoplev](https://www.openstreetmap.org/user/Vladislav%20Konoplev)|Editor|
-|[Gleb Shkurko](https://www.openstreetmap.org/user/Gleb%20Shkurko)|Editor|
-|[ArtsemSiman](https://www.openstreetmap.org/user/ArtsemSiman)|Editor|
-|[Anton Kasheuski](https://www.openstreetmap.org/user/Anton%20Kasheuski)|Editor|
-|[Sam451](https://www.openstreetmap.org/user/Sam451)|Editor|
-|[AnastasiyaVusik](https://www.openstreetmap.org/user/Anastasiya%20Vusik)|Editor|
-|[Mikita Davidovich](https://www.openstreetmap.org/user/Mikita%20Davidovich)|Editor|
-|[Yauheni Petushkevich](https://www.openstreetmap.org/user/yauheni_petushkevich)|Editor|
-|[Dzmitry Lebedzev](https://www.openstreetmap.org/user/DimaLebedev)|Editor|
+|[RamanKazadoi](https://www.openstreetmap.org/user/RamanKazadoi)|
+|[Artur Mazan](https://www.openstreetmap.org/user/Artur%20Mazan)|
+|[Misha Boiarkin](https://www.openstreetmap.org/user/Misha%20Boiarkin)|
+|[Vladislav Konoplev](https://www.openstreetmap.org/user/Vladislav%20Konoplev)|
+|[Gleb Shkurko](https://www.openstreetmap.org/user/Gleb%20Shkurko)|
+|[ArtsemSiman](https://www.openstreetmap.org/user/ArtsemSiman)|
+|[Anton Kasheuski](https://www.openstreetmap.org/user/Anton%20Kasheuski)|
+|[Sam451](https://www.openstreetmap.org/user/Sam451)|
+|[AnastasiyaVusik](https://www.openstreetmap.org/user/Anastasiya%20Vusik)|
+|[Mikita Davidovich](https://www.openstreetmap.org/user/Mikita%20Davidovich)|
+|[Yauheni Petushkevich](https://www.openstreetmap.org/user/yauheni_petushkevich)|
+|[Dzmitry Lebedzev](https://www.openstreetmap.org/user/DimaLebedev)|
 |[MaryiaKuklis1111](https://www.openstreetmap.org/user/MaryiaKuklis1111)|
 |[Valeryia_Yak](https://www.openstreetmap.org/user/Valeryia_Yak)|
-|[nice2meetu](https://www.openstreetmap.org/user/nice2meetu)|Editor|
+|[nice2meetu](https://www.openstreetmap.org/user/nice2meetu)|
+|[AlexandrTolkachov](https://www.openstreetmap.org/user/AlexandrTolkachov)|
+|[Aliaksandr Petukhou](https://www.openstreetmap.org/user/Aliaksandr%20Petukhou)|
 
 ## Inactive / Removed Contributors
 

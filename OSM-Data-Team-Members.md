@@ -334,7 +334,7 @@
 |[Viktoriaglu998](https://www.openstreetmap.org/user/Viktoriaglu998)|
 |[volha_kryvanos](https://www.openstreetmap.org/user/volha_kryvanos)|
 |[Ksushas](https://www.openstreetmap.org/user/Ksushas)|
-|[Alena Pataenka](https://www.openstreetmap.org/user/HelenPataneika)|
+|[HelenPataneika](https://www.openstreetmap.org/user/HelenPataneika)|
 |[Stsiapan Mikhnouski](https://www.openstreetmap.org/user/StsiapanMikhnouski)|
 |[Veranika Rynkevich](https://www.openstreetmap.org/user/Veranika%20Rynkevich)|
 |[Catherine Kachan](https://www.openstreetmap.org/user/Catherine%20Kachan)|

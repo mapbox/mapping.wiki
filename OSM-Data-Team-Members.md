@@ -161,7 +161,7 @@
 |[Pasha Tsybulka](https://www.openstreetmap.org/user/Pasha%20Tsybulka)|Editor|
 |[Stanislav_Tsybouski](https://www.openstreetmap.org/user/Stanislav_Tsybouski)|Editor|
 |[MikhailSilchonak](https://www.openstreetmap.org/user/MikhailSilchonak)|Editor|
-|[Maria Maskaeva](https://www.openstreetmap.org/user/MaskaevaMBx)|Editor|
+|[MaskaevaMBx](https://www.openstreetmap.org/user/MaskaevaMBx)|Editor|
 |[Tatsiana Zaprudskaya](https://www.openstreetmap.org/user/Tatsiana%20Zaprudskaya)|Editor|
 |[Pasha Hubin](https://www.openstreetmap.org/user/Pasha%20Hubin)|Editor|
 |[Uladzimir Tamashevich](https://www.openstreetmap.org/user/Uladzimir%20Tamashevich)|Editor|

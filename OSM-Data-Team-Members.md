@@ -23,6 +23,7 @@
 |[NastassiaKalesnikava](https://www.openstreetmap.org/user/NastassiaKalesnikava)|Project Manager|
 |[Rindinadya](https://www.openstreetmap.org/user/Rindinadya)|Project Manager|
 |[zelenol](https://www.openstreetmap.org/user/zelenol)|Project Manager|
+|[Yulya Alkhimionak](https://www.openstreetmap.org/user/Yulya%20Alkhimionak)|Project Manager|
 
 # **Current Team Members**
 | OSM Username | **Role** | 

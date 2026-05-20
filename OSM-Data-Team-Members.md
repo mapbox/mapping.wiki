@@ -311,7 +311,7 @@
 |[volha_kryvanos](https://www.openstreetmap.org/user/volha_kryvanos)|
 |[Ksushas](https://www.openstreetmap.org/user/Ksushas)|
 |[HelenPataneika](https://www.openstreetmap.org/user/HelenPataneika)|
-|[Stsiapan Mikhnouski](https://www.openstreetmap.org/user/StsiapanMikhnouski)|
+|[StsiapanMikhnouski](https://www.openstreetmap.org/user/StsiapanMikhnouski)|
 |[Veranika Rynkevich](https://www.openstreetmap.org/user/Veranika%20Rynkevich)|
 |[Catherine Kachan](https://www.openstreetmap.org/user/Catherine%20Kachan)|
 |[Maksim Melnikau](https://www.openstreetmap.org/user/Maksim%20Melnikau)|
@@ -361,7 +361,6 @@
 |[Sviatlana Sniatko](https://www.openstreetmap.org/user/Sviatlana%20Sniatko)|
 |[Alesia Savianok](https://www.openstreetmap.org/user/Alesia%20Savianok)|
 |[Anton Naumchyk](https://www.openstreetmap.org/user/Anton%20Naumchyk)|
-|[DimaLebedev](https://www.openstreetmap.org/user/DimaLebedev)|
 |[Aliaksei Zalatukhin](https://www.openstreetmap.org/user/Aliaksei%20Zalatukhin)|
 |[Artur Laryonau](https://www.openstreetmap.org/user/Artur%20Laryonau)|
 |[Irina Volodko](https://www.openstreetmap.org/user/Irina%20Volodko)|

@@ -195,7 +195,7 @@
 
 ## Previous Team Members
 
-| OSM user |
+| OSM Username |
 |--|
 |[Rub21](https://www.openstreetmap.org/user/Rub21)|
 |[geohacker](https://www.openstreetmap.org/user/geohacker)|
@@ -374,7 +374,7 @@
 
 ## Inactive / Removed Contributors
 
-| OSM user |
+| OSM Username |
 |--|
 |[dannykath](https://www.openstreetmap.org/user/dannykath)|
 |[upendrakarukonda](https://www.openstreetmap.org/user/upendrakarukonda)|
@@ -391,58 +391,3 @@
 |[Aleg_Surta_Mapbox](https://www.openstreetmap.org/user/Aleg_Surta_Mapbox)|
 |[annakulikowa](https://www.openstreetmap.org/user/annakulikowa)|
 |[dzmitry_kozel](https://www.openstreetmap.org/user/dzmitry_kozel)|
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

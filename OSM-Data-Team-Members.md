@@ -191,6 +191,7 @@
 |[Arseny_Mbx](https://www.openstreetmap.org/user/Arseny_Mbx)|Editor|
 |[Ivan_Pavlyuchuk_MBX](https://www.openstreetmap.org/user/Ivan_Pavlyuchuk_MBX)|Editor|
 |[Nastya D](https://www.openstreetmap.org/user/Nastya%20D)|Editor|
+|[NDIIDN](https://hdyc.neis-one.org/user/NDIIDN)|Editor|
 
 
 ## Previous Team Members

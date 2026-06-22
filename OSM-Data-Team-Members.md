@@ -100,7 +100,7 @@
 |[Kseniya_Nekrasava](https://www.openstreetmap.org/user/Kseniya_Nekrasava)|Editor|
 |[Marildv](https://www.openstreetmap.org/user/Marildv)|Editor|
 |[Mikitaqz](https://www.openstreetmap.org/user/Mikitaqz)|Editor|
-|[Наташа Гончарик](https://www.openstreetmap.org/user/%D0%9D%D0%B0%D1%82%D0%B0%D1%88%D0%B0%20%D0%93%D0%BE%D0%BD%D1%87%D0%B0%D1%80%D0%B8%D0%BA)|Editor|
+|[Наташа_Гончарик](https://www.openstreetmap.org/user/%D0%9D%D0%B0%D1%82%D0%B0%D1%88%D0%B0_%D0%93%D0%BE%D0%BD%D1%87%D0%B0%D1%80%D0%B8%D0%BA)|Editor|
 |[tatsiana-krauchanka](https://www.openstreetmap.org/user/tatsiana-krauchanka)|Editor|
 |[vikakohnyuk](https://www.openstreetmap.org/user/vikakohnyuk)|Editor|
 |[Viktoryia11](https://www.openstreetmap.org/user/Viktoryia11)|Editor|
@@ -109,7 +109,7 @@
 |[squeaker_andrus](https://www.openstreetmap.org/user/squeaker_andrus)|Editor|
 |[LarysaBiah](https://www.openstreetmap.org/user/LarysaBiah)|Editor|
 |[Christina Karchynskaya](https://www.openstreetmap.org/user/Christina%20Karchynskaya)|Editor|
-|[Helena Polazava](https://www.openstreetmap.org/user/Helena%20Polazava)|Editor|
+|[Helen_Polazava](https://www.openstreetmap.org/user/Helen_Polazava)|Editor|
 |[Andrzey12](https://www.openstreetmap.org/user/Andrzey12)|Editor|
 |[AlesiaOzerova](https://www.openstreetmap.org/user/AlesiaOzerova)|Editor|
 |[alena karpenka](https://www.openstreetmap.org/user/alena%20karpenka)|Editor|
@@ -136,14 +136,14 @@
 |[mikita_paloika](https://www.openstreetmap.org/user/mikita_paloika)|Editor|
 |[pavelito](https://www.openstreetmap.org/user/pavelito)|Editor|
 |[Iryna Sankevich](https://www.openstreetmap.org/user/Iryna%20Sankevich)|Editor|
-|[Hanna Volkava](https://www.openstreetmap.org/user/Hanna%20Volkava)|Editor|
+|[HannaVolkava](https://www.openstreetmap.org/user/HannaVolkava)|Editor|
 |[Hnidko2](https://www.openstreetmap.org/user/Hnidko2)|Editor|
 |[AndreiFurs](https://www.openstreetmap.org/user/AndreiFurs)|Editor|
-|[Yuliya Bokhan](https://www.openstreetmap.org/user/Yuliya%20Bokhan)|Editor|
-|[Viktoryia Bystrytskaya](https://www.openstreetmap.org/user/Viktoryia%20Bystrytskaya)|Editor|
+|[YuliyaBokhan](https://www.openstreetmap.org/user/YuliyaBokhan)|Editor|
+|[ViktoryiaBystrytskaya](https://www.openstreetmap.org/user/Viktoryia%20Bystrytskaya)|Editor|
 |[Anna Smolyakova](https://www.openstreetmap.org/user/Anna%20Smolyakova)|Editor|
 |[LiudmilaBareika](https://www.openstreetmap.org/user/LiudmilaBareika)|Editor|
-|[Maya Avadzinskaya](https://www.openstreetmap.org/user/Maya%20Avadzinskaya)|Editor|
+|[Maya_Avadzinskaya](https://www.openstreetmap.org/user/Maya%20Avadzinskaya)|Editor|
 |[Sinevich Ilya](https://www.openstreetmap.org/user/Sinevich%20Ilya)|Editor|
 |[Kanstantsin Bykauskikh](https://www.openstreetmap.org/user/Kanstantsin%20Bykauskikh)|Editor|
 |[Lubisav_Vuyich](https://www.openstreetmap.org/user/Lubisav_Vuyich)|Editor|

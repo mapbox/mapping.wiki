@@ -141,7 +141,7 @@
 |[AndreiFurs](https://www.openstreetmap.org/user/AndreiFurs)|Editor|
 |[YuliyaBokhan](https://www.openstreetmap.org/user/YuliyaBokhan)|Editor|
 |[ViktoryiaBystrytskaya](https://www.openstreetmap.org/user/Viktoryia%20Bystrytskaya)|Editor|
-|[Anna Smolyakova](https://www.openstreetmap.org/user/Anna%20Smolyakova)|Editor|
+|[AnnaSmolyakova](https://www.openstreetmap.org/user/AnnaSmolyakova)|Editor|
 |[LiudmilaBareika](https://www.openstreetmap.org/user/LiudmilaBareika)|Editor|
 |[Maya_Avadzinskaya](https://www.openstreetmap.org/user/Maya_Avadzinskaya)|Editor|
 |[Sinevich Ilya](https://www.openstreetmap.org/user/Sinevich%20Ilya)|Editor|

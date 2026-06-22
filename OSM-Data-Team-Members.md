@@ -36,7 +36,7 @@
 |[Anton_Klebanovich](https://www.openstreetmap.org/user/Anton_Klebanovich)|Editor|
 |[Antony Shein](https://www.openstreetmap.org/user/Antony%20Shein)|Editor|
 |[Dzmitry Malakhau](https://www.openstreetmap.org/user/Dzmitry%20Malakhau)|Editor|
-|[Dzmitry Nikulin](https://www.openstreetmap.org/user/Dzmitry%20Nikulin)|Editor|
+|[Dzmitry_Nikulin](https://www.openstreetmap.org/user/Dzmitry_Nikulin)|Editor|
 |[hannalink](https://www.openstreetmap.org/user/hannalink)|Editor|
 |[Gleb647](https://www.openstreetmap.org/user/Gleb647)|Editor|
 |[EkaterinaStepurko](https://www.openstreetmap.org/user/EkaterinaStepurko)|Editor|

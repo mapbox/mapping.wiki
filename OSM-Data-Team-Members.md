@@ -140,7 +140,7 @@
 |[Hnidko2](https://www.openstreetmap.org/user/Hnidko2)|Editor|
 |[AndreiFurs](https://www.openstreetmap.org/user/AndreiFurs)|Editor|
 |[YuliyaBokhan](https://www.openstreetmap.org/user/YuliyaBokhan)|Editor|
-|[ViktoryiaBystrytskaya](https://www.openstreetmap.org/user/Viktoryia%20Bystrytskaya)|Editor|
+|[ViktoryiaBystrytskaya](https://www.openstreetmap.org/user/ViktoryiaBystrytskaya)|Editor|
 |[AnnaSmolyakova](https://www.openstreetmap.org/user/AnnaSmolyakova)|Editor|
 |[LiudmilaBareika](https://www.openstreetmap.org/user/LiudmilaBareika)|Editor|
 |[Maya_Avadzinskaya](https://www.openstreetmap.org/user/Maya_Avadzinskaya)|Editor|

@@ -191,6 +191,7 @@
 |[Ivan_Pavlyuchuk_MBX](https://www.openstreetmap.org/user/Ivan_Pavlyuchuk_MBX)|Editor|
 |[Nastya D](https://www.openstreetmap.org/user/Nastya%20D)|Editor|
 |[NDIIDN](https://hdyc.neis-one.org/user/NDIIDN)|Editor|
+|[viktoryia fedarava](https://www.openstreetmap.org/user/viktoryia%20fedarava)|Editor|
 
 
 ## Previous Team Members
@@ -372,6 +373,7 @@
 |[Veronika_M](https://www.openstreetmap.org/user/Veronika_M)|
 |[KostyaZAyAc](https://www.openstreetmap.org/user/KostyaZAyAc)|
 |[Nikita Vyun](https://www.openstreetmap.org/user/Nikita%20Vyun)|Editor|
+
 
 ## Inactive / Removed Contributors
 

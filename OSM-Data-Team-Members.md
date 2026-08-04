@@ -192,7 +192,7 @@
 |[Nastya D](https://www.openstreetmap.org/user/Nastya%20D)|Editor|
 |[NDIIDN](https://hdyc.neis-one.org/user/NDIIDN)|Editor|
 |[viktoryia fedarava](https://www.openstreetmap.org/user/viktoryia%20fedarava)|Editor|
-
+|[Vladislav Kurlenia](https://www.openstreetmap.org/user/Vladislav%20Kurlenia)|Editor|
 
 ## Previous Team Members
 

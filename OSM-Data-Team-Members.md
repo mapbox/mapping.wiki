@@ -98,7 +98,6 @@
 |[InnaSumskaya](https://www.openstreetmap.org/user/InnaSumskaya)|Editor|
 |[Kseniya_Nekrasava](https://www.openstreetmap.org/user/Kseniya_Nekrasava)|Editor|
 |[Marildv](https://www.openstreetmap.org/user/Marildv)|Editor|
-|[Mikitaqz](https://www.openstreetmap.org/user/Mikitaqz)|Editor|
 |[Наташа_Гончарик](https://www.openstreetmap.org/user/%D0%9D%D0%B0%D1%82%D0%B0%D1%88%D0%B0_%D0%93%D0%BE%D0%BD%D1%87%D0%B0%D1%80%D0%B8%D0%BA)|Editor|
 |[tatsiana-krauchanka](https://www.openstreetmap.org/user/tatsiana-krauchanka)|Editor|
 |[vikakohnyuk](https://www.openstreetmap.org/user/vikakohnyuk)|Editor|
@@ -373,6 +372,7 @@
 |[KostyaZAyAc](https://www.openstreetmap.org/user/KostyaZAyAc)|
 |[Nikita Vyun](https://www.openstreetmap.org/user/Nikita%20Vyun)|Editor|
 |[AndreiFurs](https://www.openstreetmap.org/user/AndreiFurs)|Editor|
+|[Mikitaqz](https://www.openstreetmap.org/user/Mikitaqz)|Editor|
 
 
 ## Inactive / Removed Contributors

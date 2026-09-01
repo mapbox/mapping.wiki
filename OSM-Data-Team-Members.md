@@ -191,6 +191,7 @@
 |[NDIIDN](https://hdyc.neis-one.org/user/NDIIDN)|Editor|
 |[viktoryia fedarava](https://www.openstreetmap.org/user/viktoryia%20fedarava)|Editor|
 |[Vladislav Kurlenia](https://www.openstreetmap.org/user/Vladislav%20Kurlenia)|Editor|
+|[Hanna Humniankova](https://www.openstreetmap.org/user/Hanna%20Humniankova)|Editor|
 
 ## Previous Team Members
 

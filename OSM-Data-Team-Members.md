@@ -191,6 +191,8 @@
 |[viktoryia fedarava](https://www.openstreetmap.org/user/viktoryia%20fedarava)|Editor|
 |[Vladislav Kurlenia](https://www.openstreetmap.org/user/Vladislav%20Kurlenia)|Editor|
 |[Hanna Humniankova](https://www.openstreetmap.org/user/Hanna%20Humniankova)|Editor|
+|[Alex_osmmapper](https://www.openstreetmap.org/user/Alex_osmmapper)|Editor|
+|[Roman Joulimin](https://www.openstreetmap.org/user/Roman%20Joulimin)|Editor|
 
 ## Previous Team Members
 

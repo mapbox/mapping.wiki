@@ -192,6 +192,7 @@
 |[Hanna Humniankova](https://www.openstreetmap.org/user/Hanna%20Humniankova)|Editor|
 |[Alex_osmmapper](https://www.openstreetmap.org/user/Alex_osmmapper)|Editor|
 |[Roman Joulimin](https://www.openstreetmap.org/user/Roman%20Joulimin)|Editor|
+|[Stepan Babushkin](https://www.openstreetmap.org/user/Stepan%20Babushkin)|Editor|
 
 ## Previous Team Members
 

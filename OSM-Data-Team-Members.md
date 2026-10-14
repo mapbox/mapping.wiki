@@ -191,6 +191,7 @@
 |[Alex_osmmapper](https://www.openstreetmap.org/user/Alex_osmmapper)|Editor|
 |[Roman Joulimin](https://www.openstreetmap.org/user/Roman%20Joulimin)|Editor|
 |[Stepan Babushkin](https://www.openstreetmap.org/user/Stepan%20Babushkin)|Editor|
+|[ElizavetaMalchikova](https://www.openstreetmap.org/user/ElizavetaMalchikova)|Editor|
 
 ## Previous Team Members
 

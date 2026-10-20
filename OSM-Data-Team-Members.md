@@ -378,6 +378,7 @@
 |[uladzislau_yakuta](https://www.openstreetmap.org/user/uladzislau_yakuta)|Editor|
 |[Vadzim Zhuraulenka](https://www.openstreetmap.org/user/Vadzim%20Zhuraulenka)|Editor|
 |[Aleksey Gorelikov](https://www.openstreetmap.org/user/Aleksey%20Gorelikov)|Editor|
+|[Anna Beresneva](https://www.openstreetmap.org/user/Hanna%20Berasneva)|Editor|
 
 ## Inactive / Removed Contributors
 

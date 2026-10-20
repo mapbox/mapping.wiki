@@ -40,7 +40,6 @@
 |[Gleb647](https://www.openstreetmap.org/user/Gleb647)|Editor|
 |[EkaterinaStepurko](https://www.openstreetmap.org/user/EkaterinaStepurko)|Editor|
 |[Kiryl Bochan](https://www.openstreetmap.org/user/Kiryl%20Bochan)|Editor|
-|[KVI0n](https://www.openstreetmap.org/user/KVI0n)|Editor|
 |[Maksim Hradaboyeu](https://www.openstreetmap.org/user/Maksim%20Hradaboyeu)|Editor|
 |[Maksim Sazanovich](https://www.openstreetmap.org/user/Maksim%20Sazanovich)|Editor|
 |[Maryna Makarava](http://www.openstreetmap.org/user/Maryna%20Makarava)|Editor|
@@ -379,6 +378,7 @@
 |[Vadzim Zhuraulenka](https://www.openstreetmap.org/user/Vadzim%20Zhuraulenka)|Editor|
 |[Aleksey Gorelikov](https://www.openstreetmap.org/user/Aleksey%20Gorelikov)|Editor|
 |[Anastasiya_Vakulich](https://www.openstreetmap.org/user/Anastasiya_Vakulich)|Editor|
+|[KVI0n](https://www.openstreetmap.org/user/KVI0n)|Editor|
 
 ## Inactive / Removed Contributors
 

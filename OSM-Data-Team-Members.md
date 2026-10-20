@@ -31,7 +31,6 @@
 |[Shaforenko_Anastasiya](https://www.openstreetmap.org/user/Shaforenko_Anastasiya)| Editor |
 |[Nastassia90](https://www.openstreetmap.org/user/Nastassia90)| Editor |
 |[NastyaSheremet](https://www.openstreetmap.org/user/NastyaSheremet)|Editor|
-|[Anastasiya_Vakulich](https://www.openstreetmap.org/user/Anastasiya_Vakulich)|Editor|
 |[Drewarner](https://www.openstreetmap.org/user/Drewarner)|Editor|
 |[Anton_Klebanovich](https://www.openstreetmap.org/user/Anton_Klebanovich)|Editor|
 |[Antony Shein](https://www.openstreetmap.org/user/Antony%20Shein)|Editor|
@@ -192,6 +191,7 @@
 |[Roman Joulimin](https://www.openstreetmap.org/user/Roman%20Joulimin)|Editor|
 |[Stepan Babushkin](https://www.openstreetmap.org/user/Stepan%20Babushkin)|Editor|
 |[ElizavetaMalchikova](https://www.openstreetmap.org/user/ElizavetaMalchikova)|Editor|
+|[Anna Beresneva](https://www.openstreetmap.org/user/Hanna%20Berasneva)|Editor|
 
 ## Previous Team Members
 
@@ -378,7 +378,7 @@
 |[uladzislau_yakuta](https://www.openstreetmap.org/user/uladzislau_yakuta)|Editor|
 |[Vadzim Zhuraulenka](https://www.openstreetmap.org/user/Vadzim%20Zhuraulenka)|Editor|
 |[Aleksey Gorelikov](https://www.openstreetmap.org/user/Aleksey%20Gorelikov)|Editor|
-|[Anna Beresneva](https://www.openstreetmap.org/user/Hanna%20Berasneva)|Editor|
+|[Anastasiya_Vakulich](https://www.openstreetmap.org/user/Anastasiya_Vakulich)|Editor|
 
 ## Inactive / Removed Contributors
 

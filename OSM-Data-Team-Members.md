@@ -191,6 +191,7 @@
 |[Stepan Babushkin](https://www.openstreetmap.org/user/Stepan%20Babushkin)|Editor|
 |[ElizavetaMalchikova](https://www.openstreetmap.org/user/ElizavetaMalchikova)|Editor|
 |[Anna Beresneva](https://www.openstreetmap.org/user/Hanna%20Berasneva)|Editor|
+|[darsta9](https://www.openstreetmap.org/user/darsta9)|Editor|
 
 ## Previous Team Members
 

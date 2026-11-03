@@ -133,14 +133,12 @@
 |[HannaVolkava](https://www.openstreetmap.org/user/HannaVolkava)|Editor|
 |[Hnidko2](https://www.openstreetmap.org/user/Hnidko2)|Editor|
 |[YuliyaBokhan](https://www.openstreetmap.org/user/YuliyaBokhan)|Editor|
-|[ViktoryiaBystrytskaya](https://www.openstreetmap.org/user/ViktoryiaBystrytskaya)|Editor|
 |[AnnaSmolyakova](https://www.openstreetmap.org/user/AnnaSmolyakova)|Editor|
 |[LiudmilaBareika](https://www.openstreetmap.org/user/LiudmilaBareika)|Editor|
 |[Maya_Avadzinskaya](https://www.openstreetmap.org/user/Maya_Avadzinskaya)|Editor|
 |[Sinevich Ilya](https://www.openstreetmap.org/user/Sinevich%20Ilya)|Editor|
 |[Kanstantsin Bykauskikh](https://www.openstreetmap.org/user/Kanstantsin%20Bykauskikh)|Editor|
 |[Lubisav_Vuyich](https://www.openstreetmap.org/user/Lubisav_Vuyich)|Editor|
-|[Anya_Ver](https://www.openstreetmap.org/user/Anya_Ver)|Editor|
 |[YanaGrishanovitch](https://www.openstreetmap.org/user/YanaGrishanovitch)|Editor|
 |[ArtsN](https://www.openstreetmap.org/user/ArtsN)|Editor|
 |[Timur Gamidov](https://www.openstreetmap.org/user/Timur%20Gamidov)|Editor|
@@ -192,6 +190,7 @@
 |[Anna Beresneva](https://www.openstreetmap.org/user/Hanna%20Berasneva)|Editor|
 |[darsta9](https://www.openstreetmap.org/user/darsta9)|Editor|
 |[Mikita Ivanou](https://www.openstreetmap.org/user/Mikita%20Ivanou)|Editor|
+|[Sofia_map](https://www.openstreetmap.org/user/Sofia_map)|Editor|
 
 ## Previous Team Members
 
@@ -371,16 +370,18 @@
 |[someart13](https://www.openstreetmap.org/user/someart13)|
 |[Veronika_M](https://www.openstreetmap.org/user/Veronika_M)|
 |[KostyaZAyAc](https://www.openstreetmap.org/user/KostyaZAyAc)|
-|[Nikita Vyun](https://www.openstreetmap.org/user/Nikita%20Vyun)|Editor|
-|[AndreiFurs](https://www.openstreetmap.org/user/AndreiFurs)|Editor|
-|[Mikitaqz](https://www.openstreetmap.org/user/Mikitaqz)|Editor|
-|[Uladzimir Yadahalvis](https://www.openstreetmap.org/user/Uladzimir%20Yadahalvis)|Editor|
-|[uladzislau_yakuta](https://www.openstreetmap.org/user/uladzislau_yakuta)|Editor|
-|[Vadzim Zhuraulenka](https://www.openstreetmap.org/user/Vadzim%20Zhuraulenka)|Editor|
-|[Aleksey Gorelikov](https://www.openstreetmap.org/user/Aleksey%20Gorelikov)|Editor|
-|[Anastasiya_Vakulich](https://www.openstreetmap.org/user/Anastasiya_Vakulich)|Editor|
-|[KVI0n](https://www.openstreetmap.org/user/KVI0n)|Editor|
-|[TatsianaIvanenko](https://www.openstreetmap.org/user/TatsianaIvanenko)|Editor|
+|[Nikita Vyun](https://www.openstreetmap.org/user/Nikita%20Vyun)|
+|[AndreiFurs](https://www.openstreetmap.org/user/AndreiFurs)|
+|[Mikitaqz](https://www.openstreetmap.org/user/Mikitaqz)|
+|[Uladzimir Yadahalvis](https://www.openstreetmap.org/user/Uladzimir%20Yadahalvis)|
+|[uladzislau_yakuta](https://www.openstreetmap.org/user/uladzislau_yakuta)|
+|[Vadzim Zhuraulenka](https://www.openstreetmap.org/user/Vadzim%20Zhuraulenka)|
+|[Aleksey Gorelikov](https://www.openstreetmap.org/user/Aleksey%20Gorelikov)|
+|[Anastasiya_Vakulich](https://www.openstreetmap.org/user/Anastasiya_Vakulich)|
+|[KVI0n](https://www.openstreetmap.org/user/KVI0n)|
+|[TatsianaIvanenko](https://www.openstreetmap.org/user/TatsianaIvanenko)|
+|[Anya_Ver](https://www.openstreetmap.org/user/Anya_Ver)|
+|[ViktoryiaBystrytskaya](https://www.openstreetmap.org/user/ViktoryiaBystrytskaya)|
 
 ## Inactive / Removed Contributors
 

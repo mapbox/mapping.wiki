@@ -147,7 +147,6 @@
 |[AlenaTaliuk](https://https://www.openstreetmap.org/user/AlenaTaliuk)|Editor|
 |[Olga Lomako](https://www.openstreetmap.org/user/Olga%20Lomako)|Editor|
 |[KirylaSi_MBX](https://www.openstreetmap.org/user/KirylaSi_MBX)|Editor|
-|[TatsianaIvanenko](https://www.openstreetmap.org/user/TatsianaIvanenko)|Editor|
 |[Julia_DE_mBX](https://www.openstreetmap.org/user/Julia_DE_mBX)|Editor|
 |[Pasha Tsybulka](https://www.openstreetmap.org/user/Pasha%20Tsybulka)|Editor|
 |[Stanislav_Tsybouski](https://www.openstreetmap.org/user/Stanislav_Tsybouski)|Editor|
@@ -192,6 +191,7 @@
 |[ElizavetaMalchikova](https://www.openstreetmap.org/user/ElizavetaMalchikova)|Editor|
 |[Anna Beresneva](https://www.openstreetmap.org/user/Hanna%20Berasneva)|Editor|
 |[darsta9](https://www.openstreetmap.org/user/darsta9)|Editor|
+|[Mikita Ivanou](https://www.openstreetmap.org/user/Mikita%20Ivanou)|Editor|
 
 ## Previous Team Members
 
@@ -380,6 +380,7 @@
 |[Aleksey Gorelikov](https://www.openstreetmap.org/user/Aleksey%20Gorelikov)|Editor|
 |[Anastasiya_Vakulich](https://www.openstreetmap.org/user/Anastasiya_Vakulich)|Editor|
 |[KVI0n](https://www.openstreetmap.org/user/KVI0n)|Editor|
+|[TatsianaIvanenko](https://www.openstreetmap.org/user/TatsianaIvanenko)|Editor|
 
 ## Inactive / Removed Contributors
 

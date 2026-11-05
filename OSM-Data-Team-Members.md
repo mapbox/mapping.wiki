@@ -129,7 +129,7 @@
 |[Tatsiana_Ivanova](https://www.openstreetmap.org/user/Tatsiana_Ivanova)|Editor|
 |[mikita_paloika](https://www.openstreetmap.org/user/mikita_paloika)|Editor|
 |[pavelito](https://www.openstreetmap.org/user/pavelito)|Editor|
-|[Iryna Sankevich](https://www.openstreetmap.org/user/Iryna%20Sankevich)|Editor|
+|[Iryna_Sankevich](https://www.openstreetmap.org/user/Iryna_Sankevich)|Editor|
 |[HannaVolkava](https://www.openstreetmap.org/user/HannaVolkava)|Editor|
 |[Hnidko2](https://www.openstreetmap.org/user/Hnidko2)|Editor|
 |[YuliyaBokhan](https://www.openstreetmap.org/user/YuliyaBokhan)|Editor|

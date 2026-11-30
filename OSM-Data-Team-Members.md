@@ -381,6 +381,7 @@
 |[TatsianaIvanenko](https://www.openstreetmap.org/user/TatsianaIvanenko)|
 |[Anya_Ver](https://www.openstreetmap.org/user/Anya_Ver)|
 |[ViktoryiaBystrytskaya](https://www.openstreetmap.org/user/ViktoryiaBystrytskaya)|
+|[alena karpenka](https://www.openstreetmap.org/user/alena%20karpenka)|
 
 ## Inactive / Removed Contributors
 

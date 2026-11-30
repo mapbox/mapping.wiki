@@ -106,7 +106,6 @@
 |[Helen_Polazava](https://www.openstreetmap.org/user/Helen_Polazava)|Editor|
 |[Andrzey12](https://www.openstreetmap.org/user/Andrzey12)|Editor|
 |[AlesiaOzerova](https://www.openstreetmap.org/user/AlesiaOzerova)|Editor|
-|[alena karpenka](https://www.openstreetmap.org/user/alena%20karpenka)|Editor|
 |[IrynaStaradub](https://www.openstreetmap.org/user/IrynaStaradub)|Editor|
 |[DaryaTsemruk](https://www.openstreetmap.org/user/DaryaTsemruk)|Editor|
 |[Katsiaryna Shyndzikava](https://www.openstreetmap.org/user/Katsiaryna%20Shyndzikava)|Editor|

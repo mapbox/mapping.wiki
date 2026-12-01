@@ -189,6 +189,8 @@
 |[darsta9](https://www.openstreetmap.org/user/darsta9)|Editor|
 |[Mikita Ivanou](https://www.openstreetmap.org/user/Mikita%20Ivanou)|Editor|
 |[Sofia_map](https://www.openstreetmap.org/user/Sofia_map)|Editor|
+|[Alina Yemialyanava](https://www.openstreetmap.org/user/Alina%20Yemialyanava)|Editor|
+|[Svetlana Hatsura](https://www.openstreetmap.org/user/SviatlanaSM)|Editor|
 
 ## Previous Team Members
 
